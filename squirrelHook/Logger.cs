@@ -13,7 +13,7 @@ using System.Security.Cryptography;
 using System.Text;
 using System.Threading;
 
-namespace Droute.UpdaterHook
+namespace Droute.SquirrelHook
 {
     public static class Logger
     {

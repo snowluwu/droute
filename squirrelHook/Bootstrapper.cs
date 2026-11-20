@@ -5,7 +5,7 @@ using System.Diagnostics;
 using System.IO;
 using System.Reflection;
 
-namespace Droute.UpdaterHook
+namespace Droute.SquirrelHook
 {
     public class Bootstrapper : AppDomainManager
     {
@@ -63,7 +63,7 @@ namespace Droute.UpdaterHook
 
                     Logger.Debug("applying harmony prefix patch for ProcessStart");
 
-                    var harmony = new Harmony("Droute.UpdaterHook");
+                    var harmony = new Harmony("Droute.SquirrelHook");
                     harmony.Patch(baseMethod, prefix: new HarmonyMethod(prefixMethod));
 
                     Logger.Info($"event=updater.hooks.ready target=\"{baseMethod.DeclaringType.FullName}.{baseMethod.Name}\" harmony_version={typeof(Harmony).Assembly.GetName().Version}");

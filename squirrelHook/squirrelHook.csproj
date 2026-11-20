@@ -7,7 +7,7 @@
     <ProjectGuid>{9CDE44E6-5189-447C-B8F0-2E8704409468}</ProjectGuid>
     <OutputType>Library</OutputType>
     <AppDesignerFolder>Properties</AppDesignerFolder>
-    <RootNamespace>Droute.UpdaterHook</RootNamespace>
+    <RootNamespace>Droute.SquirrelHook</RootNamespace>
     <AssemblyName>Droute.UpdaterHook</AssemblyName>
     <TargetFrameworkVersion>v4.5</TargetFrameworkVersion>
     <FileAlignment>512</FileAlignment>
