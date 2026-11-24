@@ -50,13 +50,13 @@
     <Reference Include="System.Xml" />
   </ItemGroup>
   <ItemGroup>
-    <Compile Include="Discord.cs" />
-    <Compile Include="DiscordBranch.cs" />
-    <Compile Include="DiscordInstallation.cs" />
-    <Compile Include="InstallationFiles.cs" />
-    <Compile Include="InstallationProgress.cs" />
-    <Compile Include="PatchInstaller.cs" />
-    <Compile Include="PatchFiles.cs" />
+    <Compile Include="Discord\Discord.cs" />
+    <Compile Include="Discord\DiscordBranch.cs" />
+    <Compile Include="Discord\DiscordInstallation.cs" />
+    <Compile Include="Installation\InstallationFiles.cs" />
+    <Compile Include="Installation\PatchInstaller.cs" />
+    <Compile Include="Installation\PatchFiles.cs" />
+    <Compile Include="UpdaterHook\SquirrelHookInstaller.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
   </ItemGroup>
   <ItemGroup>
