@@ -1,4 +1,4 @@
-using Droute.Core;
+using Droute.Core.Discord;
 using Droute.Installer.Classes;
 using System;
 using System.Drawing;
@@ -20,12 +20,14 @@ namespace Droute.Installer.Forms
 
         private bool _isWorking = false;
         private readonly PatchAction _action;
+        private readonly DiscordInstallation _installation;
 
-        public PatchForm(PatchAction action, DiscordBranch branch)
+        public PatchForm(PatchAction action, DiscordBranch branch, DiscordInstallation installation = null)
         {
             InitializeComponent();
 
             _action = action;
+            _installation = installation;
 
             this.SelectedBranch = branch;
             this.Text = _action == PatchAction.Install ? "Droute: Installing Patch..." : "Droute: Removing Patch...";
@@ -46,8 +48,8 @@ namespace Droute.Installer.Forms
                 IsSuccessful = await Task.Run(() =>
                 {
                     return _action == PatchAction.Install
-                        ? PatchActions.Install(SelectedBranch, WriteJournal, UpdateProgress)
-                        : PatchActions.Uninstall(SelectedBranch, WriteJournal, UpdateProgress);
+                        ? PatchActions.Install(SelectedBranch, WriteJournal, UpdateProgress, _installation)
+                        : PatchActions.Uninstall(SelectedBranch, WriteJournal, UpdateProgress, _installation);
                 });
             }
             catch (Exception ex)
@@ -104,14 +106,6 @@ namespace Droute.Installer.Forms
                     color = Color.DarkCyan;
                     tag = "STAGE";
                     break;
-                case MessageLevel.Step:
-                    color = Color.DimGray;
-                    tag = ">";
-                    break;
-                case MessageLevel.Removal:
-                    color = Color.DimGray;
-                    tag = "<";
-                    break;
                 default:
                     color = Color.Blue;
                     tag = "INFO";
@@ -126,17 +120,10 @@ namespace Droute.Installer.Forms
 
             journalRichBox.SelectionColor = color;
 
-            if (level == MessageLevel.Step || level == MessageLevel.Removal)
+            using (var font = new Font(journalRichBox.Font, FontStyle.Bold))
             {
+                journalRichBox.SelectionFont = font;
                 journalRichBox.AppendText($"[ {tag} ]");
-            }
-            else
-            {
-                using (var font = new Font(journalRichBox.Font, FontStyle.Bold))
-                {
-                    journalRichBox.SelectionFont = font;
-                    journalRichBox.AppendText($"[ {tag} ]");
-                }
             }
 
             journalRichBox.SelectionFont = journalRichBox.Font;

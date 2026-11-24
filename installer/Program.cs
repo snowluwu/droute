@@ -1,6 +1,6 @@
 using CommandLine;
 using CommandLine.Text;
-using Droute.Core;
+using Droute.Core.Discord;
 using Droute.Installer.Classes;
 using Droute.Installer.Forms;
 using System;
@@ -69,7 +69,7 @@ namespace Droute.Installer
                 Console.Out.Flush();
                 Console.Error.Flush();
 
-                if (consoleAttached)
+                if (consoleAttached && !Console.IsOutputRedirected)
                     SendKeys.SendWait("{ENTER}");
 
                 return;
@@ -89,7 +89,14 @@ namespace Droute.Installer
                 return;
             }
 
-            if (!Enum.TryParse(opts.Branch, true, out DiscordBranch branch) ||
+            if (opts.DiscordPath != null && (opts.Branch != null || string.IsNullOrWhiteSpace(opts.DiscordPath)))
+            {
+                CliLogger.WriteError("Use a non-empty --path instead of --branch.");
+                Environment.ExitCode = 2;
+                return;
+            }
+
+            if (!Enum.TryParse(opts.Branch ?? "stable", true, out DiscordBranch branch) ||
                 !Enum.IsDefined(typeof(DiscordBranch), branch))
             {
                 CliLogger.WriteError("Invalid branch. Expected `stable`, `canary` or `ptb`.");
@@ -116,9 +123,10 @@ namespace Droute.Installer
                     return;
                 }
 
+                var installation = opts.DiscordPath == null ? null : DiscordInstallation.Open(opts.DiscordPath);
                 bool success = opts.Install
-                    ? PatchActions.Install(branch, CliLogger.Write)
-                    : PatchActions.Uninstall(branch, CliLogger.Write);
+                    ? PatchActions.Install(branch, CliLogger.Write, installation: installation)
+                    : PatchActions.Uninstall(branch, CliLogger.Write, installation: installation);
 
                 Environment.ExitCode = success ? 0 : 1;
             }

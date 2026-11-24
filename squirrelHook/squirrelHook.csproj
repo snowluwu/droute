@@ -83,7 +83,4 @@
     </EmbeddedResource>
   </ItemGroup>
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
-  <ItemGroup>
-    <Reference Update="mscorlib" Aliases="global,framework" />
-  </ItemGroup>
 </Project>

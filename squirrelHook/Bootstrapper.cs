@@ -1,4 +1,5 @@
-using Droute.Core;
+using Droute.Core.Discord;
+using Droute.Core.Installation;
 using HarmonyLib;
 using System;
 using System.Diagnostics;
@@ -80,12 +81,6 @@ namespace Droute.SquirrelHook
             Logger.Debug($"event=updater.launch.request executable=\"{exeName}\" arguments_length={arguments?.Length ?? 0} wait={shouldWait}");
 
             string branchRoot = Path.GetDirectoryName(Assembly.GetExecutingAssembly().Location);
-            if (!Discord.IsTargetExecutable(branchRoot, exeName))
-            {
-                Logger.Debug($"skipping non-Discord process: {exeName}");
-                return true;
-            }
-
             string operation = Guid.NewGuid().ToString("N");
             var clock = Stopwatch.StartNew();
             string stage = "resolve_app_directory";
@@ -94,16 +89,17 @@ namespace Droute.SquirrelHook
 
             try
             {
-                string appDirectory = Discord.GetLatestAppDirectory(branchRoot);
+                var installation = DiscordInstallation.Open(branchRoot);
+                string requestedExecutable = Path.GetFileName(exeName?.Trim().Trim('"'));
+                if (!string.Equals(requestedExecutable, Path.GetFileName(installation.ExecutablePath), StringComparison.OrdinalIgnoreCase))
+                {
+                    outcome = "skipped_other_executable";
+                    return true;
+                }
+
+                string appDirectory = installation.AppDirectory;
 
                 Logger.Info($"event=updater.patch.target operation={operation} directory=\"{appDirectory}\"");
-                string proxyPath = PatchInstaller.GetProxyPath(appDirectory);
-                string libraryPath = PatchInstaller.GetNativeLibraryPath(appDirectory);
-                string weavePath = PatchInstaller.GetWeaveLibraryPath(appDirectory);
-                Logger.Info($"event=updater.patch.inspect operation={operation} " +
-                    $"proxy=\"{proxyPath}\" proxy_exists={File.Exists(proxyPath)} " +
-                    $"payload=\"{libraryPath}\" payload_exists={File.Exists(libraryPath)} " +
-                    $"weave=\"{weavePath}\" weave_exists={File.Exists(weavePath)}");
                 if (PatchInstaller.HasPatchFiles(appDirectory))
                 {
                     outcome = "skipped_existing_files";
@@ -111,20 +107,8 @@ namespace Droute.SquirrelHook
                 }
 
                 stage = "install";
-                PatchInstaller.InstallPatch(appDirectory, Properties.Resources.Droute64, Properties.Resources.WeaveProxy, update =>
-                {
-                    if (update.Stage == InstallationStage.CleanupFailed)
-                    {
-                        Logger.Warning($"event=updater.patch.cleanup_failed operation={operation} path=\"{update.Path}\" exception={update.Error}");
-                    }
-                    else
-                    {
-                        if (update.Stage != InstallationStage.TemporaryFileDeleted)
-                            stage = update.Stage.ToString();
-
-                        Logger.Debug($"event=updater.patch.stage operation={operation} stage={update.Stage} path=\"{update.Path}\"");
-                    }
-                });
+                PatchInstaller.InstallPatch(appDirectory, Properties.Resources.Droute64, Properties.Resources.WeaveProxy,
+                    warning => Logger.Warning($"event=updater.patch.cleanup_failed operation={operation} {warning}"));
 
                 outcome = "installed";
             }

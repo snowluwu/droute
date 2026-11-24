@@ -19,6 +19,9 @@ EndProject
 Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "weave", "external\weave\weave.vcxproj", "{B8438C57-71E7-49F9-81EB-58AB44503B72}"
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "squirrelHook", "squirrelHook\squirrelHook.csproj", "{9CDE44E6-5189-447C-B8F0-2E8704409468}"
+	ProjectSection(ProjectDependencies) = postProject
+		{828C8590-E0A0-4682-A8B9-AF390FEC0340} = {828C8590-E0A0-4682-A8B9-AF390FEC0340}
+	EndProjectSection
 EndProject
 Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "lib", "lib", "{19BC0518-B9E8-4B24-8117-BB22FD3E8574}"
 EndProject

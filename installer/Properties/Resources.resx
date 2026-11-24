@@ -121,10 +121,10 @@
   <data name="Droute64" type="System.Resources.ResXFileRef, System.Windows.Forms">
     <value>..\Resources\droute_64.dll;System.Byte[], mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </data>
-  <data name="UpdaterConfig" type="System.Resources.ResXFileRef, System.Windows.Forms">
+  <data name="SquirrelConfig" type="System.Resources.ResXFileRef, System.Windows.Forms">
     <value>..\Resources\Update.exe.config;System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089;windows-1251</value>
   </data>
-  <data name="UpdaterHook" type="System.Resources.ResXFileRef, System.Windows.Forms">
+  <data name="SquirrelHook" type="System.Resources.ResXFileRef, System.Windows.Forms">
     <value>..\Resources\Droute.UpdaterHook.dll;System.Byte[], mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </data>
   <data name="WeaveProxy" type="System.Resources.ResXFileRef, System.Windows.Forms">

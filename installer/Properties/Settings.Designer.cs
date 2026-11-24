@@ -46,5 +46,28 @@ namespace Droute.Installer.Properties {
                 this["AutoRestartConfig"] = value;
             }
         }
+
+        [global::System.Configuration.UserScopedSettingAttribute()]
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
+        [global::System.Configuration.DefaultSettingValueAttribute("Stable")]
+        public string DiscordBranch {
+            get {
+                return ((string)(this["DiscordBranch"]));
+            }
+            set {
+                this["DiscordBranch"] = value;
+            }
+        }
+        [global::System.Configuration.UserScopedSettingAttribute()]
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
+        [global::System.Configuration.DefaultSettingValueAttribute("")]
+        public string DiscordPath {
+            get {
+                return ((string)(this["DiscordPath"]));
+            }
+            set {
+                this["DiscordPath"] = value;
+            }
+        }
     }
 }

@@ -28,12 +28,6 @@ namespace Droute.Installer.Classes
                 case MessageLevel.Stage:
                     Write("STAGE", ConsoleColor.Cyan, message, Console.Out);
                     break;
-                case MessageLevel.Step:
-                    Write(">", ConsoleColor.DarkGray, message, Console.Out);
-                    break;
-                case MessageLevel.Removal:
-                    Write("<", ConsoleColor.DarkGray, message, Console.Out);
-                    break;
                 default:
                     Write("INFO", ConsoleColor.Blue, message, Console.Out);
                     break;

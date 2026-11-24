@@ -76,9 +76,9 @@
 copy /Y "$(OutDir)$(TargetName).dll" "$(SolutionDir)installer\Resources\"
 copy /Y "$(ProjectDir)..\external\weave\dist\$(Platform)\$(Configuration)\weave_proxy.dll" "$(SolutionDir)installer\Resources\"
 
-if not exist "$(SolutionDir)updaterHook\Resources\" mkdir "$(SolutionDir)updaterHook\Resources\"
-copy /Y "$(OutDir)$(TargetName).dll" "$(SolutionDir)updaterHook\Resources\"
-copy /Y "$(ProjectDir)..\external\weave\dist\$(Platform)\$(Configuration)\weave_proxy.dll" "$(SolutionDir)updaterHook\Resources\"</Command>
+if not exist "$(SolutionDir)squirrelHook\Resources\" mkdir "$(SolutionDir)squirrelHook\Resources\"
+copy /Y "$(OutDir)$(TargetName).dll" "$(SolutionDir)squirrelHook\Resources\"
+copy /Y "$(ProjectDir)..\external\weave\dist\$(Platform)\$(Configuration)\weave_proxy.dll" "$(SolutionDir)squirrelHook\Resources\"</Command>
     </PostBuildEvent>
   </ItemDefinitionGroup>
   <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
@@ -108,9 +108,9 @@ copy /Y "$(ProjectDir)..\external\weave\dist\$(Platform)\$(Configuration)\weave_
 copy /Y "$(OutDir)$(TargetName).dll" "$(SolutionDir)installer\Resources\"
 copy /Y "$(ProjectDir)..\external\weave\dist\$(Platform)\$(Configuration)\weave_proxy.dll" "$(SolutionDir)installer\Resources\"
 
-if not exist "$(SolutionDir)updaterHook\Resources\" mkdir "$(SolutionDir)updaterHook\Resources\"
-copy /Y "$(OutDir)$(TargetName).dll" "$(SolutionDir)updaterHook\Resources\"
-copy /Y "$(ProjectDir)..\external\weave\dist\$(Platform)\$(Configuration)\weave_proxy.dll" "$(SolutionDir)updaterHook\Resources\"</Command>
+if not exist "$(SolutionDir)squirrelHook\Resources\" mkdir "$(SolutionDir)squirrelHook\Resources\"
+copy /Y "$(OutDir)$(TargetName).dll" "$(SolutionDir)squirrelHook\Resources\"
+copy /Y "$(ProjectDir)..\external\weave\dist\$(Platform)\$(Configuration)\weave_proxy.dll" "$(SolutionDir)squirrelHook\Resources\"</Command>
     </PostBuildEvent>
   </ItemDefinitionGroup>
   <ItemGroup>

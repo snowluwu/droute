@@ -10,8 +10,11 @@ namespace Droute.Installer.Classes
         [Option('u', "uninstall", Required = false, HelpText = "Remove Droute.")]
         public bool Uninstall { get; set; }
 
-        [Option("branch", Required = false, Default = "stable", HelpText = "Discord branch: `stable`, `canary`, `ptb`.")]
-        public string Branch { get; set; } = "stable";
+        [Option("branch", Required = false, HelpText = "Discord branch: stable (default), canary or ptb.")]
+        public string Branch { get; set; }
+
+        [Option("path", Required = false, HelpText = "Custom Discord root directory containing app-* folders. Use instead of --branch.")]
+        public string DiscordPath { get; set; }
 
         [Option("host", Required = false, HelpText = "Proxy address.")]
         public string Host { get; set; }

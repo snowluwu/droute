@@ -60,6 +60,8 @@
 
 To remove Droute, close Discord and use the installer's removal action for the selected build.
 
+For a custom installation, click **Choose folder…** and select the Discord root containing the `app-*` folders. Click **Use installed branch** to clear the custom path and return to your last branch selection.
+
 ### CLI Mode
 
 Close Discord before installing or removing Droute. The CLI does not close it automatically.
@@ -71,6 +73,13 @@ Install for Stable and save the proxy address:
 ```
 
 Replace `127.0.0.1:1080` with your proxy address. Use `--branch canary` or `--branch ptb` for other builds. Add `--user` and `--password` if your proxy requires authentication.
+
+For a custom Discord installation, use `--path` in place of `--branch`. Select the root folder containing the `app-*` folders.
+
+```powershell
+.\droute.exe --install --path "D:\Apps\Discord"
+.\droute.exe --uninstall --path "D:\Apps\Discord"
+```
 
 Remove Droute from Stable:
 

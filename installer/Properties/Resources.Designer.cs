@@ -80,23 +80,23 @@ namespace Droute.Installer.Properties {
         ///   Ищет локализованную строку, похожую на &lt;?xml version=&quot;1.0&quot; encoding=&quot;utf-8&quot; ?&gt;
         ///&lt;configuration&gt;
         ///    &lt;runtime&gt;
-        ///        &lt;appDomainManagerType value=&quot;Droute.UpdaterHook.Bootstrapper&quot; /&gt;
-        ///        &lt;appDomainManagerAssembly value=&quot;Droute.UpdaterHook, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null&quot; /&gt;
+        ///        &lt;appDomainManagerType value=&quot;Droute.SquirrelHook.Bootstrapper&quot; /&gt;
+        ///        &lt;appDomainManagerAssembly value=&quot;Droute.UpdaterHook&quot; /&gt;
         ///    &lt;/runtime&gt;
         ///&lt;/configuration&gt;.
         /// </summary>
-        internal static string UpdaterConfig {
+        internal static string SquirrelConfig {
             get {
-                return ResourceManager.GetString("UpdaterConfig", resourceCulture);
+                return ResourceManager.GetString("SquirrelConfig", resourceCulture);
             }
         }
         
         /// <summary>
         ///   Поиск локализованного ресурса типа System.Byte[].
         /// </summary>
-        internal static byte[] UpdaterHook {
+        internal static byte[] SquirrelHook {
             get {
-                object obj = ResourceManager.GetObject("UpdaterHook", resourceCulture);
+                object obj = ResourceManager.GetObject("SquirrelHook", resourceCulture);
                 return ((byte[])(obj));
             }
         }
