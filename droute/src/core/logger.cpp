@@ -1,7 +1,6 @@
 #include "pch.h"
 #include "src/core/logger.hpp"
 #include <cstdarg>
-#include "version.h"
 
 namespace droute {
     static constexpr DWORD FILE_LOCK_TIMEOUT_MS = 50;
@@ -138,22 +137,6 @@ namespace droute {
         FILETIME created{}, exited{}, kernel{}, user{};
         if (GetProcessTimes(GetCurrentProcess(), &created, &exited, &kernel, &user))
             g_sessionId = (static_cast<uint64_t>(created.dwHighDateTime) << 32) | created.dwLowDateTime;
-        FILETIME now{};
-        GetSystemTimeAsFileTime(&now);
-        char process[MAX_PATH]{}, library[MAX_PATH]{}, proxy[MAX_PATH]{};
-        HMODULE module = nullptr;
-        GetModuleHandleExW(GET_MODULE_HANDLE_EX_FLAG_FROM_ADDRESS | GET_MODULE_HANDLE_EX_FLAG_UNCHANGED_REFCOUNT,
-                           reinterpret_cast<LPCWSTR>(&Init), &module);
-        GetModuleFileNameA(nullptr, process, sizeof(process));
-        GetModuleFileNameA(module, library, sizeof(library));
-        GetModuleFileNameA(GetModuleHandleW(L"weave_proxy.dll"), proxy, sizeof(proxy));
-        char message[2000];
-        _snprintf_s(message, sizeof(message), _TRUNCATE,
-                    "event=session.start droute=" DROUTE_VERSION " weave=%s process=%s droute_path=%s weave_path=%s",
-                    weave::GetVersion(), process, library, proxy);
-        const weave::LogRecord record{sizeof(weave::LogRecord), WEAVE_LOG_INFO, GetCurrentProcessId(), GetCurrentThreadId(),
-            (static_cast<uint64_t>(now.dwHighDateTime) << 32) | now.dwLowDateTime, "droute", "", 0, message};
-        Receive(&record, nullptr);
     }
 
     void Logger::Ready() { g_ready.store(true); }

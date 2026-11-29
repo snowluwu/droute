@@ -71,7 +71,7 @@ namespace droute {
             }
             LOG_ERROR("patch deployment failed target=%S error=%lu", targetDir.c_str(), error);
         } else {
-            LOG_INFO("deployed patch to %S", targetDir.c_str());
+            LOG_DEBUG("deployed patch to %S", targetDir.c_str());
         }
         for (size_t i = 0; i < 3; ++i) {
             DeleteFileW(staged[i].c_str());
@@ -134,7 +134,7 @@ BOOL WINAPI Mine_CreateProcessW(LPCWSTR lpApplicationName, LPWSTR lpCommandLine,
 
             if (droute::IsDiscordApp(fileName) && _wcsicmp(targetDir.c_str(), droute::g_ourDir.c_str()) != 0) {
 
-                LOG_INFO("discord launch detected: %S", exePath.c_str());
+                LOG_DEBUG("discord launch detected: %S", exePath.c_str());
 
                 const size_t appSeparator = targetDir.find_last_of(L"\\/");
                 const std::wstring appName = targetDir.substr(appSeparator + 1);

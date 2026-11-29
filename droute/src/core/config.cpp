@@ -96,6 +96,7 @@ namespace droute {
             password.clear();
         }
 
+        Logger::SetLevel(logLevel);
         LOG_INFO("event=config.loaded source=%s proxy=%s:%u auth=%s connect_timeout_ms=%u reconnect_interval_ms=%u log_level=%s",
                  hasRegistryConfig ? "registry" : "defaults", host.c_str(), port, authState, connectTimeout,
                  reconnectInterval, LevelToString(logLevel));

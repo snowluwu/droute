@@ -2,6 +2,7 @@
 #include "src/core/config.hpp"
 #include "src/core/logger.hpp"
 #include "src/hook/process.hpp"
+#include "version.h"
 #include <weave.h>
 
 namespace droute {
@@ -19,13 +20,24 @@ namespace droute {
     }
 
     static bool Start() {
+        wchar_t path[32768];
+        const DWORD length = GetModuleFileNameW(nullptr, path, _countof(path));
+        if (!length || length >= _countof(path))
+            return false;
+
+        g_ourDir.assign(path, length);
+        const auto separator = g_ourDir.find_last_of(L"\\/");
+        if (separator == std::wstring::npos)
+            return false;
+        g_ourDir.resize(separator);
+
         HMODULE pinned;
         if (!GetModuleHandleExW(GET_MODULE_HANDLE_EX_FLAG_FROM_ADDRESS | GET_MODULE_HANDLE_EX_FLAG_PIN,
                                reinterpret_cast<LPCWSTR>(&Start), &pinned))
             return false;
         Logger::Init();
         g_cfg.Load();
-        Logger::SetLevel(g_cfg.logLevel);
+        LOG_INFO("event=session.start droute=" DROUTE_VERSION " weave=%s", weave::GetVersion());
         weave::Options options{};
         options.size = sizeof(options);
         options.api_version = WEAVE_API_VERSION;
@@ -48,18 +60,13 @@ namespace droute {
             return false;
         }
         Logger::Ready();
-        wchar_t path[32768];
-        const DWORD length = GetModuleFileNameW(nullptr, path, _countof(path));
-        if (!length || length >= _countof(path))
-            return false;
-        g_ourDir.assign(path, length);
-        g_ourDir.resize(g_ourDir.find_last_of(L"\\/"));
         if (!InstallProcessHook()) {
             LOG_ERROR("failed to install process hook");
             weave::Stop();
             return false;
         }
-        LOG_INFO("initialized process=%S weave=%s", path, weave::GetVersion());
+        LOG_INFO("event=droute.ready");
+        LOG_DEBUG("event=droute.process path=%S", path);
         return true;
     }
 
