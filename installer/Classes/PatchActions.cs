@@ -20,15 +20,15 @@ namespace Droute.Installer.Classes
             => Execute(branch, true, log, progress, installation);
 
         public static bool Uninstall(DiscordBranch branch, Action<MessageLevel, string> log, Action<int> progress = null,
-            DiscordInstallation installation = null)
-            => Execute(branch, false, log, progress, installation);
+            DiscordInstallation installation = null, string rootDirectory = null)
+            => Execute(branch, false, log, progress, installation, rootDirectory);
 
         private static bool Execute(DiscordBranch branch, bool install,
-            Action<MessageLevel, string> log, Action<int> progress, DiscordInstallation installation)
+            Action<MessageLevel, string> log, Action<int> progress, DiscordInstallation installation, string rootDirectory = null)
         {
             try
             {
-                string target = installation == null ? branch.ToString() : installation.RootDirectory;
+                string target = rootDirectory ?? installation?.RootDirectory ?? branch.ToString();
                 log(MessageLevel.Info, install
                     ? $"Installing Droute for Discord {target}."
                     : $"Removing Droute from Discord {target}.");
@@ -50,6 +50,10 @@ namespace Droute.Installer.Classes
                         PatchInstaller.Install(branch, files, onProgress, onWarning);
                     else
                         PatchInstaller.Install(installation, files, onProgress, onWarning);
+                }
+                else if (rootDirectory != null)
+                {
+                    PatchInstaller.UninstallFromRoot(rootDirectory, onProgress);
                 }
                 else if (installation == null)
                 {

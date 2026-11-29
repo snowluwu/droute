@@ -153,8 +153,14 @@ namespace Droute.Core.Installation
         /// Removes both components from a standard branch; missing files are ignored.
         /// </summary>
         public static void Uninstall(DiscordBranch branch, Action<int, string> onProgress = null)
+            => UninstallFromRoot(DiscordClient.GetRootDirectory(branch), onProgress);
+
+        /// <summary>
+        /// Removes Droute from a selected root even if the Discord client is missing.
+        /// </summary>
+        public static void UninstallFromRoot(string rootDirectory, Action<int, string> onProgress = null)
         {
-            string root = DiscordClient.GetRootDirectory(branch);
+            string root = Path.GetFullPath(rootDirectory);
             Report(onProgress, 15, "Removing update recovery...");
             SquirrelHookInstaller.Uninstall(root);
 

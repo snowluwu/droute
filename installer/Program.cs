@@ -123,10 +123,10 @@ namespace Droute.Installer
                     return;
                 }
 
-                var installation = opts.DiscordPath == null ? null : DiscordInstallation.Open(opts.DiscordPath);
+                var installation = opts.Install && opts.DiscordPath != null ? DiscordInstallation.Open(opts.DiscordPath) : null;
                 bool success = opts.Install
                     ? PatchActions.Install(branch, CliLogger.Write, installation: installation)
-                    : PatchActions.Uninstall(branch, CliLogger.Write, installation: installation);
+                    : PatchActions.Uninstall(branch, CliLogger.Write, rootDirectory: opts.DiscordPath);
 
                 Environment.ExitCode = success ? 0 : 1;
             }
