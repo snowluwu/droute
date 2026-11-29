@@ -78,9 +78,21 @@ namespace Droute.Core.Installation
         }
 
         internal static void Warn(Action<string> onWarning, string message)
+            => Log(onWarning, message);
+
+        internal static void Log(Action<string> onLog, string message)
         {
-            try { onWarning?.Invoke(message); }
+            try { onLog?.Invoke(message); }
             catch (Exception ex) { Trace.WriteLine(ex); }
+        }
+
+        internal static void RemoveFile(string path, Action<string> onLog)
+        {
+            if (!File.Exists(path))
+                return;
+
+            File.Delete(path);
+            Log(onLog, $"Removed {Path.GetFileName(path)}");
         }
 
         internal static void Cleanup(string path, Action<string> onWarning)

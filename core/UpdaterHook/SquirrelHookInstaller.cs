@@ -22,8 +22,8 @@ namespace Droute.Core.UpdaterHook
 
         /// <summary>Installs the Squirrel hook when Update.exe is present.</summary>
         /// <exception cref="IOException">A hook file could not be written.</exception>
-        internal static void InstallIfAvailable(string rootDirectory, byte[] updaterHook, string updaterConfig,
-            Action<string> onWarning)
+        internal static bool InstallIfAvailable(string rootDirectory, byte[] updaterHook, string updaterConfig,
+            Action<string> onWarning, Action<string> onLog = null)
         {
             if (string.IsNullOrWhiteSpace(rootDirectory) || !Directory.Exists(rootDirectory))
                 throw new DirectoryNotFoundException("Root directory not found.");
@@ -37,8 +37,8 @@ namespace Droute.Core.UpdaterHook
             string updaterPath = GetUpdaterPath(rootDirectory);
             if (!File.Exists(updaterPath))
             {
-                Warn(onWarning, "Update.exe was not found. The patch is installed, but Squirrel cannot restore it after updates.");
-                return;
+                Log(onLog, "Squirrel hook skipped: Update.exe was not found.");
+                return false;
             }
 
             string hookPath = GetUpdaterHookPath(rootDirectory);
@@ -64,12 +64,14 @@ namespace Droute.Core.UpdaterHook
                 Cleanup(stagedHook, onWarning);
                 Cleanup(stagedConfig, onWarning);
             }
+
+            return true;
         }
 
         /// <summary>
         /// Removes the Squirrel hook and config, ignoring missing files.
         /// </summary>
-        internal static void Uninstall(string rootDirectory)
+        internal static void Uninstall(string rootDirectory, Action<string> onLog = null)
         {
             if (string.IsNullOrWhiteSpace(rootDirectory))
                 throw new ArgumentException("Root directory is required.", nameof(rootDirectory));
@@ -80,8 +82,8 @@ namespace Droute.Core.UpdaterHook
             string hookPath = GetUpdaterHookPath(rootDirectory);
             string configPath = GetUpdaterConfigPath(rootDirectory);
 
-            File.Delete(hookPath);
-            File.Delete(configPath);
+            RemoveFile(hookPath, onLog);
+            RemoveFile(configPath, onLog);
         }
     }
 }
