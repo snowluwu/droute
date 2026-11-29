@@ -1,4 +1,4 @@
-namespace Droute.Core
+namespace Droute.Core.Discord
 {
     public enum DiscordBranch
     {

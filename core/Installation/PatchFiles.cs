@@ -7,7 +7,7 @@ using System.IO;
 using System.Diagnostics;
 using System.Threading;
 
-namespace Droute.Core
+namespace Droute.Core.Installation
 {
     internal static class PatchFiles
     {
@@ -32,10 +32,7 @@ namespace Droute.Core
             nativeLibrary.Symbols.Add(new ImportedSymbol(0, "DllMain"));
             peImage.Imports.Add(nativeLibrary);
 
-            var builder = new TemplatedPEFileBuilder()
-            {
-                TrampolineImports = true
-            };
+            var builder = new TemplatedPEFileBuilder() { TrampolineImports = true };
 
             peFile = builder.CreateFile(peImage);
             peFile.Write(filePath);
@@ -53,7 +50,7 @@ namespace Droute.Core
                 throw new FileNotFoundException("Staged file was not created.", stagedPath);
 
             var clock = Stopwatch.StartNew();
-            for (; ; )
+            for (;;)
             {
                 try
                 {
@@ -73,5 +70,32 @@ namespace Droute.Core
                 }
             }
         }
+
+        internal static void Report(Action<int, string> onProgress, int percent, string message)
+        {
+            try { onProgress?.Invoke(percent, message); }
+            catch (Exception ex) { Trace.WriteLine(ex); }
+        }
+
+        internal static void Warn(Action<string> onWarning, string message)
+        {
+            try { onWarning?.Invoke(message); }
+            catch (Exception ex) { Trace.WriteLine(ex); }
+        }
+
+        internal static void Cleanup(string path, Action<string> onWarning)
+        {
+            if (path == null || !File.Exists(path)) return;
+
+            try { File.Delete(path); }
+            catch (Exception ex)
+            {
+                Trace.WriteLine(ex);
+                Warn(onWarning, $"Unable to remove temporary file {path}: {ex.Message}");
+            }
+        }
+
+        internal static string CreateStagingSuffix()
+            => $".droute.{Guid.NewGuid():N}.tmp";
     }
 }

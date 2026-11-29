@@ -35,9 +35,15 @@ jobs:
       - name: Prepare release archive
         run: |
           $package = Join-Path $env:RUNNER_TEMP "droute-release"
-          New-Item -ItemType Directory -Path "$package/ru-RU" -Force | Out-Null
-          Copy-Item "installer/bin/Release/droute.exe", "installer/bin/Release/droute.exe.config", "README.md", "LICENSE.txt" -Destination $package
-          Copy-Item "installer/bin/Release/ru-RU/droute.resources.dll" -Destination "$package/ru-RU"
+          New-Item -ItemType Directory -Path $package -Force | Out-Null
+          Copy-Item "installer/bin/Release/droute.exe", "installer/bin/Release/droute.exe.config", "README.md", "LICENSE" -Destination $package
+          New-Item -ItemType Directory -Path "$package/licenses" -Force | Out-Null
+          Copy-Item "external/weave/LICENSE" -Destination "$package/licenses/weave.txt"
+          Copy-Item "external/minhook/LICENSE.txt" -Destination "$package/licenses/MinHook.txt"
+          foreach ($culture in @("ru", "zh-Hans")) {
+            New-Item -ItemType Directory -Path "$package/$culture" -Force | Out-Null
+            Copy-Item "installer/bin/Release/$culture/droute.resources.dll" -Destination "$package/$culture"
+          }
 
           $help = & "$package/droute.exe" --help 2>&1 | Out-String
           if ($LASTEXITCODE -ne 0 -or $help -notmatch '--install') {
@@ -45,8 +51,17 @@ jobs:
           }
           New-Item -ItemType Directory -Path release -Force | Out-Null
           Compress-Archive -Path "$package/*" -DestinationPath release/droute.zip -Force
+          Copy-Item "dist/x64/Release/droute_64.pdb" -Destination release/droute_64.pdb
+          Copy-Item "external/weave/dist/x64/Release/weave_proxy.pdb" -Destination release/weave_proxy.pdb
 
-      - name: Generate release notes
+      - name: Read Weave version
+        if: startsWith(github.ref, 'refs/tags/')
+        run: |
+          $version = (Get-Content external/weave/VERSION -Raw).Trim()
+          if (-not $version) { throw "Weave VERSION is empty" }
+          "WEAVE_VERSION=$version" | Out-File -FilePath $env:GITHUB_ENV -Append
+
+      - name: Create release notes
         if: startsWith(github.ref, 'refs/tags/')
         uses: orhun/git-cliff-action@v4
         with:
@@ -60,7 +75,10 @@ jobs:
         uses: actions/upload-artifact@v4
         with:
           name: droute-build
-          path: release/droute.zip
+          path: |
+            release/droute.zip
+            release/droute_64.pdb
+            release/weave_proxy.pdb
           if-no-files-found: error
           compression-level: 0
 
@@ -68,7 +86,10 @@ jobs:
         if: startsWith(github.ref, 'refs/tags/')
         uses: softprops/action-gh-release@v2
         with:
-          files: release/droute.zip
+          files: |
+            release/droute.zip
+            release/droute_64.pdb
+            release/weave_proxy.pdb
           fail_on_unmatched_files: true
           name: Release ${{ github.ref_name }}
           body_path: release/release-notes.md

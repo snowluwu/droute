@@ -8,7 +8,7 @@
 // </auto-generated>
 //------------------------------------------------------------------------------
 
-namespace Droute.UpdaterHook.Properties {
+namespace Droute.SquirrelHook.Properties {
     using System;
     
     
@@ -39,7 +39,7 @@ namespace Droute.UpdaterHook.Properties {
         internal static global::System.Resources.ResourceManager ResourceManager {
             get {
                 if (object.ReferenceEquals(resourceMan, null)) {
-                    global::System.Resources.ResourceManager temp = new global::System.Resources.ResourceManager("Droute.UpdaterHook.Properties.Resources", typeof(Resources).Assembly);
+                    global::System.Resources.ResourceManager temp = new global::System.Resources.ResourceManager("Droute.SquirrelHook.Properties.Resources", typeof(Resources).Assembly);
                     resourceMan = temp;
                 }
                 return resourceMan;
@@ -66,6 +66,16 @@ namespace Droute.UpdaterHook.Properties {
         internal static byte[] Droute64 {
             get {
                 object obj = ResourceManager.GetObject("Droute64", resourceCulture);
+                return ((byte[])(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Поиск локализованного ресурса типа System.Byte[].
+        /// </summary>
+        internal static byte[] WeaveProxy {
+            get {
+                object obj = ResourceManager.GetObject("WeaveProxy", resourceCulture);
                 return ((byte[])(obj));
             }
         }

@@ -26,24 +26,59 @@ namespace Droute.Installer.Properties {
         [global::System.Configuration.UserScopedSettingAttribute()]
         [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
         [global::System.Configuration.DefaultSettingValueAttribute("True")]
-        public bool AutoRestartPatch {
+        public bool ManageDiscordDuringPatch {
             get {
-                return ((bool)(this["AutoRestartPatch"]));
+                return ((bool)(this["ManageDiscordDuringPatch"]));
             }
             set {
-                this["AutoRestartPatch"] = value;
+                this["ManageDiscordDuringPatch"] = value;
             }
         }
         
         [global::System.Configuration.UserScopedSettingAttribute()]
         [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
         [global::System.Configuration.DefaultSettingValueAttribute("True")]
-        public bool AutoRestartConfig {
+        public bool RestartDiscordOnProxyChange {
             get {
-                return ((bool)(this["AutoRestartConfig"]));
+                return ((bool)(this["RestartDiscordOnProxyChange"]));
             }
             set {
-                this["AutoRestartConfig"] = value;
+                this["RestartDiscordOnProxyChange"] = value;
+            }
+        }
+
+        [global::System.Configuration.UserScopedSettingAttribute()]
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
+        [global::System.Configuration.DefaultSettingValueAttribute("Stable")]
+        public string SelectedDiscordBranch {
+            get {
+                return ((string)(this["SelectedDiscordBranch"]));
+            }
+            set {
+                this["SelectedDiscordBranch"] = value;
+            }
+        }
+        [global::System.Configuration.UserScopedSettingAttribute()]
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
+        [global::System.Configuration.DefaultSettingValueAttribute("")]
+        public string CustomDiscordRootDirectory {
+            get {
+                return ((string)(this["CustomDiscordRootDirectory"]));
+            }
+            set {
+                this["CustomDiscordRootDirectory"] = value;
+            }
+        }
+
+        [global::System.Configuration.UserScopedSettingAttribute()]
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
+        [global::System.Configuration.DefaultSettingValueAttribute("")]
+        public string InterfaceLanguage {
+            get {
+                return ((string)(this["InterfaceLanguage"]));
+            }
+            set {
+                this["InterfaceLanguage"] = value;
             }
         }
     }

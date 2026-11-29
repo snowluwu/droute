@@ -7,7 +7,7 @@
     <ProjectGuid>{9CDE44E6-5189-447C-B8F0-2E8704409468}</ProjectGuid>
     <OutputType>Library</OutputType>
     <AppDesignerFolder>Properties</AppDesignerFolder>
-    <RootNamespace>Droute.UpdaterHook</RootNamespace>
+    <RootNamespace>Droute.SquirrelHook</RootNamespace>
     <AssemblyName>Droute.UpdaterHook</AssemblyName>
     <TargetFrameworkVersion>v4.5</TargetFrameworkVersion>
     <FileAlignment>512</FileAlignment>
@@ -63,6 +63,7 @@
   <ItemGroup>
     <None Include="ILRepack.targets" />
     <None Include="Resources\droute_64.dll" />
+    <None Include="Resources\weave_proxy.dll" />
   </ItemGroup>
   <ItemGroup>
     <PackageReference Include="Microsoft.NETFramework.ReferenceAssemblies" Version="1.0.3" PrivateAssets="all" />
@@ -82,7 +83,4 @@
     </EmbeddedResource>
   </ItemGroup>
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
-  <ItemGroup>
-    <Reference Update="mscorlib" Aliases="global,framework" />
-  </ItemGroup>
 </Project>
