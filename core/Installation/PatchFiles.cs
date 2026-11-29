@@ -11,7 +11,7 @@ namespace Droute.Core.Installation
 {
     internal static class PatchFiles
     {
-        public static void CopySystemProxy(string destPath)
+        public static void CopySystemProxy(string destPath, string fileName = PatchInstaller.ProxyFileName)
         {
             if (!Environment.Is64BitOperatingSystem)
                 throw new PlatformNotSupportedException("Droute requires 64-bit Windows.");
@@ -20,7 +20,7 @@ namespace Droute.Core.Installation
                 ? Environment.GetFolderPath(Environment.SpecialFolder.System)
                 : Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.Windows), "Sysnative");
 
-            File.Copy(Path.Combine(sourceFolder, PatchInstaller.ProxyFileName), destPath, true);
+            File.Copy(Path.Combine(sourceFolder, fileName), destPath, true);
         }
 
         public static void AddLibraryImport(string filePath)

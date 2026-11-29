@@ -53,9 +53,11 @@ namespace Droute.Core.Installation
                 throw new ArgumentNullException(nameof(files));
 
             Report(onProgress, 15, "Installing Discord patch...");
+            RustHookInstaller.Validate(installation);
             InstallPatch(installation.AppDirectory, files.NativeLibrary, files.WeaveLibrary, onWarning);
 
             Report(onProgress, 65, "Configuring recovery after Discord updates...");
+            RustHookInstaller.Install(installation, files, onWarning);
             SquirrelHookInstaller.InstallIfAvailable(installation.RootDirectory, files.SquirrelHook, files.SquirrelConfig, onWarning);
         }
 
@@ -162,6 +164,7 @@ namespace Droute.Core.Installation
         {
             string root = Path.GetFullPath(rootDirectory);
             Report(onProgress, 15, "Removing update recovery...");
+            RustHookInstaller.UninstallFromRoot(root);
             SquirrelHookInstaller.Uninstall(root);
 
             string appDirectory;
@@ -180,6 +183,7 @@ namespace Droute.Core.Installation
                 throw new ArgumentNullException(nameof(installation));
 
             Report(onProgress, 15, "Removing update recovery...");
+            RustHookInstaller.Uninstall(installation.RootDirectory, installation.Branch);
             SquirrelHookInstaller.Uninstall(installation.RootDirectory);
             Report(onProgress, 50, "Removing Discord patch...");
             UninstallPatch(installation.AppDirectory);

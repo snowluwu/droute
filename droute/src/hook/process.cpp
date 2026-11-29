@@ -7,7 +7,8 @@ namespace droute {
     std::wstring g_ourDir;
 
     namespace Hooks {
-        decltype(&CreateProcessW) Real_CreateProcessW = CreateProcessW;
+        decltype(&CreateProcessW) Real_CreateProcessW = nullptr;
+        decltype(&CreateProcessW) Real_SystemCreateProcessW = nullptr;
     }
 
     static bool IsDiscordApp(const std::wstring& name) {
@@ -16,14 +17,36 @@ namespace droute {
     }
 
     bool InstallProcessHook() {
-        if (MH_Initialize() != MH_OK)
+        HMODULE local = GetModuleHandleW(L"kernel32.dll");
+        wchar_t path[MAX_PATH];
+        UINT length = GetSystemDirectoryW(path, _countof(path));
+        if (!local || !length || length >= _countof(path) ||
+            wcscat_s(path, L"\\kernel32.dll") != 0)
             return false;
-        if (MH_CreateHookApi(L"kernel32.dll", "CreateProcessW", Mine_CreateProcessW,
-                             reinterpret_cast<void**>(&Hooks::Real_CreateProcessW)) != MH_OK ||
-            MH_EnableHook(MH_ALL_HOOKS) != MH_OK) {
-            MH_Uninitialize();
+        HMODULE system = LoadLibraryW(path);
+        if (!system)
+            return false;
+        void* localTarget = reinterpret_cast<void*>(GetProcAddress(local, "CreateProcessW"));
+        void* systemTarget = reinterpret_cast<void*>(GetProcAddress(system, "CreateProcessW"));
+        if (!localTarget || !systemTarget) {
+            FreeLibrary(system);
             return false;
         }
+        if (MH_Initialize() != MH_OK) {
+            FreeLibrary(system);
+            return false;
+        }
+        if (MH_CreateHook(localTarget, Mine_CreateProcessW,
+                          reinterpret_cast<void**>(&Hooks::Real_CreateProcessW)) != MH_OK ||
+            (systemTarget != localTarget &&
+             MH_CreateHook(systemTarget, Mine_SystemCreateProcessW,
+                           reinterpret_cast<void**>(&Hooks::Real_SystemCreateProcessW)) != MH_OK) ||
+            MH_EnableHook(MH_ALL_HOOKS) != MH_OK) {
+            MH_Uninitialize();
+            FreeLibrary(system);
+            return false;
+        }
+        // Keep the module loaded for as long as its detour is active.
         return true;
     }
 
@@ -85,11 +108,12 @@ namespace droute {
 
 }
 
-BOOL WINAPI Mine_CreateProcessW(LPCWSTR lpApplicationName, LPWSTR lpCommandLine,
+static BOOL CreateProcessWithPatch(decltype(&CreateProcessW) real, LPCWSTR lpApplicationName, LPWSTR lpCommandLine,
     LPSECURITY_ATTRIBUTES lpProcessAttributes, LPSECURITY_ATTRIBUTES lpThreadAttributes,
     BOOL bInheritHandles, DWORD dwCreationFlags, LPVOID lpEnvironment, LPCWSTR lpCurrentDirectory,
     LPSTARTUPINFOW lpStartupInfo, LPPROCESS_INFORMATION lpProcessInformation)
 {
+    const DWORD incomingError = GetLastError();
     // deploy before the new process loads version.dll
     std::wstring exePath;
 
@@ -137,20 +161,29 @@ BOOL WINAPI Mine_CreateProcessW(LPCWSTR lpApplicationName, LPWSTR lpCommandLine,
                 LOG_DEBUG("discord launch detected: %S", exePath.c_str());
 
                 const size_t appSeparator = targetDir.find_last_of(L"\\/");
-                const std::wstring appName = targetDir.substr(appSeparator + 1);
-                const std::wstring branchRoot = targetDir.substr(0, appSeparator);
-                const size_t branchSeparator = branchRoot.find_last_of(L"\\/");
-                const std::wstring branchName = branchRoot.substr(branchSeparator + 1);
-                if (appSeparator != std::wstring::npos && appName.compare(0, 4, L"app-") == 0 && appName.size() > 4 &&
-                    _wcsicmp((branchName + L".exe").c_str(), fileName.c_str()) == 0) {
-                    if (!droute::DeployDlls(targetDir))
-                        return FALSE;
+                if (appSeparator != std::wstring::npos) {
+                    const std::wstring appName = targetDir.substr(appSeparator + 1);
+                    if (appName.compare(0, 4, L"app-") == 0 && appName.size() > 4) {
+                        if (!droute::DeployDlls(targetDir))
+                            LOG_ERROR("continuing discord launch after patch deployment failure: %S", targetDir.c_str());
+                    }
                 }
             }
         }
     }
 
-    return droute::Hooks::Real_CreateProcessW(lpApplicationName, lpCommandLine, lpProcessAttributes,
+    SetLastError(incomingError);
+    return real(lpApplicationName, lpCommandLine, lpProcessAttributes,
         lpThreadAttributes, bInheritHandles, dwCreationFlags, lpEnvironment,
         lpCurrentDirectory, lpStartupInfo, lpProcessInformation);
+}
+
+BOOL WINAPI Mine_CreateProcessW(LPCWSTR app, LPWSTR cmd, LPSECURITY_ATTRIBUTES process, LPSECURITY_ATTRIBUTES thread,
+    BOOL inherit, DWORD flags, LPVOID env, LPCWSTR dir, LPSTARTUPINFOW startup, LPPROCESS_INFORMATION info) {
+    return CreateProcessWithPatch(droute::Hooks::Real_CreateProcessW, app, cmd, process, thread, inherit, flags, env, dir, startup, info);
+}
+
+BOOL WINAPI Mine_SystemCreateProcessW(LPCWSTR app, LPWSTR cmd, LPSECURITY_ATTRIBUTES process, LPSECURITY_ATTRIBUTES thread,
+    BOOL inherit, DWORD flags, LPVOID env, LPCWSTR dir, LPSTARTUPINFOW startup, LPPROCESS_INFORMATION info) {
+    return CreateProcessWithPatch(droute::Hooks::Real_SystemCreateProcessW, app, cmd, process, thread, inherit, flags, env, dir, startup, info);
 }
