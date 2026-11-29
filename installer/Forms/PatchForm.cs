@@ -1,5 +1,6 @@
 using Droute.Core.Discord;
 using Droute.Installer.Classes;
+using Droute.Installer.Properties;
 using System;
 using System.Drawing;
 using System.Threading.Tasks;
@@ -30,7 +31,7 @@ namespace Droute.Installer.Forms
             _installation = installation;
 
             this.SelectedBranch = branch;
-            this.Text = _action == PatchAction.Install ? "Droute: Installing Patch..." : "Droute: Removing Patch...";
+            this.Text = _action == PatchAction.Install ? Resources.ResourceManager.GetString("PatchInstalling") : Resources.ResourceManager.GetString("PatchRemoving");
         }
 
         private async void PatchForm_Shown(object sender, EventArgs e)
@@ -64,11 +65,11 @@ namespace Droute.Installer.Forms
 
             if (IsSuccessful)
             {
-                this.Text = "Droute: Operation completed!";
+                this.Text = Resources.ResourceManager.GetString("PatchCompleted");
             }
             else
             {
-                this.Text = "Droute: Operation failed!";
+                this.Text = Resources.ResourceManager.GetString("PatchFailed");
             }
         }
 

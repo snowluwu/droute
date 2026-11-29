@@ -100,5 +100,10 @@ namespace Droute.Installer.Properties {
                 return ((byte[])(obj));
             }
         }
+        internal static string UseInstalledBranch {
+            get {
+                return ResourceManager.GetString("UseInstalledBranch", resourceCulture);
+            }
+        }
     }
 }

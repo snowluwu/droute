@@ -2,16 +2,19 @@
 <SettingsFile xmlns="http://schemas.microsoft.com/VisualStudio/2004/01/settings" CurrentProfile="(Default)" GeneratedClassNamespace="Droute.Installer.Properties" GeneratedClassName="Settings">
   <Profiles />
   <Settings>
-    <Setting Name="AutoRestartPatch" Type="System.Boolean" Scope="User">
+    <Setting Name="ManageDiscordDuringPatch" Type="System.Boolean" Scope="User">
       <Value Profile="(Default)">True</Value>
     </Setting>
-    <Setting Name="AutoRestartConfig" Type="System.Boolean" Scope="User">
+    <Setting Name="RestartDiscordOnProxyChange" Type="System.Boolean" Scope="User">
       <Value Profile="(Default)">True</Value>
     </Setting>
-    <Setting Name="DiscordBranch" Type="System.String" Scope="User">
+    <Setting Name="SelectedDiscordBranch" Type="System.String" Scope="User">
       <Value Profile="(Default)">Stable</Value>
     </Setting>
-    <Setting Name="DiscordPath" Type="System.String" Scope="User">
+    <Setting Name="CustomDiscordRootDirectory" Type="System.String" Scope="User">
+      <Value Profile="(Default)" />
+    </Setting>
+    <Setting Name="InterfaceLanguage" Type="System.String" Scope="User">
       <Value Profile="(Default)" />
     </Setting>
   </Settings>

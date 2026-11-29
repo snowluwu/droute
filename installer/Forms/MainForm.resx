@@ -1,4 +1,4 @@
-﻿<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="utf-8"?>
 <root>
   <!-- 
     Microsoft ResX Schema 
@@ -126,7 +126,7 @@
     <value>6, 316</value>
   </data>
   <data name="openLogsButton.Size" type="System.Drawing.Size, System.Drawing">
-    <value>413, 26</value>
+    <value>463, 26</value>
   </data>
   <assembly alias="mscorlib" name="mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" />
   <data name="openLogsButton.TabIndex" type="System.Int32, mscorlib">
@@ -151,10 +151,10 @@
     <value>Top, Right</value>
   </data>
   <data name="removePatchButton.Location" type="System.Drawing.Point, System.Drawing">
-    <value>215, 274</value>
+    <value>266, 274</value>
   </data>
   <data name="removePatchButton.Size" type="System.Drawing.Size, System.Drawing">
-    <value>204, 36</value>
+    <value>203, 36</value>
   </data>
   <data name="removePatchButton.TabIndex" type="System.Int32, mscorlib">
     <value>3</value>
@@ -181,7 +181,7 @@
     <value>6, 274</value>
   </data>
   <data name="installPatchButton.Size" type="System.Drawing.Size, System.Drawing">
-    <value>204, 36</value>
+    <value>254, 36</value>
   </data>
   <data name="installPatchButton.TabIndex" type="System.Int32, mscorlib">
     <value>2</value>
@@ -208,19 +208,16 @@
     <value>Top, Right</value>
   </data>
   <data name="browseBranchButton.Location" type="System.Drawing.Point, System.Drawing">
-    <value>221, 63</value>
+    <value>293, 63</value>
   </data>
   <data name="browseBranchButton.Size" type="System.Drawing.Size, System.Drawing">
-    <value>180, 27</value>
+    <value>164, 27</value>
   </data>
   <data name="browseBranchButton.TabIndex" type="System.Int32, mscorlib">
     <value>6</value>
   </data>
   <data name="browseBranchButton.Text" xml:space="preserve">
     <value>Choose folder…</value>
-  </data>
-  <data name="UseInstalledBranch" xml:space="preserve">
-    <value>Use installed branch</value>
   </data>
   <data name="&gt;&gt;browseBranchButton.Name" xml:space="preserve">
     <value>browseBranchButton</value>
@@ -247,10 +244,10 @@
     <value>PTB</value>
   </data>
   <data name="branchesComboBox.Location" type="System.Drawing.Point, System.Drawing">
-    <value>88, 66</value>
+    <value>98, 66</value>
   </data>
   <data name="branchesComboBox.Size" type="System.Drawing.Size, System.Drawing">
-    <value>121, 21</value>
+    <value>189, 21</value>
   </data>
   <data name="branchesComboBox.TabIndex" type="System.Int32, mscorlib">
     <value>5</value>
@@ -355,7 +352,7 @@
     <value>6, 171</value>
   </data>
   <data name="groupBox2.Size" type="System.Drawing.Size, System.Drawing">
-    <value>409, 97</value>
+    <value>463, 97</value>
   </data>
   <data name="groupBox2.TabIndex" type="System.Int32, mscorlib">
     <value>1</value>
@@ -412,7 +409,7 @@
     <value>147, 127</value>
   </data>
   <data name="applyCfgButton.Size" type="System.Drawing.Size, System.Drawing">
-    <value>256, 26</value>
+    <value>310, 26</value>
   </data>
   <data name="applyCfgButton.TabIndex" type="System.Int32, mscorlib">
     <value>14</value>
@@ -439,10 +436,10 @@
     <value>Top, Left, Right</value>
   </data>
   <data name="passwordTextBox.Location" type="System.Drawing.Point, System.Drawing">
-    <value>65, 29</value>
+    <value>92, 29</value>
   </data>
   <data name="passwordTextBox.Size" type="System.Drawing.Size, System.Drawing">
-    <value>328, 20</value>
+    <value>356, 20</value>
   </data>
   <data name="passwordTextBox.TabIndex" type="System.Int32, mscorlib">
     <value>11</value>
@@ -490,10 +487,10 @@
     <value>Top, Left, Right</value>
   </data>
   <data name="userTextBox.Location" type="System.Drawing.Point, System.Drawing">
-    <value>65, 3</value>
+    <value>92, 3</value>
   </data>
   <data name="userTextBox.Size" type="System.Drawing.Size, System.Drawing">
-    <value>328, 20</value>
+    <value>356, 20</value>
   </data>
   <data name="userTextBox.TabIndex" type="System.Int32, mscorlib">
     <value>9</value>
@@ -541,7 +538,7 @@
     <value>6, 70</value>
   </data>
   <data name="authPanel.Size" type="System.Drawing.Size, System.Drawing">
-    <value>397, 54</value>
+    <value>451, 54</value>
   </data>
   <data name="authPanel.TabIndex" type="System.Int32, mscorlib">
     <value>5</value>
@@ -562,7 +559,7 @@
     <value>Top, Right</value>
   </data>
   <data name="portNumeric.Location" type="System.Drawing.Point, System.Drawing">
-    <value>339, 19</value>
+    <value>395, 18</value>
   </data>
   <data name="portNumeric.Size" type="System.Drawing.Size, System.Drawing">
     <value>62, 20</value>
@@ -589,7 +586,7 @@
     <value>True</value>
   </data>
   <data name="label2.Location" type="System.Drawing.Point, System.Drawing">
-    <value>309, 21</value>
+    <value>357, 21</value>
   </data>
   <data name="label2.Size" type="System.Drawing.Size, System.Drawing">
     <value>32, 13</value>
@@ -619,7 +616,7 @@
     <value>47, 18</value>
   </data>
   <data name="hostTextBox.Size" type="System.Drawing.Size, System.Drawing">
-    <value>256, 20</value>
+    <value>304, 20</value>
   </data>
   <data name="hostTextBox.TabIndex" type="System.Int32, mscorlib">
     <value>2</value>
@@ -694,7 +691,7 @@
     <value>6, 6</value>
   </data>
   <data name="groupBox1.Size" type="System.Drawing.Size, System.Drawing">
-    <value>409, 159</value>
+    <value>463, 159</value>
   </data>
   <data name="groupBox1.TabIndex" type="System.Int32, mscorlib">
     <value>0</value>
@@ -721,7 +718,7 @@
     <value>3, 3, 3, 3</value>
   </data>
   <data name="tabPage1.Size" type="System.Drawing.Size, System.Drawing">
-    <value>425, 346</value>
+    <value>475, 346</value>
   </data>
   <data name="tabPage1.TabIndex" type="System.Int32, mscorlib">
     <value>0</value>
@@ -741,6 +738,120 @@
   <data name="&gt;&gt;tabPage1.ZOrder" xml:space="preserve">
     <value>0</value>
   </data>
+  <data name="systemLanguageRadioButton.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="systemLanguageRadioButton.Location" type="System.Drawing.Point, System.Drawing">
+    <value>327, 68</value>
+  </data>
+  <data name="systemLanguageRadioButton.Size" type="System.Drawing.Size, System.Drawing">
+    <value>94, 17</value>
+  </data>
+  <data name="systemLanguageRadioButton.TabIndex" type="System.Int32, mscorlib">
+    <value>16</value>
+  </data>
+  <data name="systemLanguageRadioButton.Text" xml:space="preserve">
+    <value>System default</value>
+  </data>
+  <data name="&gt;&gt;systemLanguageRadioButton.Name" xml:space="preserve">
+    <value>systemLanguageRadioButton</value>
+  </data>
+  <data name="&gt;&gt;systemLanguageRadioButton.Type" xml:space="preserve">
+    <value>System.Windows.Forms.RadioButton, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;systemLanguageRadioButton.Parent" xml:space="preserve">
+    <value>tabPage2</value>
+  </data>
+  <data name="&gt;&gt;systemLanguageRadioButton.ZOrder" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <data name="zhRadioButton.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="zhRadioButton.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="zhRadioButton.Location" type="System.Drawing.Point, System.Drawing">
+    <value>248, 68</value>
+  </data>
+  <data name="zhRadioButton.Size" type="System.Drawing.Size, System.Drawing">
+    <value>73, 17</value>
+  </data>
+  <data name="zhRadioButton.TabIndex" type="System.Int32, mscorlib">
+    <value>15</value>
+  </data>
+  <data name="zhRadioButton.Text" xml:space="preserve">
+    <value>简体中文</value>
+  </data>
+  <data name="&gt;&gt;zhRadioButton.Name" xml:space="preserve">
+    <value>zhRadioButton</value>
+  </data>
+  <data name="&gt;&gt;zhRadioButton.Type" xml:space="preserve">
+    <value>System.Windows.Forms.RadioButton, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;zhRadioButton.Parent" xml:space="preserve">
+    <value>tabPage2</value>
+  </data>
+  <data name="&gt;&gt;zhRadioButton.ZOrder" xml:space="preserve">
+    <value>1</value>
+  </data>
+  <data name="ruRadioButton.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="ruRadioButton.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="ruRadioButton.Location" type="System.Drawing.Point, System.Drawing">
+    <value>175, 68</value>
+  </data>
+  <data name="ruRadioButton.Size" type="System.Drawing.Size, System.Drawing">
+    <value>67, 17</value>
+  </data>
+  <data name="ruRadioButton.TabIndex" type="System.Int32, mscorlib">
+    <value>14</value>
+  </data>
+  <data name="ruRadioButton.Text" xml:space="preserve">
+    <value>Русский</value>
+  </data>
+  <data name="&gt;&gt;ruRadioButton.Name" xml:space="preserve">
+    <value>ruRadioButton</value>
+  </data>
+  <data name="&gt;&gt;ruRadioButton.Type" xml:space="preserve">
+    <value>System.Windows.Forms.RadioButton, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;ruRadioButton.Parent" xml:space="preserve">
+    <value>tabPage2</value>
+  </data>
+  <data name="&gt;&gt;ruRadioButton.ZOrder" xml:space="preserve">
+    <value>2</value>
+  </data>
+  <data name="enRadioButton.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="enRadioButton.Location" type="System.Drawing.Point, System.Drawing">
+    <value>108, 68</value>
+  </data>
+  <data name="enRadioButton.Size" type="System.Drawing.Size, System.Drawing">
+    <value>59, 17</value>
+  </data>
+  <data name="enRadioButton.TabIndex" type="System.Int32, mscorlib">
+    <value>13</value>
+  </data>
+  <data name="enRadioButton.Text" xml:space="preserve">
+    <value>English</value>
+  </data>
+  <data name="&gt;&gt;enRadioButton.Name" xml:space="preserve">
+    <value>enRadioButton</value>
+  </data>
+  <data name="&gt;&gt;enRadioButton.Type" xml:space="preserve">
+    <value>System.Windows.Forms.RadioButton, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;enRadioButton.Parent" xml:space="preserve">
+    <value>tabPage2</value>
+  </data>
+  <data name="&gt;&gt;enRadioButton.ZOrder" xml:space="preserve">
+    <value>3</value>
+  </data>
   <data name="versionLabel.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
     <value>Top, Right</value>
   </data>
@@ -751,7 +862,7 @@
     <value>Segoe UI, 8.25pt</value>
   </data>
   <data name="versionLabel.Location" type="System.Drawing.Point, System.Drawing">
-    <value>377, 89</value>
+    <value>427, 89</value>
   </data>
   <data name="versionLabel.Size" type="System.Drawing.Size, System.Drawing">
     <value>42, 13</value>
@@ -760,7 +871,7 @@
     <value>12</value>
   </data>
   <data name="versionLabel.Text" xml:space="preserve">
-    <value>v. 1.0.0</value>
+    <value>v. 0.0.0</value>
   </data>
   <data name="&gt;&gt;versionLabel.Name" xml:space="preserve">
     <value>versionLabel</value>
@@ -772,7 +883,7 @@
     <value>tabPage2</value>
   </data>
   <data name="&gt;&gt;versionLabel.ZOrder" xml:space="preserve">
-    <value>0</value>
+    <value>4</value>
   </data>
   <data name="licenseLink.AutoSize" type="System.Boolean, mscorlib">
     <value>True</value>
@@ -781,7 +892,7 @@
     <value>Segoe UI, 8.25pt</value>
   </data>
   <data name="licenseLink.Location" type="System.Drawing.Point, System.Drawing">
-    <value>160, 161</value>
+    <value>229, 163</value>
   </data>
   <data name="licenseLink.Size" type="System.Drawing.Size, System.Drawing">
     <value>56, 13</value>
@@ -805,7 +916,7 @@
     <value>tabPage2</value>
   </data>
   <data name="&gt;&gt;licenseLink.ZOrder" xml:space="preserve">
-    <value>1</value>
+    <value>5</value>
   </data>
   <data name="repoLink.AutoSize" type="System.Boolean, mscorlib">
     <value>True</value>
@@ -814,7 +925,7 @@
     <value>Segoe UI, 8.25pt</value>
   </data>
   <data name="repoLink.Location" type="System.Drawing.Point, System.Drawing">
-    <value>45, 161</value>
+    <value>107, 163</value>
   </data>
   <data name="repoLink.Size" type="System.Drawing.Size, System.Drawing">
     <value>114, 13</value>
@@ -838,7 +949,7 @@
     <value>tabPage2</value>
   </data>
   <data name="&gt;&gt;repoLink.ZOrder" xml:space="preserve">
-    <value>2</value>
+    <value>6</value>
   </data>
   <data name="inspiredLink.AutoSize" type="System.Boolean, mscorlib">
     <value>True</value>
@@ -847,7 +958,7 @@
     <value>Segoe UI, 8.25pt</value>
   </data>
   <data name="inspiredLink.Location" type="System.Drawing.Point, System.Drawing">
-    <value>82, 137</value>
+    <value>107, 138</value>
   </data>
   <data name="inspiredLink.Size" type="System.Drawing.Size, System.Drawing">
     <value>77, 13</value>
@@ -871,19 +982,19 @@
     <value>tabPage2</value>
   </data>
   <data name="&gt;&gt;inspiredLink.ZOrder" xml:space="preserve">
-    <value>3</value>
+    <value>7</value>
   </data>
   <data name="label11.Font" type="System.Drawing.Font, System.Drawing">
     <value>Segoe UI Semibold, 9.75pt, style=Bold</value>
   </data>
   <data name="label11.Location" type="System.Drawing.Point, System.Drawing">
-    <value>3, 132</value>
+    <value>3, 133</value>
   </data>
   <data name="label11.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
     <value>0, 0, 0, 0</value>
   </data>
   <data name="label11.Size" type="System.Drawing.Size, System.Drawing">
-    <value>79, 20</value>
+    <value>98, 20</value>
   </data>
   <data name="label11.TabIndex" type="System.Int32, mscorlib">
     <value>10</value>
@@ -904,19 +1015,19 @@
     <value>tabPage2</value>
   </data>
   <data name="&gt;&gt;label11.ZOrder" xml:space="preserve">
-    <value>4</value>
+    <value>8</value>
   </data>
   <data name="label10.Font" type="System.Drawing.Font, System.Drawing">
     <value>Segoe UI Semibold, 9.75pt, style=Bold</value>
   </data>
   <data name="label10.Location" type="System.Drawing.Point, System.Drawing">
-    <value>3, 157</value>
+    <value>3, 158</value>
   </data>
   <data name="label10.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
     <value>0, 0, 0, 0</value>
   </data>
   <data name="label10.Size" type="System.Drawing.Size, System.Drawing">
-    <value>46, 20</value>
+    <value>98, 20</value>
   </data>
   <data name="label10.TabIndex" type="System.Int32, mscorlib">
     <value>9</value>
@@ -937,13 +1048,13 @@
     <value>tabPage2</value>
   </data>
   <data name="&gt;&gt;label10.ZOrder" xml:space="preserve">
-    <value>5</value>
+    <value>9</value>
   </data>
   <data name="label8.Font" type="System.Drawing.Font, System.Drawing">
     <value>Segoe UI, 9.75pt</value>
   </data>
   <data name="label8.Location" type="System.Drawing.Point, System.Drawing">
-    <value>81, 109</value>
+    <value>107, 111</value>
   </data>
   <data name="label8.Size" type="System.Drawing.Size, System.Drawing">
     <value>68, 20</value>
@@ -964,16 +1075,16 @@
     <value>tabPage2</value>
   </data>
   <data name="&gt;&gt;label8.ZOrder" xml:space="preserve">
-    <value>6</value>
+    <value>10</value>
   </data>
   <data name="label9.Font" type="System.Drawing.Font, System.Drawing">
     <value>Segoe UI Semibold, 9.75pt, style=Bold</value>
   </data>
   <data name="label9.Location" type="System.Drawing.Point, System.Drawing">
-    <value>3, 108</value>
+    <value>3, 109</value>
   </data>
   <data name="label9.Size" type="System.Drawing.Size, System.Drawing">
-    <value>79, 20</value>
+    <value>98, 20</value>
   </data>
   <data name="label9.TabIndex" type="System.Int32, mscorlib">
     <value>6</value>
@@ -994,7 +1105,7 @@
     <value>tabPage2</value>
   </data>
   <data name="&gt;&gt;label9.ZOrder" xml:space="preserve">
-    <value>7</value>
+    <value>11</value>
   </data>
   <data name="label7.Font" type="System.Drawing.Font, System.Drawing">
     <value>Segoe UI, 9.75pt</value>
@@ -1024,7 +1135,7 @@
     <value>tabPage2</value>
   </data>
   <data name="&gt;&gt;label7.ZOrder" xml:space="preserve">
-    <value>8</value>
+    <value>12</value>
   </data>
   <data name="pictureBox1.Image" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
     <value>
@@ -1201,7 +1312,7 @@
     <value>tabPage2</value>
   </data>
   <data name="&gt;&gt;pictureBox1.ZOrder" xml:space="preserve">
-    <value>9</value>
+    <value>13</value>
   </data>
   <data name="label5.AutoSize" type="System.Boolean, mscorlib">
     <value>True</value>
@@ -1234,7 +1345,7 @@
     <value>tabPage2</value>
   </data>
   <data name="&gt;&gt;label5.ZOrder" xml:space="preserve">
-    <value>10</value>
+    <value>14</value>
   </data>
   <data name="tabPage2.Location" type="System.Drawing.Point, System.Drawing">
     <value>4, 22</value>
@@ -1243,7 +1354,7 @@
     <value>3, 3, 3, 3</value>
   </data>
   <data name="tabPage2.Size" type="System.Drawing.Size, System.Drawing">
-    <value>425, 346</value>
+    <value>475, 346</value>
   </data>
   <data name="tabPage2.TabIndex" type="System.Int32, mscorlib">
     <value>1</value>
@@ -1270,7 +1381,7 @@
     <value>8, 8</value>
   </data>
   <data name="tabControl.Size" type="System.Drawing.Size, System.Drawing">
-    <value>433, 372</value>
+    <value>483, 372</value>
   </data>
   <data name="tabControl.TabIndex" type="System.Int32, mscorlib">
     <value>0</value>
@@ -1287,9 +1398,6 @@
   <data name="&gt;&gt;tabControl.ZOrder" xml:space="preserve">
     <value>0</value>
   </data>
-  <metadata name="$this.Language" type="System.Globalization.CultureInfo, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
-    <value>ru-RU</value>
-  </metadata>
   <metadata name="$this.Localizable" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
     <value>True</value>
   </metadata>
@@ -1297,7 +1405,7 @@
     <value>6, 13</value>
   </data>
   <data name="$this.ClientSize" type="System.Drawing.Size, System.Drawing">
-    <value>449, 388</value>
+    <value>499, 388</value>
   </data>
   <data name="$this.Icon" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
     <value>

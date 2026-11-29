@@ -12,13 +12,14 @@ namespace Droute.Installer.Forms
     public partial class MainForm : Form
     {
         private ProxySettings _cfg = null;
-        private readonly ToolTip _targetToolTip;
+
+        internal bool RestartForLanguageChange { get; private set; }
+        internal (string Host, decimal Port, string User, string Password, bool Authentication)? ProxyDraft { get; set; }
 
         public MainForm()
         {
             InitializeComponent();
-            components = components ?? new Container();
-            _targetToolTip = new ToolTip(components);
+            InitializeLanguageOptions();
 
             _cfg = new ProxySettings(false);
 
@@ -29,9 +30,35 @@ namespace Droute.Installer.Forms
             }
             catch (Exception ex)
             {
-                MessageBox.Show($"Error on load configuration: \"{ex.Message}\"\nDefault settings will be loaded.", "Error on load configuration",
+                MessageBox.Show(string.Format(Resources.ResourceManager.GetString("ConfigurationLoadDetails"), ex.Message), Resources.ResourceManager.GetString("ConfigurationLoadError"),
                     MessageBoxButtons.OK, MessageBoxIcon.Error);
                 _cfg = new ProxySettings(false);
+            }
+        }
+
+        private void InitializeLanguageOptions()
+        {
+            var language = Settings.Default.InterfaceLanguage;
+            var selected = language == "en" ? enRadioButton :
+                language == "ru" ? ruRadioButton :
+                language == "zh-Hans" ? zhRadioButton : systemLanguageRadioButton;
+
+            selected.Checked = true;
+
+            foreach (var button in new[] { enRadioButton, ruRadioButton, zhRadioButton, systemLanguageRadioButton })
+            {
+                button.CheckedChanged += (sender, args) =>
+                {
+                    if (!button.Checked || RestartForLanguageChange)
+                        return;
+
+                    Settings.Default.InterfaceLanguage = (string)button.Tag;
+                    Settings.Default.Save();
+
+                    ProxyDraft = (hostTextBox.Text, portNumeric.Value, userTextBox.Text, passwordTextBox.Text, authCheckBox.Checked);
+                    RestartForLanguageChange = true;
+                    BeginInvoke(new Action(Close));
+                };
             }
         }
 
@@ -53,6 +80,17 @@ namespace Droute.Installer.Forms
 
             if (string.IsNullOrEmpty(_cfg.User) && string.IsNullOrEmpty(_cfg.Password))
                 authCheckBox.Checked = false;
+
+            if (ProxyDraft.HasValue)
+            {
+                var draft = ProxyDraft.Value;
+                hostTextBox.Text = draft.Host;
+                portNumeric.Value = draft.Port;
+                userTextBox.Text = draft.User;
+                passwordTextBox.Text = draft.Password;
+                authCheckBox.Checked = draft.Authentication;
+                tabControl.SelectedTab = tabPage2;
+            }
 
             this.LoadDiscordActionSettings();
 
@@ -78,7 +116,7 @@ namespace Droute.Installer.Forms
             UpdateTargetControls();
             branchesComboBox.SelectionChangeCommitted += (control, args) =>
             {
-                Settings.Default.DiscordBranch = GetSelectedBranch().ToString();
+                Settings.Default.SelectedDiscordBranch = GetSelectedBranch().ToString();
                 Settings.Default.Save();
             };
 
@@ -92,7 +130,7 @@ namespace Droute.Installer.Forms
 
             try
             {
-                if (Settings.Default.AutoRestartConfig && TryGetCustomInstallation(out var installation))
+                if (Settings.Default.RestartDiscordOnProxyChange && TryGetCustomInstallation(out var installation))
                 {
                     DiscordBranch branch = installation?.Branch ?? GetSelectedBranch();
                     if (Discord.IsRunning(branch, installation?.RootDirectory))
@@ -101,17 +139,17 @@ namespace Droute.Installer.Forms
             }
             catch (Exception ex)
             {
-                MessageBox.Show(ex.Message, "Unable to restart Discord", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+                MessageBox.Show(ex.Message, Resources.ResourceManager.GetString("DiscordRestartError"), MessageBoxButtons.OK, MessageBoxIcon.Warning);
             }
 
-            MessageBox.Show("Config has been applied!",
-                "Droute: apply changes", MessageBoxButtons.OK, MessageBoxIcon.Information);
+            MessageBox.Show(Resources.ResourceManager.GetString("ConfigurationApplied"),
+                Resources.ResourceManager.GetString("ApplyConfigurationTitle"), MessageBoxButtons.OK, MessageBoxIcon.Information);
         }
 
         private void discordActionsCheckbox_CheckedChanged(object sender, EventArgs e)
         {
-            Settings.Default.AutoRestartPatch = autoRestartPatchCheckbox.Checked;
-            Settings.Default.AutoRestartConfig = autoRestartConfigCheckbox.Checked;
+            Settings.Default.ManageDiscordDuringPatch = autoRestartPatchCheckbox.Checked;
+            Settings.Default.RestartDiscordOnProxyChange = autoRestartConfigCheckbox.Checked;
             Settings.Default.Save();
         }
 
@@ -149,8 +187,8 @@ namespace Droute.Installer.Forms
             catch (Exception ex)
             {
                 Trace.WriteLine($"error opening logs folder: {ex}");
-                MessageBox.Show($"Unable to open the logs folder.\n\n{ex.Message}",
-                    "Droute: logs", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                MessageBox.Show(string.Format(Resources.ResourceManager.GetString("OpenLogsError"), ex.Message),
+                    Resources.ResourceManager.GetString("LogsTitle"), MessageBoxButtons.OK, MessageBoxIcon.Error);
             }
         }
 
@@ -178,7 +216,7 @@ namespace Droute.Installer.Forms
             }
             catch (Exception ex)
             {
-                MessageBox.Show(ex.Message, "Droute: configuration", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                MessageBox.Show(ex.Message, Resources.ResourceManager.GetString("ConfigurationTitle"), MessageBoxButtons.OK, MessageBoxIcon.Error);
                 return false;
             }
         }
@@ -195,15 +233,15 @@ namespace Droute.Installer.Forms
             try
             {
                 restartDiscord = action == PatchForm.PatchAction.Install &&
-                    Settings.Default.AutoRestartPatch && Discord.IsRunning(branch, root);
+                    Settings.Default.ManageDiscordDuringPatch && Discord.IsRunning(branch, root);
             }
             catch (Exception ex)
             {
-                MessageBox.Show(ex.Message, "Unable to check Discord processes", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+                MessageBox.Show(ex.Message, Resources.ResourceManager.GetString("DiscordProcessCheckError"), MessageBoxButtons.OK, MessageBoxIcon.Warning);
                 return;
             }
 
-            if (Settings.Default.AutoRestartPatch && !this.CloseDiscord(branch, root))
+            if (Settings.Default.ManageDiscordDuringPatch && !this.CloseDiscord(branch, root))
                 return;
 
             using (var frm = new PatchForm(action, branch, installation))
@@ -220,8 +258,8 @@ namespace Droute.Installer.Forms
             autoRestartPatchCheckbox.CheckedChanged -= discordActionsCheckbox_CheckedChanged;
             autoRestartConfigCheckbox.CheckedChanged -= discordActionsCheckbox_CheckedChanged;
 
-            autoRestartPatchCheckbox.Checked = Settings.Default.AutoRestartPatch;
-            autoRestartConfigCheckbox.Checked = Settings.Default.AutoRestartConfig;
+            autoRestartPatchCheckbox.Checked = Settings.Default.ManageDiscordDuringPatch;
+            autoRestartConfigCheckbox.Checked = Settings.Default.RestartDiscordOnProxyChange;
 
             autoRestartPatchCheckbox.CheckedChanged += discordActionsCheckbox_CheckedChanged;
             autoRestartConfigCheckbox.CheckedChanged += discordActionsCheckbox_CheckedChanged;
@@ -248,14 +286,14 @@ namespace Droute.Installer.Forms
                 if (Discord.KillAndWait(branch, rootDirectory: root))
                     return true;
 
-                MessageBox.Show("Discord did not exit in time. Close it manually and try again.",
-                    "Unable to close Discord", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+                MessageBox.Show(Resources.ResourceManager.GetString("DiscordCloseTimeout"),
+                    Resources.ResourceManager.GetString("DiscordCloseError"), MessageBoxButtons.OK, MessageBoxIcon.Warning);
             }
             catch (Exception ex)
             {
                 Trace.WriteLine($"error during Discord shutdown: {ex}");
-                MessageBox.Show($"Unable to close Discord {branch}.\nError: \"{ex.Message}\"",
-                    "Unable to close Discord", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+                MessageBox.Show(string.Format(Resources.ResourceManager.GetString("DiscordCloseDetails"), branch, ex.Message),
+                    Resources.ResourceManager.GetString("DiscordCloseError"), MessageBoxButtons.OK, MessageBoxIcon.Warning);
             }
 
             return false;
@@ -270,14 +308,14 @@ namespace Droute.Installer.Forms
             catch (Exception ex)
             {
                 Trace.WriteLine($"error during Discord launch: {ex.ToString()}");
-                MessageBox.Show(ex.Message, "Unable to launch Discord", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+                MessageBox.Show(ex.Message, Resources.ResourceManager.GetString("DiscordLaunchError"), MessageBoxButtons.OK, MessageBoxIcon.Warning);
             }
         }
 
         private void resetCfgBtn_Click(object sender, EventArgs e)
         {
-            DialogResult result = MessageBox.Show("Droute settings will be deleted from registry. At the same time, patch itself will not be affected.",
-                "Are you sure?", MessageBoxButtons.YesNo, MessageBoxIcon.Warning);
+            DialogResult result = MessageBox.Show(Resources.ResourceManager.GetString("ResetConfirmation"),
+                Resources.ResourceManager.GetString("ResetTitle"), MessageBoxButtons.YesNo, MessageBoxIcon.Warning);
 
             if (result == DialogResult.Yes)
             {
@@ -288,7 +326,7 @@ namespace Droute.Installer.Forms
                 }
                 catch (Exception ex)
                 {
-                    MessageBox.Show(ex.Message, "Droute: configuration", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                    MessageBox.Show(ex.Message, Resources.ResourceManager.GetString("ConfigurationTitle"), MessageBoxButtons.OK, MessageBoxIcon.Error);
                 }
             }
         }
@@ -298,56 +336,50 @@ namespace Droute.Installer.Forms
             if (branchesComboBox.SelectedItem is string previousPath)
                 branchesComboBox.Items.Remove(previousPath);
 
-            string path = Settings.Default.DiscordPath;
+            string path = Settings.Default.CustomDiscordRootDirectory;
             bool custom = !string.IsNullOrEmpty(path);
             branchesComboBox.Enabled = !custom;
 
             var resources = new ComponentResourceManager(typeof(MainForm));
-            browseBranchButton.Text = resources.GetString(custom ? "UseInstalledBranch" : "browseBranchButton.Text");
-            _targetToolTip.SetToolTip(browseBranchButton, custom ? path : null);
+            browseBranchButton.Text = custom
+                ? Resources.UseInstalledBranch
+                : resources.GetString(nameof(browseBranchButton) + ".Text");
 
             if (custom)
-            {
                 branchesComboBox.SelectedIndex = branchesComboBox.Items.Add(path);
-            }
-            else if (Enum.TryParse(Settings.Default.DiscordBranch, out DiscordBranch branch) &&
-                branchesComboBox.Items.Contains(branch))
-            {
+            else if (Enum.TryParse(Settings.Default.SelectedDiscordBranch, out DiscordBranch branch) && branchesComboBox.Items.Contains(branch))
                 branchesComboBox.SelectedItem = branch;
-            }
             else
-            {
                 branchesComboBox.SelectedIndex = 0;
-            }
         }
 
         private bool TryGetCustomInstallation(out DiscordInstallation installation)
         {
             installation = null;
-            if (string.IsNullOrEmpty(Settings.Default.DiscordPath))
+            if (string.IsNullOrEmpty(Settings.Default.CustomDiscordRootDirectory))
                 return true;
 
             try
             {
-                installation = DiscordInstallation.Open(Settings.Default.DiscordPath);
+                installation = DiscordInstallation.Open(Settings.Default.CustomDiscordRootDirectory);
                 return true;
             }
             catch (Exception ex)
             {
-                MessageBox.Show(this, ex.Message, "Invalid Discord folder", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+                MessageBox.Show(this, ex.Message, Resources.ResourceManager.GetString("InvalidDiscordFolder"), MessageBoxButtons.OK, MessageBoxIcon.Warning);
                 return false;
             }
         }
 
         private void browseBranchButton_Click(object sender, EventArgs e)
         {
-            if (!string.IsNullOrEmpty(Settings.Default.DiscordPath))
-                Settings.Default.DiscordPath = string.Empty;
+            if (!string.IsNullOrEmpty(Settings.Default.CustomDiscordRootDirectory))
+                Settings.Default.CustomDiscordRootDirectory = string.Empty;
             else
             {
                 using (var dialog = new FolderBrowserDialog())
                 {
-                    dialog.Description = "Select the Discord root folder containing app-* folders.";
+                    dialog.Description = Resources.ResourceManager.GetString("DiscordFolderDescription");
                     dialog.ShowNewFolderButton = false;
 
                     if (dialog.ShowDialog(this) != DialogResult.OK)
@@ -356,12 +388,12 @@ namespace Droute.Installer.Forms
                     try
                     {
                         var installation = DiscordInstallation.Open(dialog.SelectedPath);
-                        Settings.Default.DiscordBranch = GetSelectedBranch().ToString();
-                        Settings.Default.DiscordPath = installation.RootDirectory;
+                        Settings.Default.SelectedDiscordBranch = GetSelectedBranch().ToString();
+                        Settings.Default.CustomDiscordRootDirectory = installation.RootDirectory;
                     }
                     catch (Exception ex)
                     {
-                        MessageBox.Show(this, ex.Message, "Invalid Discord folder", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+                        MessageBox.Show(this, ex.Message, Resources.ResourceManager.GetString("InvalidDiscordFolder"), MessageBoxButtons.OK, MessageBoxIcon.Warning);
                         return;
                     }
                 }

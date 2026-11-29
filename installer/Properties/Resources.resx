@@ -130,4 +130,74 @@
   <data name="WeaveProxy" type="System.Resources.ResXFileRef, System.Windows.Forms">
     <value>..\Resources\weave_proxy.dll;System.Byte[], mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </data>
+  <data name="ConfigurationLoadError" xml:space="preserve">
+    <value>Error on load configuration</value>
+  </data>
+  <data name="ConfigurationLoadDetails" xml:space="preserve">
+    <value>Error on load configuration: "{0}"
+Default settings will be loaded.</value>
+  </data>
+  <data name="DiscordRestartError" xml:space="preserve">
+    <value>Unable to restart Discord</value>
+  </data>
+  <data name="ConfigurationApplied" xml:space="preserve">
+    <value>Config has been applied!</value>
+  </data>
+  <data name="ApplyConfigurationTitle" xml:space="preserve">
+    <value>Droute: apply changes</value>
+  </data>
+  <data name="OpenLogsError" xml:space="preserve">
+    <value>Unable to open the logs folder.
+
+{0}</value>
+  </data>
+  <data name="LogsTitle" xml:space="preserve">
+    <value>Droute: logs</value>
+  </data>
+  <data name="ConfigurationTitle" xml:space="preserve">
+    <value>Droute: configuration</value>
+  </data>
+  <data name="DiscordProcessCheckError" xml:space="preserve">
+    <value>Unable to check Discord processes</value>
+  </data>
+  <data name="DiscordCloseTimeout" xml:space="preserve">
+    <value>Discord did not exit in time. Close it manually and try again.</value>
+  </data>
+  <data name="DiscordCloseError" xml:space="preserve">
+    <value>Unable to close Discord</value>
+  </data>
+  <data name="DiscordCloseDetails" xml:space="preserve">
+    <value>Unable to close Discord {0}.
+Error: "{1}"</value>
+  </data>
+  <data name="DiscordLaunchError" xml:space="preserve">
+    <value>Unable to launch Discord</value>
+  </data>
+  <data name="ResetConfirmation" xml:space="preserve">
+    <value>Droute settings will be deleted from registry. At the same time, patch itself will not be affected.</value>
+  </data>
+  <data name="ResetTitle" xml:space="preserve">
+    <value>Are you sure?</value>
+  </data>
+  <data name="InvalidDiscordFolder" xml:space="preserve">
+    <value>Invalid Discord folder</value>
+  </data>
+  <data name="DiscordFolderDescription" xml:space="preserve">
+    <value>Select the Discord root folder containing app-* folders.</value>
+  </data>
+  <data name="PatchInstalling" xml:space="preserve">
+    <value>Droute: Installing Patch...</value>
+  </data>
+  <data name="PatchRemoving" xml:space="preserve">
+    <value>Droute: Removing Patch...</value>
+  </data>
+  <data name="PatchCompleted" xml:space="preserve">
+    <value>Droute: Operation completed!</value>
+  </data>
+  <data name="PatchFailed" xml:space="preserve">
+    <value>Droute: Operation failed!</value>
+  </data>
+  <data name="UseInstalledBranch" xml:space="preserve">
+    <value>Choose branch</value>
+  </data>
 </root>

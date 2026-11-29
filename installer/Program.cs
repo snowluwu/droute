@@ -3,12 +3,17 @@ using CommandLine.Text;
 using Droute.Core.Discord;
 using Droute.Installer.Classes;
 using Droute.Installer.Forms;
+using Droute.Installer.Properties;
 using System;
 using System.Collections.Generic;
+using System.Configuration;
+using System.Globalization;
+using System.IO;
 using System.Linq;
 using System.Runtime.InteropServices;
 using System.Threading;
 using System.Windows.Forms;
+using System.Xml.Linq;
 
 namespace Droute.Installer
 {
@@ -75,9 +80,77 @@ namespace Droute.Installer
                 return;
             }
 
+            MigrateInstallerSettings();
+            var systemLanguage = Thread.CurrentThread.CurrentUICulture;
             Application.EnableVisualStyles();
             Application.SetCompatibleTextRenderingDefault(false);
-            Application.Run(new MainForm());
+
+            (string Host, decimal Port, string User, string Password, bool Authentication)? proxyDraft = null;
+            while (true)
+            {
+                string language = Settings.Default.InterfaceLanguage;
+                var selectedCulture = language == "en" || language == "ru" || language == "zh-Hans"
+                    ? CultureInfo.GetCultureInfo(language)
+                    : null;
+                CultureInfo.DefaultThreadCurrentUICulture = selectedCulture;
+                Thread.CurrentThread.CurrentUICulture = selectedCulture ?? systemLanguage;
+
+                using (var form = new MainForm { ProxyDraft = proxyDraft })
+                {
+                    Application.Run(form);
+                    if (!form.RestartForLanguageChange)
+                        break;
+
+                    proxyDraft = form.ProxyDraft;
+                }
+            }
+        }
+
+        private static void MigrateInstallerSettings()
+        {
+            string path = ConfigurationManager.OpenExeConfiguration(ConfigurationUserLevel.PerUserRoamingAndLocal).FilePath;
+            if (!File.Exists(path))
+                return;
+
+            var section = XDocument.Load(path).Root.Element("userSettings")?.Element(typeof(Settings).FullName);
+            if (section == null)
+                return;
+
+            var settings = Settings.Default;
+            bool changed = false;
+            foreach (var pair in new[]
+            {
+                ("AutoRestartPatch", nameof(Settings.ManageDiscordDuringPatch)),
+                ("AutoRestartConfig", nameof(Settings.RestartDiscordOnProxyChange)),
+                ("DiscordBranch", nameof(Settings.SelectedDiscordBranch)),
+                ("DiscordPath", nameof(Settings.CustomDiscordRootDirectory))
+            })
+            {
+                var entries = section.Elements("setting");
+                if (entries.Any(entry => (string)entry.Attribute("name") == pair.Item2))
+                    continue;
+
+                string oldValue = entries.FirstOrDefault(entry => (string)entry.Attribute("name") == pair.Item1)?.Element("value")?.Value;
+                if (oldValue == null)
+                    continue;
+
+                if (settings.Properties[pair.Item2].PropertyType == typeof(bool))
+                {
+                    if (!bool.TryParse(oldValue, out bool enabled))
+                        continue;
+
+                    settings[pair.Item2] = enabled;
+                }
+                else
+                {
+                    settings[pair.Item2] = oldValue;
+                }
+
+                changed = true;
+            }
+
+            if (changed)
+                settings.Save();
         }
 
         private static void CliActions(CliOptions opts)

@@ -1,4 +1,4 @@
-﻿<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="utf-8"?>
 <root>
   <!-- 
     Microsoft ResX Schema 
@@ -132,10 +132,10 @@
   <data name="installPatchButton.Text" xml:space="preserve">
     <value>Установить</value>
   </data>
-  <assembly alias="System.Drawing" name="System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a" />
-  <data name="branchesComboBox.Location" type="System.Drawing.Point, System.Drawing">
-    <value>94, 66</value>
+  <data name="browseBranchButton.Text" xml:space="preserve">
+    <value>Выбрать папку…</value>
   </data>
+  <assembly alias="System.Drawing" name="System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a" />
   <data name="label6.Size" type="System.Drawing.Size, System.Drawing">
     <value>87, 13</value>
   </data>
@@ -163,23 +163,11 @@
   <data name="applyCfgButton.Text" xml:space="preserve">
     <value>Применить</value>
   </data>
-  <data name="passwordTextBox.Location" type="System.Drawing.Point, System.Drawing">
-    <value>92, 29</value>
-  </data>
-  <data name="passwordTextBox.Size" type="System.Drawing.Size, System.Drawing">
-    <value>302, 20</value>
-  </data>
   <data name="label4.Size" type="System.Drawing.Size, System.Drawing">
     <value>48, 13</value>
   </data>
   <data name="label4.Text" xml:space="preserve">
     <value>Пароль:</value>
-  </data>
-  <data name="userTextBox.Location" type="System.Drawing.Point, System.Drawing">
-    <value>92, 3</value>
-  </data>
-  <data name="userTextBox.Size" type="System.Drawing.Size, System.Drawing">
-    <value>302, 20</value>
   </data>
   <data name="label3.Size" type="System.Drawing.Size, System.Drawing">
     <value>86, 13</value>
@@ -193,8 +181,14 @@
   <data name="authCheckBox.Text" xml:space="preserve">
     <value>Авторизация</value>
   </data>
+  <data name="systemLanguageRadioButton.Size" type="System.Drawing.Size, System.Drawing">
+    <value>99, 17</value>
+  </data>
+  <data name="systemLanguageRadioButton.Text" xml:space="preserve">
+    <value>Как в системе</value>
+  </data>
   <data name="licenseLink.Location" type="System.Drawing.Point, System.Drawing">
-    <value>188, 163</value>
+    <value>258, 163</value>
   </data>
   <data name="licenseLink.Size" type="System.Drawing.Size, System.Drawing">
     <value>71, 13</value>
@@ -203,7 +197,7 @@
     <value>[ Лицензия ]</value>
   </data>
   <data name="repoLink.Location" type="System.Drawing.Point, System.Drawing">
-    <value>59, 163</value>
+    <value>122, 163</value>
   </data>
   <data name="repoLink.Size" type="System.Drawing.Size, System.Drawing">
     <value>130, 13</value>
@@ -212,31 +206,25 @@
     <value>[ Репозиторий GitHub ]</value>
   </data>
   <data name="inspiredLink.Location" type="System.Drawing.Point, System.Drawing">
-    <value>105, 137</value>
-  </data>
-  <data name="label11.Location" type="System.Drawing.Point, System.Drawing">
-    <value>3, 133</value>
+    <value>122, 138</value>
   </data>
   <data name="label11.Size" type="System.Drawing.Size, System.Drawing">
-    <value>108, 20</value>
+    <value>116, 20</value>
   </data>
   <data name="label11.Text" xml:space="preserve">
     <value>Вдохновление:</value>
   </data>
-  <data name="label10.Location" type="System.Drawing.Point, System.Drawing">
-    <value>3, 158</value>
-  </data>
   <data name="label10.Size" type="System.Drawing.Size, System.Drawing">
-    <value>65, 20</value>
+    <value>116, 20</value>
   </data>
   <data name="label10.Text" xml:space="preserve">
     <value>Ссылки:</value>
   </data>
   <data name="label8.Location" type="System.Drawing.Point, System.Drawing">
-    <value>77, 111</value>
+    <value>122, 111</value>
   </data>
-  <data name="label9.Location" type="System.Drawing.Point, System.Drawing">
-    <value>3, 109</value>
+  <data name="label9.Size" type="System.Drawing.Size, System.Drawing">
+    <value>116, 20</value>
   </data>
   <data name="label9.Text" xml:space="preserve">
     <value>Создатель:</value>
@@ -487,11 +475,5 @@
   </data>
   <data name="$this.Text" xml:space="preserve">
     <value>Droute: Прокси для Discord</value>
-  </data>
-  <data name="browseBranchButton.Text" xml:space="preserve">
-    <value>Выбрать папку…</value>
-  </data>
-  <data name="UseInstalledBranch" xml:space="preserve">
-    <value>Выбрать ветку</value>
   </data>
 </root>

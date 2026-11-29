@@ -54,6 +54,10 @@
             this.authCheckBox = new System.Windows.Forms.CheckBox();
             this.label1 = new System.Windows.Forms.Label();
             this.tabPage2 = new System.Windows.Forms.TabPage();
+            this.systemLanguageRadioButton = new System.Windows.Forms.RadioButton();
+            this.zhRadioButton = new System.Windows.Forms.RadioButton();
+            this.ruRadioButton = new System.Windows.Forms.RadioButton();
+            this.enRadioButton = new System.Windows.Forms.RadioButton();
             this.versionLabel = new System.Windows.Forms.Label();
             this.licenseLink = new System.Windows.Forms.LinkLabel();
             this.repoLink = new System.Windows.Forms.LinkLabel();
@@ -77,20 +81,20 @@
             //
             // tabControl
             //
+            resources.ApplyResources(this.tabControl, "tabControl");
             this.tabControl.Controls.Add(this.tabPage1);
             this.tabControl.Controls.Add(this.tabPage2);
-            resources.ApplyResources(this.tabControl, "tabControl");
             this.tabControl.Name = "tabControl";
             this.tabControl.SelectedIndex = 0;
             //
             // tabPage1
             //
+            resources.ApplyResources(this.tabPage1, "tabPage1");
             this.tabPage1.Controls.Add(this.openLogsButton);
             this.tabPage1.Controls.Add(this.removePatchButton);
             this.tabPage1.Controls.Add(this.installPatchButton);
             this.tabPage1.Controls.Add(this.groupBox2);
             this.tabPage1.Controls.Add(this.groupBox1);
-            resources.ApplyResources(this.tabPage1, "tabPage1");
             this.tabPage1.Name = "tabPage1";
             this.tabPage1.UseVisualStyleBackColor = true;
             //
@@ -264,6 +268,11 @@
             //
             // tabPage2
             //
+            resources.ApplyResources(this.tabPage2, "tabPage2");
+            this.tabPage2.Controls.Add(this.systemLanguageRadioButton);
+            this.tabPage2.Controls.Add(this.zhRadioButton);
+            this.tabPage2.Controls.Add(this.ruRadioButton);
+            this.tabPage2.Controls.Add(this.enRadioButton);
             this.tabPage2.Controls.Add(this.versionLabel);
             this.tabPage2.Controls.Add(this.licenseLink);
             this.tabPage2.Controls.Add(this.repoLink);
@@ -275,9 +284,38 @@
             this.tabPage2.Controls.Add(this.label7);
             this.tabPage2.Controls.Add(this.pictureBox1);
             this.tabPage2.Controls.Add(this.label5);
-            resources.ApplyResources(this.tabPage2, "tabPage2");
             this.tabPage2.Name = "tabPage2";
             this.tabPage2.UseVisualStyleBackColor = true;
+            //
+            // systemLanguageRadioButton
+            //
+            resources.ApplyResources(this.systemLanguageRadioButton, "systemLanguageRadioButton");
+            this.systemLanguageRadioButton.Name = "systemLanguageRadioButton";
+            this.systemLanguageRadioButton.UseVisualStyleBackColor = true;
+            //
+            // zhRadioButton
+            //
+            resources.ApplyResources(this.zhRadioButton, "zhRadioButton");
+            this.zhRadioButton.Name = "zhRadioButton";
+            this.zhRadioButton.TabStop = true;
+            this.zhRadioButton.Tag = "zh-Hans";
+            this.zhRadioButton.UseVisualStyleBackColor = true;
+            //
+            // ruRadioButton
+            //
+            resources.ApplyResources(this.ruRadioButton, "ruRadioButton");
+            this.ruRadioButton.Name = "ruRadioButton";
+            this.ruRadioButton.TabStop = true;
+            this.ruRadioButton.Tag = "ru";
+            this.ruRadioButton.UseVisualStyleBackColor = true;
+            //
+            // enRadioButton
+            //
+            resources.ApplyResources(this.enRadioButton, "enRadioButton");
+            this.enRadioButton.Name = "enRadioButton";
+            this.enRadioButton.TabStop = true;
+            this.enRadioButton.Tag = "en";
+            this.enRadioButton.UseVisualStyleBackColor = true;
             //
             // versionLabel
             //
@@ -287,8 +325,8 @@
             //
             // licenseLink
             //
-            this.licenseLink.ActiveLinkColor = System.Drawing.Color.FromArgb(((int)(((byte)(91)))), ((int)(((byte)(102)))), ((int)(((byte)(222)))));
             resources.ApplyResources(this.licenseLink, "licenseLink");
+            this.licenseLink.ActiveLinkColor = System.Drawing.Color.FromArgb(((int)(((byte)(91)))), ((int)(((byte)(102)))), ((int)(((byte)(222)))));
             this.licenseLink.LinkColor = System.Drawing.Color.Black;
             this.licenseLink.Name = "licenseLink";
             this.licenseLink.TabStop = true;
@@ -297,8 +335,8 @@
             //
             // repoLink
             //
-            this.repoLink.ActiveLinkColor = System.Drawing.Color.FromArgb(((int)(((byte)(91)))), ((int)(((byte)(102)))), ((int)(((byte)(222)))));
             resources.ApplyResources(this.repoLink, "repoLink");
+            this.repoLink.ActiveLinkColor = System.Drawing.Color.FromArgb(((int)(((byte)(91)))), ((int)(((byte)(102)))), ((int)(((byte)(222)))));
             this.repoLink.LinkColor = System.Drawing.Color.Black;
             this.repoLink.Name = "repoLink";
             this.repoLink.TabStop = true;
@@ -307,8 +345,8 @@
             //
             // inspiredLink
             //
-            this.inspiredLink.ActiveLinkColor = System.Drawing.Color.FromArgb(((int)(((byte)(91)))), ((int)(((byte)(102)))), ((int)(((byte)(222)))));
             resources.ApplyResources(this.inspiredLink, "inspiredLink");
+            this.inspiredLink.ActiveLinkColor = System.Drawing.Color.FromArgb(((int)(((byte)(91)))), ((int)(((byte)(102)))), ((int)(((byte)(222)))));
             this.inspiredLink.LinkColor = System.Drawing.Color.Black;
             this.inspiredLink.Name = "inspiredLink";
             this.inspiredLink.TabStop = true;
@@ -420,5 +458,9 @@
         private System.Windows.Forms.ComboBox branchesComboBox;
         private System.Windows.Forms.Button resetCfgBtn;
         private System.Windows.Forms.Button browseBranchButton;
+        private System.Windows.Forms.RadioButton systemLanguageRadioButton;
+        private System.Windows.Forms.RadioButton zhRadioButton;
+        private System.Windows.Forms.RadioButton ruRadioButton;
+        private System.Windows.Forms.RadioButton enRadioButton;
     }
 }
