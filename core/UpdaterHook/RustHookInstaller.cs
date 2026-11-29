@@ -37,19 +37,12 @@ namespace Droute.Core.UpdaterHook
             }
         }
 
-        private static bool IsOwned(string manifestPath)
-            => File.Exists(manifestPath) && File.ReadAllText(manifestPath) == AppManifest.Value;
-
         internal static void Validate(DiscordInstallation installation)
         {
             string root = installation.RootDirectory;
             string executable = Path.Combine(root, DiscordClient.GetProcessName(installation.Branch) + ".exe");
             if (!File.Exists(executable))
                 throw new FileNotFoundException("Discord updater not found.", executable);
-
-            string manifest = executable + ".manifest";
-            if (File.Exists(manifest) && !IsOwned(manifest))
-                throw new IOException("Discord already has an external manifest; it was not changed.");
         }
 
         internal static void Install(DiscordInstallation installation, InstallationFiles files,
@@ -152,7 +145,7 @@ namespace Droute.Core.UpdaterHook
             foreach (DiscordBranch branch in Enum.GetValues(typeof(DiscordBranch)))
             {
                 string manifest = Path.Combine(rootDirectory, DiscordClient.GetProcessName(branch) + ".exe.manifest");
-                if (IsOwned(manifest))
+                if (File.Exists(manifest))
                 {
                     UninstallManifest(rootDirectory, manifest);
                     return;
@@ -162,9 +155,6 @@ namespace Droute.Core.UpdaterHook
 
         private static void UninstallManifest(string rootDirectory, string manifest)
         {
-            if (!IsOwned(manifest))
-                return;
-
             // Disable redirection before removing any dependencies.
             File.Delete(manifest);
             foreach (string name in ManagedNames)
