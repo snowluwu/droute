@@ -101,8 +101,17 @@ Droute supports update recovery through Discord's Rust updater (`Discord.exe` in
 
 - Proxy settings live in `HKCU\Software\droute`. Restart Discord after changing them.
 - Logs are in `%LOCALAPPDATA%\droute\logs\<branch>\droute-YYYY-MM-DD.log`.
-- Set the registry DWORD `LogLevel` to `0` for TRACE, `1` for DEBUG, `2` for INFO (default), `3` for WARN, or `4` for ERROR.
 - When reporting an issue, include the Droute version, Discord branch, proxy software, and the relevant log lines with a timestamp.
+
+Set the `LogLevel` DWORD under `HKCU\Software\droute`.
+
+| Value | Level |
+| --- | --- |
+| `0` | `TRACE` |
+| `1` | `DEBUG` |
+| `2` | `INFO` (default) |
+| `3` | `WARN` |
+| `4` | `ERROR` |
 
 ## Building
 
