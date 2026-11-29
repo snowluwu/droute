@@ -37,10 +37,10 @@ namespace Droute.Installer.Forms
             // 
             this.progressBar.Anchor = ((System.Windows.Forms.AnchorStyles)(((System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Left) 
             | System.Windows.Forms.AnchorStyles.Right)));
-            this.progressBar.Location = new System.Drawing.Point(14, 238);
+            this.progressBar.Location = new System.Drawing.Point(14, 267);
             this.progressBar.Margin = new System.Windows.Forms.Padding(4, 3, 4, 3);
             this.progressBar.Name = "progressBar";
-            this.progressBar.Size = new System.Drawing.Size(521, 26);
+            this.progressBar.Size = new System.Drawing.Size(626, 26);
             this.progressBar.TabIndex = 2;
             // 
             // journalRichBox
@@ -54,7 +54,7 @@ namespace Droute.Installer.Forms
             this.journalRichBox.Name = "journalRichBox";
             this.journalRichBox.ReadOnly = true;
             this.journalRichBox.ScrollBars = System.Windows.Forms.RichTextBoxScrollBars.Vertical;
-            this.journalRichBox.Size = new System.Drawing.Size(521, 218);
+            this.journalRichBox.Size = new System.Drawing.Size(626, 247);
             this.journalRichBox.TabIndex = 3;
             this.journalRichBox.Text = "";
             // 
@@ -62,7 +62,7 @@ namespace Droute.Installer.Forms
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(7F, 14F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-            this.ClientSize = new System.Drawing.Size(549, 272);
+            this.ClientSize = new System.Drawing.Size(654, 301);
             this.Controls.Add(this.journalRichBox);
             this.Controls.Add(this.progressBar);
             this.Font = new System.Drawing.Font("Consolas", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(204)));
