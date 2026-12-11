@@ -10,9 +10,9 @@
 
 **Droute** adds SOCKS5 proxy support to the Discord Desktop Client on Windows for chat, media, voice calls and screen sharing.
 
-- Inspired by [force-proxy;](https://github.com/runetfreedom/force-proxy)
-- Uses [Weave;](https://github.com/snowluwu/weave)
-- Weave and Droute use [MinHook](https://github.com/tsudakageyu/minhook) for hooks.
+- Inspired by [force-proxy](https://github.com/runetfreedom/force-proxy)
+- Powered by [Weave](https://github.com/snowluwu/weave)
+- Use [MinHook](https://github.com/tsudakageyu/minhook) for hooks
 
 > [!NOTE]
 > Requires a running SOCKS5 proxy. Voice calls and screen sharing also need UDP support. A local proxy from v2rayN, Clash Verge or NekoBox works too.
