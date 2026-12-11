@@ -58,6 +58,10 @@ namespace droute {
                 branch = L"canary";
             else if (_wcsicmp(name, L"DiscordPTB.exe") == 0)
                 branch = L"ptb";
+            else if (_wcsicmp(name, L"DiscordDevelopment.exe") == 0)
+                branch = L"development";
+            else if (_wcsicmp(name, L"discord_media.exe") == 0)
+                branch = L"media";
         }
 
         path += L"\\droute";

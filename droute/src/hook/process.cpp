@@ -1,10 +1,12 @@
 #include "pch.h"
 #include "src/hook/process.hpp"
+#include "src/core/inject.hpp"
 #include "src/core/logger.hpp"
 
 namespace droute {
 
     std::wstring g_ourDir;
+    std::wstring g_moduleDir;
 
     namespace Hooks {
         decltype(&CreateProcessW) Real_CreateProcessW = nullptr;
@@ -14,6 +16,22 @@ namespace droute {
     static bool IsDiscordApp(const std::wstring& name) {
         return _wcsicmp(name.c_str(), L"Discord.exe") == 0 || _wcsicmp(name.c_str(), L"DiscordCanary.exe") == 0 ||
                _wcsicmp(name.c_str(), L"DiscordPTB.exe") == 0;
+    }
+
+    // executables of the native client; it ignores the loader search order, so the
+    // library has to be injected instead of being placed next to the executable
+    static bool IsNativeClientExecutable(const std::wstring& name) {
+        return _wcsicmp(name.c_str(), L"Discord.exe") == 0 ||
+               _wcsicmp(name.c_str(), L"DiscordDevelopment.exe") == 0 ||
+               _wcsicmp(name.c_str(), L"discord_media.exe") == 0;
+    }
+
+    // an app-* folder holds the electron client, whose Discord.exe imports version.dll;
+    // the native client shares the executable name but has no version folder
+    static bool IsVersionFolder(const std::wstring& directory) {
+        const size_t separator = directory.find_last_of(L"\\/");
+        const std::wstring name = directory.substr(separator == std::wstring::npos ? 0 : separator + 1);
+        return name.size() > 4 && _wcsnicmp(name.c_str(), L"app-", 4) == 0;
     }
 
     bool InstallProcessHook() {
@@ -59,7 +77,7 @@ namespace droute {
         const std::wstring suffix = L".droute." + std::to_wstring(GetCurrentProcessId()) + L".tmp";
         bool complete = true;
         for (size_t i = 0; i < 3; ++i) {
-            sources[i] = g_ourDir + L"\\" + names[i];
+            sources[i] = g_moduleDir + L"\\" + names[i];
             targets[i] = targetDir + L"\\" + names[i];
             exists[i] = GetFileAttributesW(targets[i].c_str()) != INVALID_FILE_ATTRIBUTES;
             complete = complete && exists[i];
@@ -104,6 +122,49 @@ namespace droute {
         }
         SetLastError(error);
         return error == ERROR_SUCCESS;
+    }
+
+    // the native client cannot be reached through the loader, so the child starts
+    // suspended, receives the library, and runs only once the hooks are live
+    static BOOL SpawnInjected(decltype(&CreateProcessW) real, LPCWSTR lpApplicationName, LPWSTR lpCommandLine,
+        LPSECURITY_ATTRIBUTES lpProcessAttributes, LPSECURITY_ATTRIBUTES lpThreadAttributes,
+        BOOL bInheritHandles, DWORD dwCreationFlags, LPVOID lpEnvironment, LPCWSTR lpCurrentDirectory,
+        LPSTARTUPINFOW lpStartupInfo, LPPROCESS_INFORMATION lpProcessInformation, const std::wstring& executable)
+    {
+        const std::wstring library = g_moduleDir + L"\\droute.dll";
+        const DWORD flags = dwCreationFlags | CREATE_SUSPENDED;
+
+        if (!real(lpApplicationName, lpCommandLine, lpProcessAttributes, lpThreadAttributes,
+                  bInheritHandles, flags, lpEnvironment, lpCurrentDirectory, lpStartupInfo,
+                  lpProcessInformation))
+            return FALSE;
+
+        std::wstring error;
+        const bool injected = InjectLibrary(lpProcessInformation->hProcess, lpProcessInformation->dwProcessId,
+                                            library, 15000, error);
+        if (!injected) {
+            LOG_ERROR("event=native.inject.failed executable=%S pid=%lu error=%s", executable.c_str(),
+                      lpProcessInformation->dwProcessId, error.c_str());
+            TerminateProcess(lpProcessInformation->hProcess, ERROR_DLL_INIT_FAILED);
+            CloseHandle(lpProcessInformation->hThread);
+            CloseHandle(lpProcessInformation->hProcess);
+            SetLastError(ERROR_DLL_INIT_FAILED);
+            return FALSE;
+        }
+
+        if (!(dwCreationFlags & CREATE_SUSPENDED) && ResumeThread(lpProcessInformation->hThread) == static_cast<DWORD>(-1)) {
+            const DWORD resumeError = GetLastError();
+            LOG_ERROR("event=native.resume.failed executable=%S pid=%lu error=%lu", executable.c_str(),
+                      lpProcessInformation->dwProcessId, resumeError);
+            TerminateProcess(lpProcessInformation->hProcess, ERROR_DLL_INIT_FAILED);
+            CloseHandle(lpProcessInformation->hThread);
+            CloseHandle(lpProcessInformation->hProcess);
+            SetLastError(resumeError);
+            return FALSE;
+        }
+
+        LOG_INFO("event=native.inject.ready executable=%S pid=%lu", executable.c_str(), lpProcessInformation->dwProcessId);
+        return TRUE;
     }
 
 }
@@ -169,6 +230,13 @@ static BOOL CreateProcessWithPatch(decltype(&CreateProcessW) real, LPCWSTR lpApp
                     }
                 }
             }
+
+            // the native client ships as a flat directory and never imports version.dll
+            if (droute::IsNativeClientExecutable(fileName) && !droute::IsVersionFolder(targetDir) &&
+                _wcsicmp(targetDir.c_str(), droute::g_moduleDir.c_str()) != 0)
+                return droute::SpawnInjected(real, lpApplicationName, lpCommandLine, lpProcessAttributes,
+                                              lpThreadAttributes, bInheritHandles, dwCreationFlags, lpEnvironment,
+                                              lpCurrentDirectory, lpStartupInfo, lpProcessInformation, exePath);
         }
     }
 
