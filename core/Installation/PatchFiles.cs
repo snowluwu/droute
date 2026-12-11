@@ -86,13 +86,14 @@ namespace Droute.Core.Installation
             catch (Exception ex) { Trace.WriteLine(ex); }
         }
 
-        internal static void RemoveFile(string path, Action<string> onLog)
+        internal static bool RemoveFile(string path, Action<string> onStep)
         {
             if (!File.Exists(path))
-                return;
+                return false;
 
+            Log(onStep, $"Removing {Path.GetFileName(path)}...");
             File.Delete(path);
-            Log(onLog, $"Removed {Path.GetFileName(path)}");
+            return true;
         }
 
         internal static void Cleanup(string path, Action<string> onWarning)

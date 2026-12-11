@@ -23,10 +23,13 @@ namespace Droute.Installer.Classes
                     Write("WARN", ConsoleColor.Yellow, message, Console.Out);
                     break;
                 case MessageLevel.Success:
+                    Write("SUCCESS", ConsoleColor.Green, message, Console.Out);
+                    break;
+                case MessageLevel.Ok:
                     WriteOk(message);
                     break;
                 case MessageLevel.Stage:
-                    Write("STAGE", ConsoleColor.Cyan, message, Console.Out);
+                    Write("STAGE", ConsoleColor.Magenta, message, Console.Out);
                     break;
                 default:
                     Write("INFO", ConsoleColor.Blue, message, Console.Out);

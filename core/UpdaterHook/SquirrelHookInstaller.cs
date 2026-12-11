@@ -23,7 +23,7 @@ namespace Droute.Core.UpdaterHook
         /// <summary>Installs the Squirrel hook when Update.exe is present.</summary>
         /// <exception cref="IOException">A hook file could not be written.</exception>
         internal static bool InstallIfAvailable(string rootDirectory, byte[] updaterHook, string updaterConfig,
-            Action<string> onWarning, Action<string> onLog = null)
+            Action<string> onWarning, Action<string> onLog = null, Action<string> onStep = null)
         {
             if (string.IsNullOrWhiteSpace(rootDirectory) || !Directory.Exists(rootDirectory))
                 throw new DirectoryNotFoundException("Root directory not found.");
@@ -37,7 +37,7 @@ namespace Droute.Core.UpdaterHook
             string updaterPath = GetUpdaterPath(rootDirectory);
             if (!File.Exists(updaterPath))
             {
-                Log(onLog, "Squirrel hook skipped: Update.exe was not found.");
+                Warn(onWarning, "Squirrel hook skipped: Update.exe was not found.");
                 return false;
             }
 
@@ -49,8 +49,10 @@ namespace Droute.Core.UpdaterHook
 
             try
             {
+                Log(onStep, "Extracting Droute.UpdaterHook.dll...");
                 File.WriteAllBytes(stagedHook, updaterHook);
 
+                Log(onStep, "Extracting Update.exe.config...");
                 File.WriteAllText(stagedConfig, updaterConfig);
 
                 PatchFiles.PublishStagedFile(stagedHook, hookPath);
@@ -71,19 +73,20 @@ namespace Droute.Core.UpdaterHook
         /// <summary>
         /// Removes the Squirrel hook and config, ignoring missing files.
         /// </summary>
-        internal static void Uninstall(string rootDirectory, Action<string> onLog = null)
+        internal static bool Uninstall(string rootDirectory, Action<string> onStep = null)
         {
             if (string.IsNullOrWhiteSpace(rootDirectory))
                 throw new ArgumentException("Root directory is required.", nameof(rootDirectory));
 
             if (!Directory.Exists(rootDirectory))
-                return;
+                return false;
 
             string hookPath = GetUpdaterHookPath(rootDirectory);
             string configPath = GetUpdaterConfigPath(rootDirectory);
 
-            RemoveFile(hookPath, onLog);
-            RemoveFile(configPath, onLog);
+            bool removedHook = RemoveFile(hookPath, onStep);
+            bool removedConfig = RemoveFile(configPath, onStep);
+            return removedHook || removedConfig;
         }
     }
 }
