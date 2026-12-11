@@ -41,7 +41,7 @@
 
 - **TCP and UDP proxying:** Routes chat, media, voice calls and screen sharing through SOCKS5.
 - **Automatic reconnection:** Restores UDP proxy connections after the proxy disconnects or restarts.
-- **Update hook:** Installs Droute in new Discord versions before they launch.
+- **Update recovery:** Restores Droute after supported Discord updates. See [How It Works](#how-it-works) for details and current limitations.
 - **Installer and CLI:** Configure the proxy and install or remove Droute through the installer or command line.
 - **Discord builds:** Supports Stable, Canary and PTB on Windows x64.
 
@@ -95,7 +95,7 @@ List available options:
 
 The installer adds a copy of the system `version.dll` to Discord's current `app-*` folder and adds an import for `droute.dll` to that copy. When Discord starts, Droute reads its proxy settings and starts Weave before handing control back to the executable's entry point. Weave handles Winsock calls and SOCKS5 routing.
 
-Droute supports update recovery through Discord's Rust updater (`Discord.exe` in the installation root) and Squirrel (`Update.exe`, when present). The Rust updater hook loads through an external manifest. Both hooks restore the patch in the new Discord version before launch.
+Droute installs a Squirrel hook when `Update.exe` is present. It restores the patch after Squirrel-managed updates. Discord's new updater is not hooked, so Droute is not automatically restored after updates handled by it.
 
 ### Troubleshooting
 
@@ -123,4 +123,4 @@ Use Visual Studio 2022 with the C++ desktop workload, Windows SDK and .NET deskt
 msbuild droute.sln /restore /p:Configuration=Release /p:Platform=x64
 ```
 
-The solution builds weave, droute, updater hook and installer. Both native DLLs are embedded in the installer and updater hook. Releases include `droute_64.pdb` and `weave_proxy.pdb` from the same build as the installed DLLs; keep both for native debugging. The installed `droute.dll` is the build output `droute_64.dll` renamed by the installer.
+The solution builds weave, droute, the Squirrel updater hook and installer. Both native DLLs are embedded in the installer and Squirrel updater hook. Releases include `droute_64.pdb` and `weave_proxy.pdb` from the same build as the installed DLLs; keep both for native debugging. The installed `droute.dll` is the build output `droute_64.dll` renamed by the installer.
