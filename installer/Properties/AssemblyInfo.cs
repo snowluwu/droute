@@ -3,12 +3,12 @@ using System.Runtime.CompilerServices;
 using System.Runtime.InteropServices;
 
 [assembly: AssemblyTitle("Droute Installer")]
-[assembly: AssemblyDescription("Discord Proxy Setup")]
+[assembly: AssemblyDescription("Installs and configures proxy support for Discord")]
 [assembly: AssemblyConfiguration("")]
 [assembly: AssemblyCompany("snowluwu")]
-[assembly: AssemblyProduct("Droute")]
+[assembly: AssemblyProduct("Discord Droute")]
 [assembly: AssemblyCopyright("Copyright ©  2026")]
-[assembly: AssemblyTrademark("Droute")]
+[assembly: AssemblyTrademark("Discord Droute")]
 [assembly: AssemblyCulture("")]
 
 [assembly: ComVisible(false)]
