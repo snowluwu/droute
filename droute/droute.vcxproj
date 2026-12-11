@@ -116,6 +116,7 @@ copy /Y "$(ProjectDir)..\external\weave\dist\$(Platform)\$(Configuration)\weave_
   <ItemGroup>
     <ClInclude Include="pch.h" />
     <ClInclude Include="src\core\config.hpp" />
+    <ClInclude Include="src\core\inject.hpp" />
     <ClInclude Include="src\core\logger.hpp" />
     <ClInclude Include="src\hook\process.hpp" />
     <ResourceCompile Include="src\version.rc" />
@@ -127,6 +128,7 @@ copy /Y "$(ProjectDir)..\external\weave\dist\$(Platform)\$(Configuration)\weave_
     </ClCompile>
     <ClCompile Include="src\dllmain.cpp" />
     <ClCompile Include="src\core\config.cpp" />
+    <ClCompile Include="src\core\inject.cpp" />
     <ClCompile Include="src\core\logger.cpp" />
     <ClCompile Include="src\hook\process.cpp" />
   </ItemGroup>

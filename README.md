@@ -44,6 +44,7 @@
 - **Update recovery:** Restores Droute after supported Discord updates. See [How It Works](#how-it-works) for details and current limitations.
 - **Installer and CLI:** Configure the proxy and install or remove Droute through the installer or command line.
 - **Discord builds:** Supports Stable, Canary and PTB on Windows x64.
+- **Native client:** `droute.dll` can be injected instead of imported, and it carries the integration into child processes.
 
 ---
 
@@ -96,6 +97,8 @@ List available options:
 The installer adds a copy of the system `version.dll` to Discord's current `app-*` folder and adds an import for `droute.dll` to that copy. When Discord starts, Droute reads its proxy settings and starts Weave before handing control back to the executable's entry point. Weave handles Winsock calls and SOCKS5 routing.
 
 Droute installs a Squirrel hook when `Update.exe` is present. It restores the patch after Squirrel-managed updates. Discord's new updater is not hooked, so Droute is not automatically restored after updates handled by it.
+
+The native client ships as a flat directory with no `app-*` folders and no `Update.exe`, and it sets `DependentLoadFlags`, so it never loads a library from its own directory. `droute.dll` is injected there instead. `DllMain` handles `lpvReserved == nullptr` by starting initialization on its own thread and returning immediately, which releases the loader lock before Weave starts, and the payload signals `Local\droute.ready.<pid>` once it is live. `DiscordDevelopment.exe` and `discord_media.exe` started through `CreateProcessW` are created suspended, injected through a remote `LoadLibraryW`, and resumed once the payload is ready. The native client resolves `WSASendMsg` and `WSARecvMsg` through `WSAIoctl`, which Weave answers on its own SOCKS5 path.
 
 ### Troubleshooting
 

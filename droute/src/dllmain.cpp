@@ -1,5 +1,6 @@
 #include "pch.h"
 #include "src/core/config.hpp"
+#include "src/core/inject.hpp"
 #include "src/core/logger.hpp"
 #include "src/hook/process.hpp"
 #include "version.h"
@@ -35,15 +36,29 @@ namespace droute {
         if (!GetModuleHandleExW(GET_MODULE_HANDLE_EX_FLAG_FROM_ADDRESS | GET_MODULE_HANDLE_EX_FLAG_PIN,
                                reinterpret_cast<LPCWSTR>(&Start), &pinned))
             return false;
+
+        wchar_t modulePath[32768];
+        const DWORD moduleLength = GetModuleFileNameW(pinned, modulePath, _countof(modulePath));
+        if (!moduleLength || moduleLength >= _countof(modulePath))
+            return false;
+        g_moduleDir.assign(modulePath, moduleLength);
+        const auto moduleSeparator = g_moduleDir.find_last_of(L"\\/");
+        if (moduleSeparator == std::wstring::npos)
+            return false;
+        g_moduleDir.resize(moduleSeparator);
         Logger::Init();
         g_cfg.Load();
-        LOG_INFO("event=session.start droute=" DROUTE_VERSION " weave=%s", weave::GetVersion());
+        const bool injected = IsInjected();
+        LOG_INFO("event=session.start droute=" DROUTE_VERSION " weave=%s injected=%s", weave::GetVersion(),
+                 injected ? "yes" : "no");
 
-        // The root updater needs the process hook, but does not use the proxy.
+        // The root updater needs the process hook, but does not use the proxy. An injected
+        // payload always runs inside a client, and the native client also lives in a
+        // directory that is not named app-*, so it must not take this branch.
         const size_t parent = g_ourDir.find_last_of(L"\\/");
         const std::wstring directory = g_ourDir.substr(parent == std::wstring::npos ? 0 : parent + 1);
         const bool appProcess = directory.size() > 4 && _wcsnicmp(directory.c_str(), L"app-", 4) == 0;
-        if (!appProcess) {
+        if (!appProcess && !injected) {
             Logger::Ready();
             if (!InstallProcessHook()) {
                 LOG_ERROR("failed to install updater process hook");
@@ -114,13 +129,38 @@ namespace droute {
         memcpy(jump + 6, &target, sizeof(target));
         return ReplaceEntry(jump);
     }
+
+    static DWORD WINAPI StartInjected(void*) {
+        bool started = false;
+        try {
+            started = Start();
+        } catch (...) {
+            OutputDebugStringA("droute: injected startup failed\n");
+        }
+        if (!started)
+            ExitProcess(ERROR_DLL_INIT_FAILED);
+        // the injecting process keeps the target suspended until this point
+        NotifyInjectedReady();
+        return 0;
+    }
+
+    // An injected module owns no entry point to defer into, so the work runs on its own
+    // thread while DllMain returns at once and releases the loader lock.
+    static bool ScheduleInjectedStart() {
+        MarkInjected();
+        const HANDLE thread = CreateThread(nullptr, 0, StartInjected, nullptr, 0, nullptr);
+        if (!thread)
+            return false;
+        CloseHandle(thread);
+        return true;
+    }
 }
 
-extern "C" __declspec(dllexport) BOOL APIENTRY DllMain(HMODULE, DWORD reason, LPVOID reserved) {
-    if (reason == DLL_PROCESS_ATTACH) {
-        // this integration is an executable import, not a loadlibrary plugin
-        if (!reserved || !droute::ScheduleStart())
-            return FALSE;
-    }
-    return TRUE;
+extern "C" __declspec(dllexport) BOOL APIENTRY DllMain(HMODULE module, DWORD reason, LPVOID reserved) {
+    if (reason != DLL_PROCESS_ATTACH)
+        return TRUE;
+    DisableThreadLibraryCalls(module);
+    // reserved is set only for a static import, which is the electron integration path
+    return reserved ? (droute::ScheduleStart() ? TRUE : FALSE)
+                    : (droute::ScheduleInjectedStart() ? TRUE : FALSE);
 }

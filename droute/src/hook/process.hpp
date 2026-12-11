@@ -4,7 +4,10 @@
 
 namespace droute {
 
+    // directory of the running executable; the integration source for the electron client
     extern std::wstring g_ourDir;
+    // directory holding droute.dll, which is where the injected library comes from
+    extern std::wstring g_moduleDir;
     bool InstallProcessHook();
 
 }

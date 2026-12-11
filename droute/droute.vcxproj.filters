@@ -23,6 +23,9 @@
     <ClInclude Include="src\core\logger.hpp">
       <Filter>src\core</Filter>
     </ClInclude>
+    <ClInclude Include="src\core\inject.hpp">
+      <Filter>src\core</Filter>
+    </ClInclude>
   </ItemGroup>
   <ItemGroup>
     <ClCompile Include="pch.cpp" />
@@ -36,6 +39,9 @@
       <Filter>src\core</Filter>
     </ClCompile>
     <ClCompile Include="src\core\logger.cpp">
+      <Filter>src\core</Filter>
+    </ClCompile>
+    <ClCompile Include="src\core\inject.cpp">
       <Filter>src\core</Filter>
     </ClCompile>
   </ItemGroup>
