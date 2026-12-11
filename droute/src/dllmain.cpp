@@ -38,6 +38,22 @@ namespace droute {
         Logger::Init();
         g_cfg.Load();
         LOG_INFO("event=session.start droute=" DROUTE_VERSION " weave=%s", weave::GetVersion());
+
+        // The root updater needs the process hook, but does not use the proxy.
+        const size_t parent = g_ourDir.find_last_of(L"\\/");
+        const std::wstring directory = g_ourDir.substr(parent == std::wstring::npos ? 0 : parent + 1);
+        const bool appProcess = directory.size() > 4 && _wcsnicmp(directory.c_str(), L"app-", 4) == 0;
+        if (!appProcess) {
+            Logger::Ready();
+            if (!InstallProcessHook()) {
+                LOG_ERROR("failed to install updater process hook");
+                return false;
+            }
+            LOG_INFO("event=droute.ready mode=updater");
+            LOG_DEBUG("event=droute.process path=%S", path);
+            return true;
+        }
+
         weave::Options options{};
         options.size = sizeof(options);
         options.api_version = WEAVE_API_VERSION;

@@ -101,14 +101,22 @@ namespace Droute.Installer.Forms
                     break;
                 case MessageLevel.Success:
                     color = Color.DarkGreen;
+                    tag = "SUCCESS";
+                    break;
+                case MessageLevel.Ok:
+                    color = Color.DarkGreen;
                     tag = "OK";
                     break;
                 case MessageLevel.Stage:
-                    color = Color.DarkCyan;
+                    color = Color.DarkOrchid;
                     tag = "STAGE";
                     break;
+                case MessageLevel.Info:
+                    color = Color.SteelBlue;
+                    tag = "INFO";
+                    break;
                 default:
-                    color = Color.Blue;
+                    color = Color.SteelBlue;
                     tag = "INFO";
                     break;
             }

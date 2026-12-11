@@ -38,13 +38,15 @@ namespace Droute.Core.Installation
         /// Installs the patch and, when available, the Squirrel hook for the latest app version.
         /// </summary>
         public static void Install(DiscordBranch branch, InstallationFiles files,
-            Action<int, string> onProgress = null, Action<string> onWarning = null)
-            => Install(DiscordClient.GetInstallation(branch), files, onProgress, onWarning);
+            Action<int, string> onProgress = null, Action<string> onWarning = null, Action<string> onLog = null,
+            Action<string> onOk = null, Action<string> onInfo = null)
+            => Install(DiscordClient.GetInstallation(branch), files, onProgress, onWarning, onLog, onOk, onInfo);
 
         /// <summary>Installs the patch and the Squirrel hook when available. Close Discord first.</summary>
         /// <exception cref="IOException">A target file could not be written; earlier steps may have completed.</exception>
         public static void Install(DiscordInstallation installation, InstallationFiles files,
-            Action<int, string> onProgress = null, Action<string> onWarning = null)
+            Action<int, string> onProgress = null, Action<string> onWarning = null, Action<string> onLog = null,
+            Action<string> onOk = null, Action<string> onInfo = null)
         {
             if (installation == null)
                 throw new ArgumentNullException(nameof(installation));
@@ -52,18 +54,24 @@ namespace Droute.Core.Installation
             if (files == null)
                 throw new ArgumentNullException(nameof(files));
 
-            Report(onProgress, 15, "Installing Discord patch...");
-            InstallPatch(installation.AppDirectory, files.NativeLibrary, files.WeaveLibrary, onWarning);
+            Stage(onProgress, 10, "Checking installation...");
 
-            Report(onProgress, 65, "Configuring recovery after Discord updates...");
-            SquirrelHookInstaller.InstallIfAvailable(installation.RootDirectory, files.SquirrelHook, files.SquirrelConfig, onWarning);
+            Stage(onProgress, 15, "Installing Discord patch...");
+            InstallPatch(installation.AppDirectory, files.NativeLibrary, files.WeaveLibrary, onWarning, onLog,
+                onInfo);
+            Ok(onOk, "Discord patch installed!");
+
+            Stage(onProgress, 85, "Installing Squirrel Hook...");
+            if (SquirrelHookInstaller.InstallIfAvailable(installation.RootDirectory, files.SquirrelHook,
+                files.SquirrelConfig, onWarning, onInfo))
+                Ok(onOk, "Squirrel Hook installed!");
         }
 
         /// <summary>Installs only the native patch in an existing app directory; close discord first.</summary>
         /// <exception cref="DirectoryNotFoundException">The app directory does not exist.</exception>
         /// <exception cref="IOException">A patch file could not be prepared or published.</exception>
         public static void InstallPatch(string appDirectory, byte[] nativeLibrary, byte[] weaveLibrary,
-            Action<string> onWarning = null)
+            Action<string> onWarning = null, Action<string> onLog = null, Action<string> onInfo = null)
         {
             if (string.IsNullOrWhiteSpace(appDirectory) || !Directory.Exists(appDirectory))
                 throw new DirectoryNotFoundException("App directory not found.");
@@ -95,17 +103,21 @@ namespace Droute.Core.Installation
 
             try
             {
-                PatchFiles.CopySystemProxy(stagedProxy);
-                PatchFiles.AddLibraryImport(stagedProxy);
-
-                File.WriteAllBytes(stagedWeave, weaveLibrary);
+                Info(onInfo, "Extracting droute.dll...");
                 File.WriteAllBytes(stagedNative, nativeLibrary);
+                Info(onInfo, "Extracting weave_proxy.dll...");
+                File.WriteAllBytes(stagedWeave, weaveLibrary);
+                Info(onInfo, "Copying version.dll from the system directory...");
+                PatchFiles.CopySystemProxy(stagedProxy);
+                Info(onInfo, "Adding droute.dll to the import table of version.dll...");
+                PatchFiles.AddLibraryImport(stagedProxy);
 
                 for (int i = 0; i < files.Length; ++i)
                     if (existed[i])
                         File.Copy(files[i].Target, files[i].Staged + ".bak");
 
                 // publish dependencies before the proxy can load them
+                Info(onInfo, "Publishing Discord patch files...");
                 foreach (var file in files)
                 {
                     PatchFiles.PublishStagedFile(file.Staged, file.Target);
@@ -114,6 +126,7 @@ namespace Droute.Core.Installation
             }
             catch (Exception error)
             {
+                Info(onLog, "Client patch installation failed. Rolling back published files...");
                 var errors = new List<Exception> { error };
                 for (int i = publishedCount - 1; i >= 0; --i)
                 {
@@ -125,13 +138,17 @@ namespace Droute.Core.Installation
                             PatchFiles.PublishStagedFile(backup, file.Target);
                         else
                             File.Delete(file.Target);
+                        Info(onLog, $"Rolled back {Path.GetFileName(file.Target)}");
                     }
                     catch (Exception rollbackError)
                     {
                         keepBackup[i] = true;
+                        Warn(onWarning, $"Rollback failed for {file.Target}. Backup: {backup}. {rollbackError.Message}");
                         errors.Add(new IOException($"Could not restore {file.Target}. Backup: {backup}", rollbackError));
                     }
                 }
+                if (errors.Count == 1)
+                    Info(onLog, "Client patch rollback completed.");
                 if (errors.Count > 1)
                     throw new IOException("Patch installation and rollback failed.\n" +
                         string.Join("\n", errors.ConvertAll(item => item.ToString())), error);
@@ -152,43 +169,53 @@ namespace Droute.Core.Installation
         /// <summary>
         /// Removes both components from a standard branch; missing files are ignored.
         /// </summary>
-        public static void Uninstall(DiscordBranch branch, Action<int, string> onProgress = null)
-            => UninstallFromRoot(DiscordClient.GetRootDirectory(branch), onProgress);
+        public static void Uninstall(DiscordBranch branch, Action<int, string> onProgress = null, Action<string> onLog = null,
+            Action<string> onInfo = null, Action<string> onOk = null)
+            => UninstallFromRoot(DiscordClient.GetRootDirectory(branch), onProgress, onLog, onInfo, onOk);
 
         /// <summary>
         /// Removes Droute from a selected root even if the Discord client is missing.
         /// </summary>
-        public static void UninstallFromRoot(string rootDirectory, Action<int, string> onProgress = null)
+        public static void UninstallFromRoot(string rootDirectory, Action<int, string> onProgress = null,
+            Action<string> onLog = null, Action<string> onInfo = null, Action<string> onOk = null)
         {
             string root = Path.GetFullPath(rootDirectory);
-            Report(onProgress, 15, "Removing update recovery...");
-            SquirrelHookInstaller.Uninstall(root);
-
-            string appDirectory;
+            string appDirectory = null;
             try { appDirectory = DiscordClient.GetLatestAppDirectory(root); }
-            catch (DirectoryNotFoundException) { return; }
+            catch (DirectoryNotFoundException) { }
 
-            Report(onProgress, 50, "Removing Discord patch...");
-            UninstallPatch(appDirectory);
+            Info(onLog, $"Target: {appDirectory ?? root}");
+            Stage(onProgress, 15, "Removing Squirrel Hook...");
+            if (SquirrelHookInstaller.Uninstall(root, onInfo))
+                Ok(onOk, "Squirrel Hook removed!");
+
+            if (appDirectory == null)
+                return;
+
+            Stage(onProgress, 50, "Removing Discord patch...");
+            UninstallPatch(appDirectory, onInfo, onOk);
         }
 
         /// <summary>Removes both components from the resolved installation; close discord first.</summary>
         /// <exception cref="IOException">A target file could not be deleted.</exception>
-        public static void Uninstall(DiscordInstallation installation, Action<int, string> onProgress = null)
+        public static void Uninstall(DiscordInstallation installation, Action<int, string> onProgress = null,
+            Action<string> onLog = null, Action<string> onInfo = null, Action<string> onOk = null)
         {
             if (installation == null)
                 throw new ArgumentNullException(nameof(installation));
 
-            Report(onProgress, 15, "Removing update recovery...");
-            SquirrelHookInstaller.Uninstall(installation.RootDirectory);
-            Report(onProgress, 50, "Removing Discord patch...");
-            UninstallPatch(installation.AppDirectory);
+            Info(onLog, $"Target: {installation.AppDirectory}");
+            Stage(onProgress, 15, "Removing Squirrel Hook...");
+            if (SquirrelHookInstaller.Uninstall(installation.RootDirectory, onInfo))
+                Ok(onOk, "Squirrel Hook removed!");
+            Stage(onProgress, 50, "Removing Discord patch...");
+            UninstallPatch(installation.AppDirectory, onInfo, onOk);
         }
 
         /// <summary>
         /// Removes only the app patch; A missing app directory or patch is ignored.
         /// </summary>
-        public static void UninstallPatch(string appDirectory)
+        public static void UninstallPatch(string appDirectory, Action<string> onInfo = null, Action<string> onOk = null)
         {
             if (string.IsNullOrWhiteSpace(appDirectory))
                 throw new ArgumentException("App directory is required.", nameof(appDirectory));
@@ -200,9 +227,11 @@ namespace Droute.Core.Installation
             string libraryPath = GetNativeLibraryPath(appDirectory);
             string weavePath = GetWeaveLibraryPath(appDirectory);
 
-            File.Delete(proxyPath);
-            File.Delete(libraryPath);
-            File.Delete(weavePath);
+            bool removed = RemoveFile(proxyPath, onInfo);
+            removed |= RemoveFile(libraryPath, onInfo);
+            removed |= RemoveFile(weavePath, onInfo);
+            if (removed)
+                Ok(onOk, "Discord patch removed!");
         }
     }
 }

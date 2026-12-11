@@ -67,13 +67,34 @@ jobs:
         env:
           RELEASE_TAG: ${{ github.ref_name }}
         run: |
-          $describeArgs = @("--tags", "--abbrev=0")
-          if ($env:RELEASE_TAG -match '^[0-9]+\.[0-9]+\.[0-9]+$') {
-            $describeArgs += @("--match", "[0-9]*.[0-9]*.[0-9]*", "--exclude", "*-*")
+          $pattern = '^(?<version>\d+\.\d+\.\d+)(?:-rc\.(?<rc>\d+))?$'
+          $release = [regex]::Match($env:RELEASE_TAG, $pattern)
+          if (!$release.Success) {
+            throw "Expected a release tag like 2.3.1 or 2.3.1-rc.1"
           }
-          $previous = git describe @describeArgs "HEAD^"
-          if ($LASTEXITCODE -ne 0) { throw "Cannot find the previous release tag" }
-          "range=$previous..$env:RELEASE_TAG" | Out-File -FilePath $env:GITHUB_OUTPUT -Append
+
+          $version = [version]$release.Groups['version'].Value
+          $rc = $release.Groups['rc']
+          $tags = git tag --list
+          if ($LASTEXITCODE -ne 0) { throw "Cannot list release tags" }
+
+          $previous = $tags | ForEach-Object {
+            $tag = [regex]::Match($_, $pattern)
+            if ($tag.Success) {
+              $tagVersion = [version]$tag.Groups['version'].Value
+              $tagRc = $tag.Groups['rc']
+              if (!$tagRc.Success -and $tagVersion -lt $version) {
+                [pscustomobject]@{ Name = $_; Version = $tagVersion; RC = 0 }
+              } elseif ($rc.Success -and $tagRc.Success -and $tagVersion -eq $version -and
+                        [long]$tagRc.Value -lt [long]$rc.Value) {
+                [pscustomobject]@{ Name = $_; Version = $tagVersion; RC = [long]$tagRc.Value }
+              }
+            }
+          } | Sort-Object Version, RC -Descending | Select-Object -First 1
+
+          $range = $env:RELEASE_TAG
+          if ($previous) { $range = "$($previous.Name)..$range" }
+          "range=$range" | Out-File -FilePath $env:GITHUB_OUTPUT -Append
 
       - name: Create release notes
         if: startsWith(github.ref, 'refs/tags/')

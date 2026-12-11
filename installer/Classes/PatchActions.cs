@@ -8,6 +8,7 @@ namespace Droute.Installer.Classes
     {
         Info,
         Stage,
+        Ok,
         Success,
         Warning,
         Error
@@ -26,53 +27,64 @@ namespace Droute.Installer.Classes
         private static bool Execute(DiscordBranch branch, bool install,
             Action<MessageLevel, string> log, Action<int> progress, DiscordInstallation installation, string rootDirectory = null)
         {
+            string stage = "Preparing installation";
+            Action<string> onLog = message => log(MessageLevel.Info, message);
             try
             {
-                string target = rootDirectory ?? installation?.RootDirectory ?? branch.ToString();
                 log(MessageLevel.Info, install
-                    ? $"Installing Droute for Discord {target}."
-                    : $"Removing Droute from Discord {target}.");
+                    ? $"Installing Droute for Discord {branch}..."
+                    : $"Removing Droute from Discord {branch}...");
+                if (install && installation == null)
+                    installation = Discord.GetInstallation(branch);
+
+                if (install)
+                    log(MessageLevel.Info, $"Target: {installation.AppDirectory}");
                 progress?.Invoke(0);
 
                 Action<int, string> onProgress = (percent, message) =>
                 {
+                    stage = message;
                     log(MessageLevel.Stage, message);
                     progress?.Invoke(percent);
                 };
+                Action<string> onInfo = message =>
+                {
+                    stage = message;
+                    log(MessageLevel.Info, message);
+                };
+                Action<string> onOk = message => log(MessageLevel.Ok, message);
 
                 if (install)
                 {
                     var files = InstallationFiles.FromBytes(Properties.Resources.Droute64, Properties.Resources.WeaveProxy,
                         Properties.Resources.SquirrelHook, Properties.Resources.SquirrelConfig);
 
-                    Action<string> onWarning = warning => log(MessageLevel.Warning, warning);
-                    if (installation == null)
-                        PatchInstaller.Install(branch, files, onProgress, onWarning);
-                    else
-                        PatchInstaller.Install(installation, files, onProgress, onWarning);
+                    Action<string> onWarning = warning =>
+                    {
+                        log(MessageLevel.Warning, warning);
+                    };
+                    PatchInstaller.Install(installation, files, onProgress, onWarning, onLog, onOk, onInfo);
                 }
                 else if (rootDirectory != null)
                 {
-                    PatchInstaller.UninstallFromRoot(rootDirectory, onProgress);
+                    PatchInstaller.UninstallFromRoot(rootDirectory, onProgress, onLog, onInfo, onOk);
                 }
                 else if (installation == null)
                 {
-                    PatchInstaller.Uninstall(branch, onProgress);
+                    PatchInstaller.Uninstall(branch, onProgress, onLog, onInfo, onOk);
                 }
                 else
                 {
-                    PatchInstaller.Uninstall(installation, onProgress);
+                    PatchInstaller.Uninstall(installation, onProgress, onLog, onInfo, onOk);
                 }
 
                 progress?.Invoke(100);
-                log(MessageLevel.Success, install
-                    ? $"Droute installed for Discord {target}."
-                    : $"Droute removed from Discord {target}.");
+                log(MessageLevel.Success, install ? "Installation completed!" : "Removal completed!");
                 return true;
             }
             catch (Exception ex)
             {
-                log(MessageLevel.Error, ex.Message);
+                log(MessageLevel.Error, $"Failed during {stage.TrimEnd('.')}: {ex.Message}");
                 return false;
             }
         }

@@ -22,8 +22,8 @@ namespace Droute.Core.UpdaterHook
 
         /// <summary>Installs the Squirrel hook when Update.exe is present.</summary>
         /// <exception cref="IOException">A hook file could not be written.</exception>
-        internal static void InstallIfAvailable(string rootDirectory, byte[] updaterHook, string updaterConfig,
-            Action<string> onWarning)
+        internal static bool InstallIfAvailable(string rootDirectory, byte[] updaterHook, string updaterConfig,
+            Action<string> onWarning, Action<string> onInfo = null)
         {
             if (string.IsNullOrWhiteSpace(rootDirectory) || !Directory.Exists(rootDirectory))
                 throw new DirectoryNotFoundException("Root directory not found.");
@@ -37,8 +37,8 @@ namespace Droute.Core.UpdaterHook
             string updaterPath = GetUpdaterPath(rootDirectory);
             if (!File.Exists(updaterPath))
             {
-                Warn(onWarning, "Update.exe was not found. The patch is installed, but Squirrel cannot restore it after updates.");
-                return;
+                Warn(onWarning, "Squirrel hook skipped: Update.exe was not found.");
+                return false;
             }
 
             string hookPath = GetUpdaterHookPath(rootDirectory);
@@ -49,8 +49,10 @@ namespace Droute.Core.UpdaterHook
 
             try
             {
+                Info(onInfo, "Extracting Droute.UpdaterHook.dll...");
                 File.WriteAllBytes(stagedHook, updaterHook);
 
+                Info(onInfo, "Extracting Update.exe.config...");
                 File.WriteAllText(stagedConfig, updaterConfig);
 
                 PatchFiles.PublishStagedFile(stagedHook, hookPath);
@@ -64,24 +66,27 @@ namespace Droute.Core.UpdaterHook
                 Cleanup(stagedHook, onWarning);
                 Cleanup(stagedConfig, onWarning);
             }
+
+            return true;
         }
 
         /// <summary>
         /// Removes the Squirrel hook and config, ignoring missing files.
         /// </summary>
-        internal static void Uninstall(string rootDirectory)
+        internal static bool Uninstall(string rootDirectory, Action<string> onInfo = null)
         {
             if (string.IsNullOrWhiteSpace(rootDirectory))
                 throw new ArgumentException("Root directory is required.", nameof(rootDirectory));
 
             if (!Directory.Exists(rootDirectory))
-                return;
+                return false;
 
             string hookPath = GetUpdaterHookPath(rootDirectory);
             string configPath = GetUpdaterConfigPath(rootDirectory);
 
-            File.Delete(hookPath);
-            File.Delete(configPath);
+            bool removedHook = RemoveFile(hookPath, onInfo);
+            bool removedConfig = RemoveFile(configPath, onInfo);
+            return removedHook || removedConfig;
         }
     }
 }

@@ -11,7 +11,7 @@ namespace Droute.Core.Installation
 {
     internal static class PatchFiles
     {
-        public static void CopySystemProxy(string destPath)
+        public static void CopySystemProxy(string destPath, string fileName = PatchInstaller.ProxyFileName)
         {
             if (!Environment.Is64BitOperatingSystem)
                 throw new PlatformNotSupportedException("Droute requires 64-bit Windows.");
@@ -20,7 +20,7 @@ namespace Droute.Core.Installation
                 ? Environment.GetFolderPath(Environment.SpecialFolder.System)
                 : Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.Windows), "Sysnative");
 
-            File.Copy(Path.Combine(sourceFolder, PatchInstaller.ProxyFileName), destPath, true);
+            File.Copy(Path.Combine(sourceFolder, fileName), destPath, true);
         }
 
         public static void AddLibraryImport(string filePath)
@@ -71,16 +71,35 @@ namespace Droute.Core.Installation
             }
         }
 
-        internal static void Report(Action<int, string> onProgress, int percent, string message)
+        internal static void Stage(Action<int, string> onProgress, int percent, string message)
         {
             try { onProgress?.Invoke(percent, message); }
             catch (Exception ex) { Trace.WriteLine(ex); }
         }
 
         internal static void Warn(Action<string> onWarning, string message)
+            => Write(onWarning, message);
+
+        internal static void Info(Action<string> onInfo, string message)
+            => Write(onInfo, message);
+
+        internal static void Ok(Action<string> onOk, string message)
+            => Write(onOk, message);
+
+        private static void Write(Action<string> callback, string message)
         {
-            try { onWarning?.Invoke(message); }
+            try { callback?.Invoke(message); }
             catch (Exception ex) { Trace.WriteLine(ex); }
+        }
+
+        internal static bool RemoveFile(string path, Action<string> onInfo)
+        {
+            if (!File.Exists(path))
+                return false;
+
+            Info(onInfo, $"Removing {Path.GetFileName(path)}...");
+            File.Delete(path);
+            return true;
         }
 
         internal static void Cleanup(string path, Action<string> onWarning)

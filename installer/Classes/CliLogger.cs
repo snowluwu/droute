@@ -6,10 +6,22 @@ namespace Droute.Installer.Classes
     internal static class CliLogger
     {
         private static readonly object ConsoleSync = new object();
-        public static void WriteOk(string message)
+        public static void Info(string message)
+            => Write("INFO", ConsoleColor.Blue, message, Console.Out);
+
+        public static void Stage(string message)
+            => Write("STAGE", ConsoleColor.Magenta, message, Console.Out);
+
+        public static void Warning(string message)
+            => Write("WARN", ConsoleColor.Yellow, message, Console.Out);
+
+        public static void Ok(string message)
             => Write("OK", ConsoleColor.Green, message, Console.Out);
 
-        public static void WriteError(string message)
+        public static void Success(string message)
+            => Write("SUCCESS", ConsoleColor.Green, message, Console.Out);
+
+        public static void Error(string message)
             => Write("ERROR", ConsoleColor.Red, message, Console.Error);
 
         public static void Write(MessageLevel level, string message)
@@ -17,19 +29,22 @@ namespace Droute.Installer.Classes
             switch (level)
             {
                 case MessageLevel.Error:
-                    WriteError(message);
+                    Error(message);
                     break;
                 case MessageLevel.Warning:
-                    Write("WARN", ConsoleColor.Yellow, message, Console.Out);
+                    Warning(message);
                     break;
                 case MessageLevel.Success:
-                    WriteOk(message);
+                    Success(message);
+                    break;
+                case MessageLevel.Ok:
+                    Ok(message);
                     break;
                 case MessageLevel.Stage:
-                    Write("STAGE", ConsoleColor.Cyan, message, Console.Out);
+                    Stage(message);
                     break;
                 default:
-                    Write("INFO", ConsoleColor.Blue, message, Console.Out);
+                    Info(message);
                     break;
             }
         }

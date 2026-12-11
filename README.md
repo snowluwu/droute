@@ -49,20 +49,16 @@
 
 ## Installation
 
-### Installer Mode
+### Installer
 
-1. Start your SOCKS5 proxy. Check its address, port, and username/password if required.
-2. Download `droute.zip` from the [latest release](https://github.com/snowluwu/droute/releases/latest) and extract it.
-3. Open `droute.exe`.
-4. Enter your SOCKS5 proxy settings and click **Apply**.
-5. Select Stable, Canary, or PTB and click **Install**. With automatic restart enabled, the installer closes Discord first. Otherwise, close Discord yourself.
-6. Close the installation log window. If the installer closed Discord, it starts it again. Otherwise, start Discord yourself.
+1. Download and extract `droute.zip` from the [latest release](https://github.com/snowluwu/droute/releases/latest).
+2. Open `droute.exe`, enter the proxy address and port, and click **Apply**. Enter credentials if your proxy requires them.
+3. Select Stable, Canary, or PTB. For a custom installation, click **Choose folder…** and select the Discord root containing the `app-*` folders.
+4. Click **Install**. If automatic restart is disabled, close Discord before installing and start it again afterward. If enabled, close the installation log window to let the installer restart Discord.
 
-To remove Droute, close Discord and use the installer's removal action for the selected build.
+To remove Droute, close Discord, select the same branch or folder, and click **Remove**.
 
-For a custom installation, click **Choose folder…** and select the Discord root containing the `app-*` folders. Click **Use installed branch** to clear the custom path and return to your last branch selection.
-
-### CLI Mode
+### Command line
 
 Close Discord before installing or removing Droute. The CLI does not close it automatically.
 
@@ -77,8 +73,8 @@ Replace `127.0.0.1:1080` with your proxy address. Use `--branch canary` or `--br
 For a custom Discord installation, use `--path` in place of `--branch`. Select the root folder containing the `app-*` folders.
 
 ```powershell
-.\droute.exe --install --path "D:\Apps\Discord"
-.\droute.exe --uninstall --path "D:\Apps\Discord"
+.\droute.exe --install --path "d:\apps\discord"
+.\droute.exe --uninstall --path "d:\apps\discord"
 ```
 
 Remove Droute from Stable:
@@ -97,39 +93,25 @@ List available options:
 
 ## How It Works
 
-### 1. Core Architecture & Interception
-* **Import Chain:** `version.dll` → `droute.dll` → `weave_proxy.dll`.
-* **Deployment:** The installer copies `version.dll` from `System32` to the active Discord version folder (`app-*`), adds `droute.dll` to its import table, and places both `droute.dll` and `weave_proxy.dll` in the same directory.
-* **Execution:** `Droute` reads proxy settings from the Windows registry (`HKCU\Software\droute`) and initializes `Weave` to handle Winsock interception and SOCKS5 routing. Original system binaries and Discord files on disk remain untouched.
+The installer adds a copy of the system `version.dll` to Discord's current `app-*` folder and adds an import for `droute.dll` to that copy. When Discord starts, Droute reads its proxy settings and starts Weave before handing control back to the executable's entry point. Weave handles Winsock calls and SOCKS5 routing.
 
-### 2. In-Memory Initialization
-`Droute` temporarily redirects the memory entry point of the executable:
-1. Restores original bytes at the entry point.
-2. Configures and launches `Weave` outside the loader lock.
-3. Transfers execution to the application CRT.
+Droute supports update recovery through Discord's Rust updater (`Discord.exe` in the installation root) and Squirrel (`Update.exe`, when present). The Rust updater hook loads through an external manifest. Both hooks restore the patch in the new Discord version before launch.
 
-* **Guarantee:** Interception activates before main application code executes, eliminating background thread initialization delays. Network activity inside early DLL initializers or TLS callbacks is not covered.
+### Troubleshooting
 
-### 3. Auto-Updates & Updater Hook
-* **Setup:** The installer places `Droute.UpdaterHook.dll` and `Update.exe.config` alongside Discord's `Update.exe` to hook the update process.
-* **Verification:** Before Discord starts, the hook scans for the latest `app-*` folder and installs any missing components (`version.dll`, `droute.dll`, `weave_proxy.dll`).
-* **Migration:** When Discord updates, the hook automatically migrates the file set. Files are published ahead of `version.dll`; a failure rolls back to previous binaries. *(Always close Discord before manually replacing installed files).*
+- Proxy settings live in `HKCU\Software\droute`. Restart Discord after changing them.
+- Logs are in `%LOCALAPPDATA%\droute\logs\<branch>\droute-YYYY-MM-DD.log`.
+- When reporting an issue, include the Droute version, Discord branch, proxy software, and the relevant log lines with a timestamp.
 
-### 4. Versioning
-* **Droute:** Core version is maintained in `installer/Properties/AssemblyInfo.cs`. The native `droute.dll` embeds the Git revision into its product version at build time.
-* **Weave:** Maintained as an independent library with its own versioning stored in `external/weave/VERSION`.
+Set the `LogLevel` DWORD under `HKCU\Software\droute`.
 
-### 5. Configuration, Logging & Troubleshooting
-* **Configuration:** Managed via the Windows registry at `HKCU\Software\droute` (requires restarting Discord after changes).
-* **Logs Location:** `%LOCALAPPDATA%\droute\logs\<branch>\droute-YYYY-MM-DD.log` (where `<branch>` is `stable`, `canary`, or `ptb`; updater logs are saved nearby).
-* **Log Levels (`LogLevel` DWORD in registry):**
-  * `0` — `TRACE` (All events and granular UDP tracing)
-  * `1` — `DEBUG` (Association attempts and SOCKS negotiations)
-  * `2` — `INFO` *(Default)* (Lifecycle events and UDP summaries)
-  * `3` — `WARN` (Non-fatal warnings)
-  * `4` — `ERROR` (Critical errors)
-
-* **Privacy & Bug Reporting:** When reporting an issue, provide your Droute version, Discord build, proxy software, and the daily log file with an approximate timestamp. Passwords, proxy credentials, payloads, and command-line arguments are **never logged** (only session IDs, PIDs, and connection generations are retained).
+| Value | Level |
+| --- | --- |
+| `0` | `TRACE` |
+| `1` | `DEBUG` |
+| `2` | `INFO` (default) |
+| `3` | `WARN` |
+| `4` | `ERROR` |
 
 ## Building
 
