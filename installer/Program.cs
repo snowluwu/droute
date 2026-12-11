@@ -118,6 +118,7 @@ namespace Droute.Installer
 
             var settings = Settings.Default;
             bool changed = false;
+
             foreach (var pair in new[]
             {
                 ("AutoRestartPatch", nameof(Settings.ManageDiscordDuringPatch)),
@@ -138,13 +139,10 @@ namespace Droute.Installer
                 {
                     if (!bool.TryParse(oldValue, out bool enabled))
                         continue;
-
                     settings[pair.Item2] = enabled;
                 }
                 else
-                {
                     settings[pair.Item2] = oldValue;
-                }
 
                 changed = true;
             }
@@ -157,14 +155,14 @@ namespace Droute.Installer
         {
             if (opts.Install && opts.Uninstall)
             {
-                CliLogger.WriteError("Use either `-install` or `-uninstall`, not both.");
+                CliLogger.Error("Use either `-install` or `-uninstall`, not both.");
                 Environment.ExitCode = 2;
                 return;
             }
 
             if (opts.DiscordPath != null && (opts.Branch != null || string.IsNullOrWhiteSpace(opts.DiscordPath)))
             {
-                CliLogger.WriteError("Use a non-empty --path instead of --branch.");
+                CliLogger.Error("Use a non-empty --path instead of --branch.");
                 Environment.ExitCode = 2;
                 return;
             }
@@ -172,7 +170,7 @@ namespace Droute.Installer
             if (!Enum.TryParse(opts.Branch ?? "stable", true, out DiscordBranch branch) ||
                 !Enum.IsDefined(typeof(DiscordBranch), branch))
             {
-                CliLogger.WriteError("Invalid branch. Expected `stable`, `canary` or `ptb`.");
+                CliLogger.Error("Invalid branch. Expected `stable`, `canary` or `ptb`.");
                 Environment.ExitCode = 2;
                 return;
             }
@@ -185,13 +183,11 @@ namespace Droute.Installer
                 {
                     if (!configChanged)
                     {
-                        CliLogger.WriteError("No action or proxy settings were specified.");
+                        CliLogger.Error("No action or proxy settings were specified.");
                         Environment.ExitCode = 2;
                     }
                     else
-                    {
                         Environment.ExitCode = 0;
-                    }
 
                     return;
                 }
@@ -205,7 +201,7 @@ namespace Droute.Installer
             }
             catch (Exception ex)
             {
-                CliLogger.WriteError(ex.Message);
+                CliLogger.Error(ex.Message);
                 Environment.ExitCode = 1;
             }
         }
@@ -284,7 +280,7 @@ namespace Droute.Installer
 
             config.Save();
 
-            CliLogger.WriteOk("Proxy configuration updated.");
+            CliLogger.Ok("Proxy configuration updated.");
             return true;
         }
     }

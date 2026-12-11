@@ -23,7 +23,7 @@ namespace Droute.Core.UpdaterHook
         /// <summary>Installs the Squirrel hook when Update.exe is present.</summary>
         /// <exception cref="IOException">A hook file could not be written.</exception>
         internal static bool InstallIfAvailable(string rootDirectory, byte[] updaterHook, string updaterConfig,
-            Action<string> onWarning, Action<string> onLog = null, Action<string> onStep = null)
+            Action<string> onWarning, Action<string> onInfo = null)
         {
             if (string.IsNullOrWhiteSpace(rootDirectory) || !Directory.Exists(rootDirectory))
                 throw new DirectoryNotFoundException("Root directory not found.");
@@ -49,10 +49,10 @@ namespace Droute.Core.UpdaterHook
 
             try
             {
-                Log(onStep, "Extracting Droute.UpdaterHook.dll...");
+                Info(onInfo, "Extracting Droute.UpdaterHook.dll...");
                 File.WriteAllBytes(stagedHook, updaterHook);
 
-                Log(onStep, "Extracting Update.exe.config...");
+                Info(onInfo, "Extracting Update.exe.config...");
                 File.WriteAllText(stagedConfig, updaterConfig);
 
                 PatchFiles.PublishStagedFile(stagedHook, hookPath);
@@ -73,7 +73,7 @@ namespace Droute.Core.UpdaterHook
         /// <summary>
         /// Removes the Squirrel hook and config, ignoring missing files.
         /// </summary>
-        internal static bool Uninstall(string rootDirectory, Action<string> onStep = null)
+        internal static bool Uninstall(string rootDirectory, Action<string> onInfo = null)
         {
             if (string.IsNullOrWhiteSpace(rootDirectory))
                 throw new ArgumentException("Root directory is required.", nameof(rootDirectory));
@@ -84,8 +84,8 @@ namespace Droute.Core.UpdaterHook
             string hookPath = GetUpdaterHookPath(rootDirectory);
             string configPath = GetUpdaterConfigPath(rootDirectory);
 
-            bool removedHook = RemoveFile(hookPath, onStep);
-            bool removedConfig = RemoveFile(configPath, onStep);
+            bool removedHook = RemoveFile(hookPath, onInfo);
+            bool removedConfig = RemoveFile(configPath, onInfo);
             return removedHook || removedConfig;
         }
     }

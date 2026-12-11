@@ -71,27 +71,33 @@ namespace Droute.Core.Installation
             }
         }
 
-        internal static void Report(Action<int, string> onProgress, int percent, string message)
+        internal static void Stage(Action<int, string> onProgress, int percent, string message)
         {
             try { onProgress?.Invoke(percent, message); }
             catch (Exception ex) { Trace.WriteLine(ex); }
         }
 
         internal static void Warn(Action<string> onWarning, string message)
-            => Log(onWarning, message);
+            => Write(onWarning, message);
 
-        internal static void Log(Action<string> onLog, string message)
+        internal static void Info(Action<string> onInfo, string message)
+            => Write(onInfo, message);
+
+        internal static void Ok(Action<string> onOk, string message)
+            => Write(onOk, message);
+
+        private static void Write(Action<string> callback, string message)
         {
-            try { onLog?.Invoke(message); }
+            try { callback?.Invoke(message); }
             catch (Exception ex) { Trace.WriteLine(ex); }
         }
 
-        internal static bool RemoveFile(string path, Action<string> onStep)
+        internal static bool RemoveFile(string path, Action<string> onInfo)
         {
             if (!File.Exists(path))
                 return false;
 
-            Log(onStep, $"Removing {Path.GetFileName(path)}...");
+            Info(onInfo, $"Removing {Path.GetFileName(path)}...");
             File.Delete(path);
             return true;
         }

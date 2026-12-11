@@ -47,12 +47,12 @@ namespace Droute.Installer.Classes
                     log(MessageLevel.Stage, message);
                     progress?.Invoke(percent);
                 };
-                Action<string> onStep = message =>
+                Action<string> onInfo = message =>
                 {
                     stage = message;
                     log(MessageLevel.Info, message);
                 };
-                Action<string> onSuccess = message => log(MessageLevel.Ok, message);
+                Action<string> onOk = message => log(MessageLevel.Ok, message);
 
                 if (install)
                 {
@@ -63,19 +63,19 @@ namespace Droute.Installer.Classes
                     {
                         log(MessageLevel.Warning, warning);
                     };
-                    PatchInstaller.Install(installation, files, onProgress, onWarning, onLog, onSuccess, onStep);
+                    PatchInstaller.Install(installation, files, onProgress, onWarning, onLog, onOk, onInfo);
                 }
                 else if (rootDirectory != null)
                 {
-                    PatchInstaller.UninstallFromRoot(rootDirectory, onProgress, onLog, onStep, onSuccess);
+                    PatchInstaller.UninstallFromRoot(rootDirectory, onProgress, onLog, onInfo, onOk);
                 }
                 else if (installation == null)
                 {
-                    PatchInstaller.Uninstall(branch, onProgress, onLog, onStep, onSuccess);
+                    PatchInstaller.Uninstall(branch, onProgress, onLog, onInfo, onOk);
                 }
                 else
                 {
-                    PatchInstaller.Uninstall(installation, onProgress, onLog, onStep, onSuccess);
+                    PatchInstaller.Uninstall(installation, onProgress, onLog, onInfo, onOk);
                 }
 
                 progress?.Invoke(100);
