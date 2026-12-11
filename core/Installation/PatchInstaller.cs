@@ -57,14 +57,9 @@ namespace Droute.Core.Installation
             Log(onLog, $"Target: {installation.AppDirectory}");
             Report(onProgress, 10, "Checking installation...");
 
-            RustHookInstaller.Validate(installation);
             Report(onProgress, 15, "Installing Discord patch...");
             InstallPatch(installation.AppDirectory, files.NativeLibrary, files.WeaveLibrary, onWarning, onLog);
             Log(onSuccess, "Discord patch installed.");
-
-            Report(onProgress, 65, "Installing Rust updater hook...");
-            RustHookInstaller.Install(installation, files, onWarning, onLog);
-            Log(onSuccess, "Rust updater hook installed.");
 
             Report(onProgress, 85, "Installing Squirrel updater hook...");
             if (SquirrelHookInstaller.InstallIfAvailable(installation.RootDirectory, files.SquirrelHook,
@@ -181,7 +176,6 @@ namespace Droute.Core.Installation
             string root = Path.GetFullPath(rootDirectory);
             Log(onLog, $"Discord root: {root}");
             Report(onProgress, 15, "Removing update recovery...");
-            RustHookInstaller.UninstallFromRoot(root, onLog);
             SquirrelHookInstaller.Uninstall(root, onLog);
 
             string appDirectory;
@@ -204,7 +198,6 @@ namespace Droute.Core.Installation
                 throw new ArgumentNullException(nameof(installation));
 
             Report(onProgress, 15, "Removing update recovery...");
-            RustHookInstaller.Uninstall(installation.RootDirectory, installation.Branch, onLog);
             SquirrelHookInstaller.Uninstall(installation.RootDirectory, onLog);
             Report(onProgress, 50, "Removing Discord patch...");
             UninstallPatch(installation.AppDirectory, onLog);

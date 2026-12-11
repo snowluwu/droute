@@ -56,13 +56,8 @@
     <Compile Include="Installation\InstallationFiles.cs" />
     <Compile Include="Installation\PatchInstaller.cs" />
     <Compile Include="Installation\PatchFiles.cs" />
-    <Compile Include="UpdaterHook\RustHookInstaller.cs" />
     <Compile Include="UpdaterHook\SquirrelHookInstaller.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
-  </ItemGroup>
-  <ItemGroup>
-    <EmbeddedResource Include="UpdaterHook\Resources\Discord.exe.manifest" />
-    <EmbeddedResource Include="UpdaterHook\Resources\Droute.Updater.manifest" />
   </ItemGroup>
   <ItemGroup>
     <PackageReference Include="Microsoft.NETFramework.ReferenceAssemblies" Version="1.0.3" PrivateAssets="all" />
