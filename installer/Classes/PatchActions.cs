@@ -56,8 +56,7 @@ namespace Droute.Installer.Classes
 
                 if (install)
                 {
-                    var files = InstallationFiles.FromBytes(Properties.Resources.Droute64, Properties.Resources.WeaveProxy,
-                        Properties.Resources.SquirrelHook, Properties.Resources.SquirrelConfig);
+                    var files = InstallationFiles.FromBytes(Properties.Resources.Droute64, Properties.Resources.WeaveProxy);
 
                     Action<string> onWarning = warning =>
                     {

@@ -7,15 +7,10 @@
     <Filter Include="src\core">
       <UniqueIdentifier>{a2b3c4d5-e6f7-8901-bcde-f12345678901}</UniqueIdentifier>
     </Filter>
-    <Filter Include="src\hook">
-      <UniqueIdentifier>{a4b5c6d7-f8a9-0123-defa-234567890123}</UniqueIdentifier>
-    </Filter>
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="pch.h" />
     <ResourceCompile Include="src\version.rc" />
-    <ClInclude Include="src\hook\process.hpp">
-      <Filter>src\hook</Filter>
     </ClInclude>
     <ClInclude Include="src\core\config.hpp">
       <Filter>src\core</Filter>
@@ -26,8 +21,6 @@
   </ItemGroup>
   <ItemGroup>
     <ClCompile Include="pch.cpp" />
-    <ClCompile Include="src\hook\process.cpp">
-      <Filter>src\hook</Filter>
     </ClCompile>
     <ClCompile Include="src\dllmain.cpp">
       <Filter>src</Filter>

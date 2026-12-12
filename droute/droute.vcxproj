@@ -74,11 +74,7 @@
     <PostBuildEvent>
       <Command>if not exist "$(SolutionDir)installer\Resources\" mkdir "$(SolutionDir)installer\Resources\"
 copy /Y "$(OutDir)$(TargetName).dll" "$(SolutionDir)installer\Resources\"
-copy /Y "$(ProjectDir)..\external\weave\dist\$(Platform)\$(Configuration)\weave_proxy.dll" "$(SolutionDir)installer\Resources\"
-
-if not exist "$(SolutionDir)squirrelHook\Resources\" mkdir "$(SolutionDir)squirrelHook\Resources\"
-copy /Y "$(OutDir)$(TargetName).dll" "$(SolutionDir)squirrelHook\Resources\"
-copy /Y "$(ProjectDir)..\external\weave\dist\$(Platform)\$(Configuration)\weave_proxy.dll" "$(SolutionDir)squirrelHook\Resources\"</Command>
+copy /Y "$(ProjectDir)..\external\weave\dist\$(Platform)\$(Configuration)\weave_proxy.dll" "$(SolutionDir)installer\Resources\"</Command>
     </PostBuildEvent>
   </ItemDefinitionGroup>
   <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
@@ -106,18 +102,13 @@ copy /Y "$(ProjectDir)..\external\weave\dist\$(Platform)\$(Configuration)\weave_
     <PostBuildEvent>
       <Command>if not exist "$(SolutionDir)installer\Resources\" mkdir "$(SolutionDir)installer\Resources\"
 copy /Y "$(OutDir)$(TargetName).dll" "$(SolutionDir)installer\Resources\"
-copy /Y "$(ProjectDir)..\external\weave\dist\$(Platform)\$(Configuration)\weave_proxy.dll" "$(SolutionDir)installer\Resources\"
-
-if not exist "$(SolutionDir)squirrelHook\Resources\" mkdir "$(SolutionDir)squirrelHook\Resources\"
-copy /Y "$(OutDir)$(TargetName).dll" "$(SolutionDir)squirrelHook\Resources\"
-copy /Y "$(ProjectDir)..\external\weave\dist\$(Platform)\$(Configuration)\weave_proxy.dll" "$(SolutionDir)squirrelHook\Resources\"</Command>
+copy /Y "$(ProjectDir)..\external\weave\dist\$(Platform)\$(Configuration)\weave_proxy.dll" "$(SolutionDir)installer\Resources\"</Command>
     </PostBuildEvent>
   </ItemDefinitionGroup>
   <ItemGroup>
     <ClInclude Include="pch.h" />
     <ClInclude Include="src\core\config.hpp" />
     <ClInclude Include="src\core\logger.hpp" />
-    <ClInclude Include="src\hook\process.hpp" />
     <ResourceCompile Include="src\version.rc" />
   </ItemGroup>
   <ItemGroup>
@@ -128,7 +119,6 @@ copy /Y "$(ProjectDir)..\external\weave\dist\$(Platform)\$(Configuration)\weave_
     <ClCompile Include="src\dllmain.cpp" />
     <ClCompile Include="src\core\config.cpp" />
     <ClCompile Include="src\core\logger.cpp" />
-    <ClCompile Include="src\hook\process.cpp" />
   </ItemGroup>
   <ItemGroup>
     <ProjectReference Include="..\external\weave\weave.vcxproj">

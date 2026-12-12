@@ -9,7 +9,6 @@ EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "installer", "installer\installer.csproj", "{DB4992B0-6C03-432E-A25A-77A8C4C424F8}"
 	ProjectSection(ProjectDependencies) = postProject
 		{828C8590-E0A0-4682-A8B9-AF390FEC0340} = {828C8590-E0A0-4682-A8B9-AF390FEC0340}
-		{9CDE44E6-5189-447C-B8F0-2E8704409468} = {9CDE44E6-5189-447C-B8F0-2E8704409468}
 	EndProjectSection
 EndProject
 Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "external", "external", "{36D591C7-65C7-A0D1-1CBC-10CDE441BDC8}"
@@ -18,12 +17,7 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "core", "core\core.csproj", 
 EndProject
 Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "weave", "external\weave\weave.vcxproj", "{B8438C57-71E7-49F9-81EB-58AB44503B72}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "squirrelHook", "squirrelHook\squirrelHook.csproj", "{9CDE44E6-5189-447C-B8F0-2E8704409468}"
-	ProjectSection(ProjectDependencies) = postProject
-		{828C8590-E0A0-4682-A8B9-AF390FEC0340} = {828C8590-E0A0-4682-A8B9-AF390FEC0340}
-	EndProjectSection
-EndProject
-Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "lib", "lib", "{19BC0518-B9E8-4B24-8117-BB22FD3E8574}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "launcher", "launcher\launcher.csproj", "{898405E3-1045-4F5A-AA04-E3A2E9AC483D}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
@@ -51,19 +45,17 @@ Global
 		{B8438C57-71E7-49F9-81EB-58AB44503B72}.Debug|x64.Build.0 = Debug|x64
 		{B8438C57-71E7-49F9-81EB-58AB44503B72}.Release|x64.ActiveCfg = Release|x64
 		{B8438C57-71E7-49F9-81EB-58AB44503B72}.Release|x64.Build.0 = Release|x64
-		{9CDE44E6-5189-447C-B8F0-2E8704409468}.Debug|x64.ActiveCfg = Debug|Any CPU
-		{9CDE44E6-5189-447C-B8F0-2E8704409468}.Debug|x64.Build.0 = Debug|Any CPU
-		{9CDE44E6-5189-447C-B8F0-2E8704409468}.Release|x64.ActiveCfg = Release|Any CPU
-		{9CDE44E6-5189-447C-B8F0-2E8704409468}.Release|x64.Build.0 = Release|Any CPU
+		{898405E3-1045-4F5A-AA04-E3A2E9AC483D}.Debug|x64.ActiveCfg = Debug|Any CPU
+		{898405E3-1045-4F5A-AA04-E3A2E9AC483D}.Debug|x64.Build.0 = Debug|Any CPU
+		{898405E3-1045-4F5A-AA04-E3A2E9AC483D}.Release|x64.ActiveCfg = Release|Any CPU
+		{898405E3-1045-4F5A-AA04-E3A2E9AC483D}.Release|x64.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
 	EndGlobalSection
 	GlobalSection(NestedProjects) = preSolution
-		{828C8590-E0A0-4682-A8B9-AF390FEC0340} = {19BC0518-B9E8-4B24-8117-BB22FD3E8574}
 		{F142A341-5EE0-442D-A15F-98AE9B48DBAE} = {36D591C7-65C7-A0D1-1CBC-10CDE441BDC8}
 		{B8438C57-71E7-49F9-81EB-58AB44503B72} = {36D591C7-65C7-A0D1-1CBC-10CDE441BDC8}
-		{9CDE44E6-5189-447C-B8F0-2E8704409468} = {19BC0518-B9E8-4B24-8117-BB22FD3E8574}
 	EndGlobalSection
 	GlobalSection(ExtensibilityGlobals) = postSolution
 		SolutionGuid = {04ED8E87-258C-4E25-A2D2-ED6BDB66E69D}

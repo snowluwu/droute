@@ -76,30 +76,6 @@ namespace Droute.Installer.Properties {
             }
         }
         
-        /// <summary>
-        ///   Ищет локализованную строку, похожую на &lt;?xml version=&quot;1.0&quot; encoding=&quot;utf-8&quot; ?&gt;
-        ///&lt;configuration&gt;
-        ///    &lt;runtime&gt;
-        ///        &lt;appDomainManagerType value=&quot;Droute.SquirrelHook.Bootstrapper&quot; /&gt;
-        ///        &lt;appDomainManagerAssembly value=&quot;Droute.UpdaterHook&quot; /&gt;
-        ///    &lt;/runtime&gt;
-        ///&lt;/configuration&gt;.
-        /// </summary>
-        internal static string SquirrelConfig {
-            get {
-                return ResourceManager.GetString("SquirrelConfig", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Поиск локализованного ресурса типа System.Byte[].
-        /// </summary>
-        internal static byte[] SquirrelHook {
-            get {
-                object obj = ResourceManager.GetObject("SquirrelHook", resourceCulture);
-                return ((byte[])(obj));
-            }
-        }
         internal static string UseInstalledBranch {
             get {
                 return ResourceManager.GetString("UseInstalledBranch", resourceCulture);

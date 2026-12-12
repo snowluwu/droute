@@ -56,7 +56,6 @@
     <Compile Include="Installation\InstallationFiles.cs" />
     <Compile Include="Installation\PatchInstaller.cs" />
     <Compile Include="Installation\PatchFiles.cs" />
-    <Compile Include="UpdaterHook\SquirrelHookInstaller.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
   </ItemGroup>
   <ItemGroup>
