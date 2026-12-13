@@ -1,0 +1,58 @@
+<Project ToolsVersion="Current" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition="'$(Configuration)' == ''">Debug</Configuration>
+    <Platform Condition="'$(Platform)' == ''">AnyCPU</Platform>
+    <ProjectGuid>{4A055B7D-A4F1-4443-8607-58C178F5E547}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <RootNamespace>Droute.Ui</RootNamespace>
+    <AssemblyName>Droute.Ui</AssemblyName>
+    <TargetFrameworkVersion>v4.8</TargetFrameworkVersion>
+    <OutputPath>bin\$(Configuration)\</OutputPath>
+    <DebugType>pdbonly</DebugType>
+    <Optimize Condition="'$(Configuration)' == 'Release'">true</Optimize>
+    <Deterministic>true</Deterministic>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Design" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Windows.Forms" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="DrButton.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="DrPalette.cs" />
+    <Compile Include="DrImageRenderer.cs" />
+    <Compile Include="DrCheckBox.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="DrChoiceAppearance.cs" />
+    <Compile Include="DrRadioButton.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="DrDropDown.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="DrGroupBox.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="DrTextBox.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="DrNumericUpDown.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="DrTabPage.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="DrTabPageCollectionEditor.cs" />
+    <Compile Include="DrTabControl.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Properties\AssemblyInfo.cs" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>
