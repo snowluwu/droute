@@ -87,10 +87,11 @@ namespace droute {
     }
 }
 
-extern "C" __declspec(dllexport) BOOL APIENTRY DllMain(HMODULE, DWORD reason, LPVOID reserved) {
+extern "C" __declspec(dllexport) BOOL APIENTRY DllMain(HMODULE, DWORD reason, LPVOID) {
     if (reason == DLL_PROCESS_ATTACH) {
-        // this integration is an executable import, not a loadlibrary plugin
-        if (!reserved || !droute::ScheduleStart())
+        // The launcher loads droute before the executable entry point runs.
+        // Both startup paths defer Weave initialization until outside the loader lock.
+        if (!droute::ScheduleStart())
             return FALSE;
     }
     return TRUE;

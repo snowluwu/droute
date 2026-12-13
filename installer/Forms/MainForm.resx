@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8"?>
+﻿<?xml version="1.0" encoding="utf-8"?>
 <root>
   <!-- 
     Microsoft ResX Schema 
@@ -118,484 +118,217 @@
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
   <assembly alias="System.Windows.Forms" name="System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" />
-  <data name="openLogsButton.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
-    <value>Top, Left, Right</value>
+  <data name="uninstallButton.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Right</value>
+  </data>
+  <data name="uninstallButton.FlatStyle" type="System.Windows.Forms.FlatStyle, System.Windows.Forms">
+    <value>Flat</value>
   </data>
   <assembly alias="System.Drawing" name="System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a" />
-  <data name="openLogsButton.Location" type="System.Drawing.Point, System.Drawing">
-    <value>6, 316</value>
+  <data name="uninstallButton.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Segoe UI Semibold, 9pt, style=Bold</value>
   </data>
-  <data name="openLogsButton.Size" type="System.Drawing.Size, System.Drawing">
-    <value>463, 26</value>
+  <data name="uninstallButton.Location" type="System.Drawing.Point, System.Drawing">
+    <value>5, 0</value>
+  </data>
+  <data name="uninstallButton.Size" type="System.Drawing.Size, System.Drawing">
+    <value>132, 32</value>
   </data>
   <assembly alias="mscorlib" name="mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" />
-  <data name="openLogsButton.TabIndex" type="System.Int32, mscorlib">
-    <value>4</value>
-  </data>
-  <data name="openLogsButton.Text" xml:space="preserve">
-    <value>Open logs</value>
-  </data>
-  <data name="&gt;&gt;openLogsButton.Name" xml:space="preserve">
-    <value>openLogsButton</value>
-  </data>
-  <data name="&gt;&gt;openLogsButton.Type" xml:space="preserve">
-    <value>System.Windows.Forms.Button, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-  </data>
-  <data name="&gt;&gt;openLogsButton.Parent" xml:space="preserve">
-    <value>tabPage1</value>
-  </data>
-  <data name="&gt;&gt;openLogsButton.ZOrder" xml:space="preserve">
+  <data name="uninstallButton.TabIndex" type="System.Int32, mscorlib">
     <value>0</value>
   </data>
-  <data name="removePatchButton.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+  <data name="uninstallButton.Text" xml:space="preserve">
+    <value>Uninstall</value>
+  </data>
+  <data name="&gt;&gt;uninstallButton.Name" xml:space="preserve">
+    <value>uninstallButton</value>
+  </data>
+  <data name="&gt;&gt;uninstallButton.Type" xml:space="preserve">
+    <value>Droute.Ui.DrButton, Droute.Ui, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;uninstallButton.Parent" xml:space="preserve">
+    <value>panel2</value>
+  </data>
+  <data name="&gt;&gt;uninstallButton.ZOrder" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <data name="installButton.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
     <value>Top, Right</value>
   </data>
-  <data name="removePatchButton.Location" type="System.Drawing.Point, System.Drawing">
-    <value>266, 274</value>
+  <data name="installButton.FlatStyle" type="System.Windows.Forms.FlatStyle, System.Windows.Forms">
+    <value>Flat</value>
   </data>
-  <data name="removePatchButton.Size" type="System.Drawing.Size, System.Drawing">
-    <value>203, 36</value>
+  <data name="installButton.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Segoe UI, 9pt, style=Bold</value>
   </data>
-  <data name="removePatchButton.TabIndex" type="System.Int32, mscorlib">
-    <value>3</value>
+  <data name="installButton.Location" type="System.Drawing.Point, System.Drawing">
+    <value>143, 0</value>
   </data>
-  <data name="removePatchButton.Text" xml:space="preserve">
-    <value>Remove</value>
+  <data name="installButton.Size" type="System.Drawing.Size, System.Drawing">
+    <value>132, 32</value>
   </data>
-  <data name="&gt;&gt;removePatchButton.Name" xml:space="preserve">
-    <value>removePatchButton</value>
-  </data>
-  <data name="&gt;&gt;removePatchButton.Type" xml:space="preserve">
-    <value>System.Windows.Forms.Button, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-  </data>
-  <data name="&gt;&gt;removePatchButton.Parent" xml:space="preserve">
-    <value>tabPage1</value>
-  </data>
-  <data name="&gt;&gt;removePatchButton.ZOrder" xml:space="preserve">
+  <data name="installButton.TabIndex" type="System.Int32, mscorlib">
     <value>1</value>
   </data>
-  <data name="installPatchButton.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
-    <value>Top, Left, Right</value>
-  </data>
-  <data name="installPatchButton.Location" type="System.Drawing.Point, System.Drawing">
-    <value>6, 274</value>
-  </data>
-  <data name="installPatchButton.Size" type="System.Drawing.Size, System.Drawing">
-    <value>254, 36</value>
-  </data>
-  <data name="installPatchButton.TabIndex" type="System.Int32, mscorlib">
-    <value>2</value>
-  </data>
-  <data name="installPatchButton.Text" xml:space="preserve">
+  <data name="installButton.Text" xml:space="preserve">
     <value>Install</value>
   </data>
-  <data name="&gt;&gt;installPatchButton.Name" xml:space="preserve">
-    <value>installPatchButton</value>
+  <data name="&gt;&gt;installButton.Name" xml:space="preserve">
+    <value>installButton</value>
   </data>
-  <data name="&gt;&gt;installPatchButton.Type" xml:space="preserve">
-    <value>System.Windows.Forms.Button, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  <data name="&gt;&gt;installButton.Type" xml:space="preserve">
+    <value>Droute.Ui.DrButton, Droute.Ui, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null</value>
   </data>
-  <data name="&gt;&gt;installPatchButton.Parent" xml:space="preserve">
-    <value>tabPage1</value>
+  <data name="&gt;&gt;installButton.Parent" xml:space="preserve">
+    <value>panel2</value>
   </data>
-  <data name="&gt;&gt;installPatchButton.ZOrder" xml:space="preserve">
-    <value>2</value>
-  </data>
-  <data name="groupBox2.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
-    <value>Top, Left, Right</value>
-  </data>
-  <data name="browseBranchButton.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
-    <value>Top, Right</value>
-  </data>
-  <data name="browseBranchButton.Location" type="System.Drawing.Point, System.Drawing">
-    <value>293, 63</value>
-  </data>
-  <data name="browseBranchButton.Size" type="System.Drawing.Size, System.Drawing">
-    <value>164, 27</value>
-  </data>
-  <data name="browseBranchButton.TabIndex" type="System.Int32, mscorlib">
-    <value>6</value>
-  </data>
-  <data name="browseBranchButton.Text" xml:space="preserve">
-    <value>Choose folder…</value>
-  </data>
-  <data name="&gt;&gt;browseBranchButton.Name" xml:space="preserve">
-    <value>browseBranchButton</value>
-  </data>
-  <data name="&gt;&gt;browseBranchButton.Type" xml:space="preserve">
-    <value>System.Windows.Forms.Button, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-  </data>
-  <data name="&gt;&gt;browseBranchButton.Parent" xml:space="preserve">
-    <value>groupBox2</value>
-  </data>
-  <data name="&gt;&gt;browseBranchButton.ZOrder" xml:space="preserve">
-    <value>0</value>
-  </data>
-  <data name="branchesComboBox.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
-    <value>Top, Left, Right</value>
-  </data>
-  <data name="branchesComboBox.Items" xml:space="preserve">
-    <value>Stable</value>
-  </data>
-  <data name="branchesComboBox.Items1" xml:space="preserve">
-    <value>Canary</value>
-  </data>
-  <data name="branchesComboBox.Items2" xml:space="preserve">
-    <value>PTB</value>
-  </data>
-  <data name="branchesComboBox.Location" type="System.Drawing.Point, System.Drawing">
-    <value>98, 66</value>
-  </data>
-  <data name="branchesComboBox.Size" type="System.Drawing.Size, System.Drawing">
-    <value>189, 21</value>
-  </data>
-  <data name="branchesComboBox.TabIndex" type="System.Int32, mscorlib">
-    <value>5</value>
-  </data>
-  <data name="branchesComboBox.Text" xml:space="preserve">
-    <value>Stable</value>
-  </data>
-  <data name="&gt;&gt;branchesComboBox.Name" xml:space="preserve">
-    <value>branchesComboBox</value>
-  </data>
-  <data name="&gt;&gt;branchesComboBox.Type" xml:space="preserve">
-    <value>System.Windows.Forms.ComboBox, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-  </data>
-  <data name="&gt;&gt;branchesComboBox.Parent" xml:space="preserve">
-    <value>groupBox2</value>
-  </data>
-  <data name="&gt;&gt;branchesComboBox.ZOrder" xml:space="preserve">
+  <data name="&gt;&gt;installButton.ZOrder" xml:space="preserve">
     <value>1</value>
   </data>
-  <data name="label6.AutoSize" type="System.Boolean, mscorlib">
-    <value>True</value>
+  <data name="panel2.Dock" type="System.Windows.Forms.DockStyle, System.Windows.Forms">
+    <value>Right</value>
   </data>
-  <data name="label6.Location" type="System.Drawing.Point, System.Drawing">
-    <value>5, 69</value>
+  <data name="panel2.Location" type="System.Drawing.Point, System.Drawing">
+    <value>512, 4</value>
   </data>
-  <data name="label6.Size" type="System.Drawing.Size, System.Drawing">
-    <value>80, 13</value>
+  <data name="panel2.Size" type="System.Drawing.Size, System.Drawing">
+    <value>275, 34</value>
   </data>
-  <data name="label6.TabIndex" type="System.Int32, mscorlib">
-    <value>4</value>
-  </data>
-  <data name="label6.Text" xml:space="preserve">
-    <value>Current branch:</value>
-  </data>
-  <data name="&gt;&gt;label6.Name" xml:space="preserve">
-    <value>label6</value>
-  </data>
-  <data name="&gt;&gt;label6.Type" xml:space="preserve">
-    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-  </data>
-  <data name="&gt;&gt;label6.Parent" xml:space="preserve">
-    <value>groupBox2</value>
-  </data>
-  <data name="&gt;&gt;label6.ZOrder" xml:space="preserve">
+  <data name="panel2.TabIndex" type="System.Int32, mscorlib">
     <value>2</value>
   </data>
-  <data name="autoRestartPatchCheckbox.AutoSize" type="System.Boolean, mscorlib">
-    <value>True</value>
+  <data name="&gt;&gt;panel2.Name" xml:space="preserve">
+    <value>panel2</value>
   </data>
-  <data name="autoRestartPatchCheckbox.Location" type="System.Drawing.Point, System.Drawing">
-    <value>6, 19</value>
-  </data>
-  <data name="autoRestartPatchCheckbox.Size" type="System.Drawing.Size, System.Drawing">
-    <value>199, 17</value>
-  </data>
-  <data name="autoRestartPatchCheckbox.TabIndex" type="System.Int32, mscorlib">
-    <value>3</value>
-  </data>
-  <data name="autoRestartPatchCheckbox.Text" xml:space="preserve">
-    <value>Automatically restart or close Discord</value>
-  </data>
-  <data name="&gt;&gt;autoRestartPatchCheckbox.Name" xml:space="preserve">
-    <value>autoRestartPatchCheckbox</value>
-  </data>
-  <data name="&gt;&gt;autoRestartPatchCheckbox.Type" xml:space="preserve">
-    <value>System.Windows.Forms.CheckBox, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-  </data>
-  <data name="&gt;&gt;autoRestartPatchCheckbox.Parent" xml:space="preserve">
-    <value>groupBox2</value>
-  </data>
-  <data name="&gt;&gt;autoRestartPatchCheckbox.ZOrder" xml:space="preserve">
-    <value>3</value>
-  </data>
-  <data name="autoRestartConfigCheckbox.AutoSize" type="System.Boolean, mscorlib">
-    <value>True</value>
-  </data>
-  <data name="autoRestartConfigCheckbox.Location" type="System.Drawing.Point, System.Drawing">
-    <value>6, 44</value>
-  </data>
-  <data name="autoRestartConfigCheckbox.Size" type="System.Drawing.Size, System.Drawing">
-    <value>186, 17</value>
-  </data>
-  <data name="autoRestartConfigCheckbox.TabIndex" type="System.Int32, mscorlib">
-    <value>2</value>
-  </data>
-  <data name="autoRestartConfigCheckbox.Text" xml:space="preserve">
-    <value>Restart Discord on Config change</value>
-  </data>
-  <data name="&gt;&gt;autoRestartConfigCheckbox.Name" xml:space="preserve">
-    <value>autoRestartConfigCheckbox</value>
-  </data>
-  <data name="&gt;&gt;autoRestartConfigCheckbox.Type" xml:space="preserve">
-    <value>System.Windows.Forms.CheckBox, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-  </data>
-  <data name="&gt;&gt;autoRestartConfigCheckbox.Parent" xml:space="preserve">
-    <value>groupBox2</value>
-  </data>
-  <data name="&gt;&gt;autoRestartConfigCheckbox.ZOrder" xml:space="preserve">
-    <value>4</value>
-  </data>
-  <data name="groupBox2.Location" type="System.Drawing.Point, System.Drawing">
-    <value>6, 171</value>
-  </data>
-  <data name="groupBox2.Size" type="System.Drawing.Size, System.Drawing">
-    <value>463, 97</value>
-  </data>
-  <data name="groupBox2.TabIndex" type="System.Int32, mscorlib">
-    <value>1</value>
-  </data>
-  <data name="groupBox2.Text" xml:space="preserve">
-    <value>Discord</value>
-  </data>
-  <data name="&gt;&gt;groupBox2.Name" xml:space="preserve">
-    <value>groupBox2</value>
-  </data>
-  <data name="&gt;&gt;groupBox2.Type" xml:space="preserve">
-    <value>System.Windows.Forms.GroupBox, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-  </data>
-  <data name="&gt;&gt;groupBox2.Parent" xml:space="preserve">
-    <value>tabPage1</value>
-  </data>
-  <data name="&gt;&gt;groupBox2.ZOrder" xml:space="preserve">
-    <value>3</value>
-  </data>
-  <data name="groupBox1.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
-    <value>Top, Left, Right</value>
-  </data>
-  <data name="resetCfgBtn.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
-    <value>NoControl</value>
-  </data>
-  <data name="resetCfgBtn.Location" type="System.Drawing.Point, System.Drawing">
-    <value>6, 127</value>
-  </data>
-  <data name="resetCfgBtn.Size" type="System.Drawing.Size, System.Drawing">
-    <value>135, 26</value>
-  </data>
-  <data name="resetCfgBtn.TabIndex" type="System.Int32, mscorlib">
-    <value>15</value>
-  </data>
-  <data name="resetCfgBtn.Text" xml:space="preserve">
-    <value>Reset</value>
-  </data>
-  <data name="&gt;&gt;resetCfgBtn.Name" xml:space="preserve">
-    <value>resetCfgBtn</value>
-  </data>
-  <data name="&gt;&gt;resetCfgBtn.Type" xml:space="preserve">
-    <value>System.Windows.Forms.Button, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-  </data>
-  <data name="&gt;&gt;resetCfgBtn.Parent" xml:space="preserve">
-    <value>groupBox1</value>
-  </data>
-  <data name="&gt;&gt;resetCfgBtn.ZOrder" xml:space="preserve">
-    <value>0</value>
-  </data>
-  <data name="applyCfgButton.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
-    <value>Top, Left, Right</value>
-  </data>
-  <data name="applyCfgButton.Location" type="System.Drawing.Point, System.Drawing">
-    <value>147, 127</value>
-  </data>
-  <data name="applyCfgButton.Size" type="System.Drawing.Size, System.Drawing">
-    <value>310, 26</value>
-  </data>
-  <data name="applyCfgButton.TabIndex" type="System.Int32, mscorlib">
-    <value>14</value>
-  </data>
-  <data name="applyCfgButton.Text" xml:space="preserve">
-    <value>Apply</value>
-  </data>
-  <data name="&gt;&gt;applyCfgButton.Name" xml:space="preserve">
-    <value>applyCfgButton</value>
-  </data>
-  <data name="&gt;&gt;applyCfgButton.Type" xml:space="preserve">
-    <value>System.Windows.Forms.Button, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-  </data>
-  <data name="&gt;&gt;applyCfgButton.Parent" xml:space="preserve">
-    <value>groupBox1</value>
-  </data>
-  <data name="&gt;&gt;applyCfgButton.ZOrder" xml:space="preserve">
-    <value>1</value>
-  </data>
-  <data name="authPanel.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
-    <value>Top, Left, Right</value>
-  </data>
-  <data name="passwordTextBox.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
-    <value>Top, Left, Right</value>
-  </data>
-  <data name="passwordTextBox.Location" type="System.Drawing.Point, System.Drawing">
-    <value>92, 29</value>
-  </data>
-  <data name="passwordTextBox.Size" type="System.Drawing.Size, System.Drawing">
-    <value>356, 20</value>
-  </data>
-  <data name="passwordTextBox.TabIndex" type="System.Int32, mscorlib">
-    <value>11</value>
-  </data>
-  <data name="&gt;&gt;passwordTextBox.Name" xml:space="preserve">
-    <value>passwordTextBox</value>
-  </data>
-  <data name="&gt;&gt;passwordTextBox.Type" xml:space="preserve">
-    <value>System.Windows.Forms.TextBox, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-  </data>
-  <data name="&gt;&gt;passwordTextBox.Parent" xml:space="preserve">
-    <value>authPanel</value>
-  </data>
-  <data name="&gt;&gt;passwordTextBox.ZOrder" xml:space="preserve">
-    <value>0</value>
-  </data>
-  <data name="label4.AutoSize" type="System.Boolean, mscorlib">
-    <value>True</value>
-  </data>
-  <data name="label4.Location" type="System.Drawing.Point, System.Drawing">
-    <value>0, 32</value>
-  </data>
-  <data name="label4.Size" type="System.Drawing.Size, System.Drawing">
-    <value>59, 13</value>
-  </data>
-  <data name="label4.TabIndex" type="System.Int32, mscorlib">
-    <value>12</value>
-  </data>
-  <data name="label4.Text" xml:space="preserve">
-    <value>Password: </value>
-  </data>
-  <data name="&gt;&gt;label4.Name" xml:space="preserve">
-    <value>label4</value>
-  </data>
-  <data name="&gt;&gt;label4.Type" xml:space="preserve">
-    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-  </data>
-  <data name="&gt;&gt;label4.Parent" xml:space="preserve">
-    <value>authPanel</value>
-  </data>
-  <data name="&gt;&gt;label4.ZOrder" xml:space="preserve">
-    <value>1</value>
-  </data>
-  <data name="userTextBox.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
-    <value>Top, Left, Right</value>
-  </data>
-  <data name="userTextBox.Location" type="System.Drawing.Point, System.Drawing">
-    <value>92, 3</value>
-  </data>
-  <data name="userTextBox.Size" type="System.Drawing.Size, System.Drawing">
-    <value>356, 20</value>
-  </data>
-  <data name="userTextBox.TabIndex" type="System.Int32, mscorlib">
-    <value>9</value>
-  </data>
-  <data name="&gt;&gt;userTextBox.Name" xml:space="preserve">
-    <value>userTextBox</value>
-  </data>
-  <data name="&gt;&gt;userTextBox.Type" xml:space="preserve">
-    <value>System.Windows.Forms.TextBox, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-  </data>
-  <data name="&gt;&gt;userTextBox.Parent" xml:space="preserve">
-    <value>authPanel</value>
-  </data>
-  <data name="&gt;&gt;userTextBox.ZOrder" xml:space="preserve">
-    <value>2</value>
-  </data>
-  <data name="label3.AutoSize" type="System.Boolean, mscorlib">
-    <value>True</value>
-  </data>
-  <data name="label3.Location" type="System.Drawing.Point, System.Drawing">
-    <value>0, 6</value>
-  </data>
-  <data name="label3.Size" type="System.Drawing.Size, System.Drawing">
-    <value>35, 13</value>
-  </data>
-  <data name="label3.TabIndex" type="System.Int32, mscorlib">
-    <value>13</value>
-  </data>
-  <data name="label3.Text" xml:space="preserve">
-    <value>User: </value>
-  </data>
-  <data name="&gt;&gt;label3.Name" xml:space="preserve">
-    <value>label3</value>
-  </data>
-  <data name="&gt;&gt;label3.Type" xml:space="preserve">
-    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-  </data>
-  <data name="&gt;&gt;label3.Parent" xml:space="preserve">
-    <value>authPanel</value>
-  </data>
-  <data name="&gt;&gt;label3.ZOrder" xml:space="preserve">
-    <value>3</value>
-  </data>
-  <data name="authPanel.Location" type="System.Drawing.Point, System.Drawing">
-    <value>6, 70</value>
-  </data>
-  <data name="authPanel.Size" type="System.Drawing.Size, System.Drawing">
-    <value>451, 54</value>
-  </data>
-  <data name="authPanel.TabIndex" type="System.Int32, mscorlib">
-    <value>5</value>
-  </data>
-  <data name="&gt;&gt;authPanel.Name" xml:space="preserve">
-    <value>authPanel</value>
-  </data>
-  <data name="&gt;&gt;authPanel.Type" xml:space="preserve">
+  <data name="&gt;&gt;panel2.Type" xml:space="preserve">
     <value>System.Windows.Forms.Panel, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </data>
-  <data name="&gt;&gt;authPanel.Parent" xml:space="preserve">
-    <value>groupBox1</value>
+  <data name="&gt;&gt;panel2.Parent" xml:space="preserve">
+    <value>panel1</value>
   </data>
-  <data name="&gt;&gt;authPanel.ZOrder" xml:space="preserve">
+  <data name="&gt;&gt;panel2.ZOrder" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <data name="statusLabel.Dock" type="System.Windows.Forms.DockStyle, System.Windows.Forms">
+    <value>Left</value>
+  </data>
+  <data name="statusLabel.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Segoe UI Semibold, 9.75pt, style=Bold</value>
+  </data>
+  <data name="statusLabel.Location" type="System.Drawing.Point, System.Drawing">
+    <value>23, 4</value>
+  </data>
+  <data name="statusLabel.Size" type="System.Drawing.Size, System.Drawing">
+    <value>470, 34</value>
+  </data>
+  <data name="statusLabel.TabIndex" type="System.Int32, mscorlib">
+    <value>1</value>
+  </data>
+  <data name="statusLabel.Text" xml:space="preserve">
+    <value>Ready</value>
+  </data>
+  <data name="statusLabel.TextAlign" type="System.Drawing.ContentAlignment, System.Drawing">
+    <value>MiddleLeft</value>
+  </data>
+  <data name="&gt;&gt;statusLabel.Name" xml:space="preserve">
+    <value>statusLabel</value>
+  </data>
+  <data name="&gt;&gt;statusLabel.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;statusLabel.Parent" xml:space="preserve">
+    <value>panel1</value>
+  </data>
+  <data name="&gt;&gt;statusLabel.ZOrder" xml:space="preserve">
+    <value>1</value>
+  </data>
+  <data name="statusDot.Dock" type="System.Windows.Forms.DockStyle, System.Windows.Forms">
+    <value>Left</value>
+  </data>
+  <data name="statusDot.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Microsoft Sans Serif, 12pt</value>
+  </data>
+  <data name="statusDot.Location" type="System.Drawing.Point, System.Drawing">
+    <value>4, 4</value>
+  </data>
+  <data name="statusDot.Size" type="System.Drawing.Size, System.Drawing">
+    <value>19, 34</value>
+  </data>
+  <data name="statusDot.TabIndex" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="statusDot.Text" xml:space="preserve">
+    <value>●</value>
+  </data>
+  <data name="statusDot.TextAlign" type="System.Drawing.ContentAlignment, System.Drawing">
+    <value>MiddleLeft</value>
+  </data>
+  <data name="&gt;&gt;statusDot.Name" xml:space="preserve">
+    <value>statusDot</value>
+  </data>
+  <data name="&gt;&gt;statusDot.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;statusDot.Parent" xml:space="preserve">
+    <value>panel1</value>
+  </data>
+  <data name="&gt;&gt;statusDot.ZOrder" xml:space="preserve">
     <value>2</value>
   </data>
-  <data name="portNumeric.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
-    <value>Top, Right</value>
+  <data name="panel1.Dock" type="System.Windows.Forms.DockStyle, System.Windows.Forms">
+    <value>Bottom</value>
   </data>
-  <data name="portNumeric.Location" type="System.Drawing.Point, System.Drawing">
-    <value>395, 18</value>
+  <data name="panel1.Location" type="System.Drawing.Point, System.Drawing">
+    <value>4, 514</value>
   </data>
-  <data name="portNumeric.Size" type="System.Drawing.Size, System.Drawing">
-    <value>62, 20</value>
+  <data name="panel1.Padding" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>4, 4, 4, 4</value>
   </data>
-  <data name="portNumeric.TabIndex" type="System.Int32, mscorlib">
-    <value>4</value>
+  <data name="panel1.Size" type="System.Drawing.Size, System.Drawing">
+    <value>791, 42</value>
   </data>
-  <data name="&gt;&gt;portNumeric.Name" xml:space="preserve">
-    <value>portNumeric</value>
+  <data name="panel1.TabIndex" type="System.Int32, mscorlib">
+    <value>1</value>
   </data>
-  <data name="&gt;&gt;portNumeric.Type" xml:space="preserve">
-    <value>System.Windows.Forms.NumericUpDown, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  <data name="&gt;&gt;panel1.Name" xml:space="preserve">
+    <value>panel1</value>
   </data>
-  <data name="&gt;&gt;portNumeric.Parent" xml:space="preserve">
-    <value>groupBox1</value>
+  <data name="&gt;&gt;panel1.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Panel, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </data>
-  <data name="&gt;&gt;portNumeric.ZOrder" xml:space="preserve">
-    <value>3</value>
+  <data name="&gt;&gt;panel1.Parent" xml:space="preserve">
+    <value>$this</value>
   </data>
-  <data name="label2.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
-    <value>Top, Right</value>
+  <data name="&gt;&gt;panel1.ZOrder" xml:space="preserve">
+    <value>1</value>
+  </data>
+  <data name="sidebar.Alignment" type="System.Windows.Forms.TabAlignment, System.Windows.Forms">
+    <value>Left</value>
+  </data>
+  <data name="discordInstallationGroup.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Left, Right</value>
   </data>
   <data name="label2.AutoSize" type="System.Boolean, mscorlib">
     <value>True</value>
   </data>
+  <data name="label2.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
   <data name="label2.Location" type="System.Drawing.Point, System.Drawing">
-    <value>357, 21</value>
+    <value>8, 263</value>
+  </data>
+  <data name="label2.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>0, 16, 0, 8</value>
   </data>
   <data name="label2.Size" type="System.Drawing.Size, System.Drawing">
-    <value>32, 13</value>
+    <value>70, 17</value>
   </data>
   <data name="label2.TabIndex" type="System.Int32, mscorlib">
-    <value>3</value>
+    <value>11</value>
   </data>
   <data name="label2.Text" xml:space="preserve">
-    <value>Port: </value>
+    <value>Optional</value>
   </data>
   <data name="&gt;&gt;label2.Name" xml:space="preserve">
     <value>label2</value>
@@ -604,76 +337,64 @@
     <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </data>
   <data name="&gt;&gt;label2.Parent" xml:space="preserve">
-    <value>groupBox1</value>
+    <value>discordInstallationGroup</value>
   </data>
   <data name="&gt;&gt;label2.ZOrder" xml:space="preserve">
-    <value>4</value>
+    <value>0</value>
   </data>
-  <data name="hostTextBox.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
-    <value>Top, Left, Right</value>
+  <data name="restartDiscordBeforeChanges.FlatStyle" type="System.Windows.Forms.FlatStyle, System.Windows.Forms">
+    <value>Flat</value>
   </data>
-  <data name="hostTextBox.Location" type="System.Drawing.Point, System.Drawing">
-    <value>47, 18</value>
+  <data name="restartDiscordBeforeChanges.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
   </data>
-  <data name="hostTextBox.Size" type="System.Drawing.Size, System.Drawing">
-    <value>304, 20</value>
+  <data name="restartDiscordBeforeChanges.Location" type="System.Drawing.Point, System.Drawing">
+    <value>11, 219</value>
   </data>
-  <data name="hostTextBox.TabIndex" type="System.Int32, mscorlib">
-    <value>2</value>
+  <data name="restartDiscordBeforeChanges.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>0, 0, 0, 4</value>
   </data>
-  <data name="&gt;&gt;hostTextBox.Name" xml:space="preserve">
-    <value>hostTextBox</value>
+  <data name="restartDiscordBeforeChanges.Size" type="System.Drawing.Size, System.Drawing">
+    <value>586, 24</value>
   </data>
-  <data name="&gt;&gt;hostTextBox.Type" xml:space="preserve">
-    <value>System.Windows.Forms.TextBox, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  <data name="restartDiscordBeforeChanges.TabIndex" type="System.Int32, mscorlib">
+    <value>10</value>
   </data>
-  <data name="&gt;&gt;hostTextBox.Parent" xml:space="preserve">
-    <value>groupBox1</value>
+  <data name="restartDiscordBeforeChanges.Text" xml:space="preserve">
+    <value>Close Discord during installation or removal</value>
   </data>
-  <data name="&gt;&gt;hostTextBox.ZOrder" xml:space="preserve">
-    <value>5</value>
+  <data name="&gt;&gt;restartDiscordBeforeChanges.Name" xml:space="preserve">
+    <value>restartDiscordBeforeChanges</value>
   </data>
-  <data name="authCheckBox.AutoSize" type="System.Boolean, mscorlib">
-    <value>True</value>
+  <data name="&gt;&gt;restartDiscordBeforeChanges.Type" xml:space="preserve">
+    <value>Droute.Ui.DrCheckBox, Droute.Ui, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null</value>
   </data>
-  <data name="authCheckBox.Location" type="System.Drawing.Point, System.Drawing">
-    <value>9, 47</value>
+  <data name="&gt;&gt;restartDiscordBeforeChanges.Parent" xml:space="preserve">
+    <value>discordInstallationGroup</value>
   </data>
-  <data name="authCheckBox.Size" type="System.Drawing.Size, System.Drawing">
-    <value>94, 17</value>
-  </data>
-  <data name="authCheckBox.TabIndex" type="System.Int32, mscorlib">
+  <data name="&gt;&gt;restartDiscordBeforeChanges.ZOrder" xml:space="preserve">
     <value>1</value>
-  </data>
-  <data name="authCheckBox.Text" xml:space="preserve">
-    <value>Authentication</value>
-  </data>
-  <data name="&gt;&gt;authCheckBox.Name" xml:space="preserve">
-    <value>authCheckBox</value>
-  </data>
-  <data name="&gt;&gt;authCheckBox.Type" xml:space="preserve">
-    <value>System.Windows.Forms.CheckBox, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-  </data>
-  <data name="&gt;&gt;authCheckBox.Parent" xml:space="preserve">
-    <value>groupBox1</value>
-  </data>
-  <data name="&gt;&gt;authCheckBox.ZOrder" xml:space="preserve">
-    <value>6</value>
   </data>
   <data name="label1.AutoSize" type="System.Boolean, mscorlib">
     <value>True</value>
   </data>
+  <data name="label1.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
   <data name="label1.Location" type="System.Drawing.Point, System.Drawing">
-    <value>6, 21</value>
+    <value>8, 194</value>
+  </data>
+  <data name="label1.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>0, 16, 0, 8</value>
   </data>
   <data name="label1.Size" type="System.Drawing.Size, System.Drawing">
-    <value>35, 13</value>
+    <value>50, 17</value>
   </data>
   <data name="label1.TabIndex" type="System.Int32, mscorlib">
-    <value>0</value>
+    <value>9</value>
   </data>
   <data name="label1.Text" xml:space="preserve">
-    <value>Host: </value>
+    <value>Droute</value>
   </data>
   <data name="&gt;&gt;label1.Name" xml:space="preserve">
     <value>label1</value>
@@ -682,448 +403,462 @@
     <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </data>
   <data name="&gt;&gt;label1.Parent" xml:space="preserve">
-    <value>groupBox1</value>
+    <value>discordInstallationGroup</value>
   </data>
   <data name="&gt;&gt;label1.ZOrder" xml:space="preserve">
-    <value>7</value>
-  </data>
-  <data name="groupBox1.Location" type="System.Drawing.Point, System.Drawing">
-    <value>6, 6</value>
-  </data>
-  <data name="groupBox1.Size" type="System.Drawing.Size, System.Drawing">
-    <value>463, 159</value>
-  </data>
-  <data name="groupBox1.TabIndex" type="System.Int32, mscorlib">
-    <value>0</value>
-  </data>
-  <data name="groupBox1.Text" xml:space="preserve">
-    <value>Proxy Configuration</value>
-  </data>
-  <data name="&gt;&gt;groupBox1.Name" xml:space="preserve">
-    <value>groupBox1</value>
-  </data>
-  <data name="&gt;&gt;groupBox1.Type" xml:space="preserve">
-    <value>System.Windows.Forms.GroupBox, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-  </data>
-  <data name="&gt;&gt;groupBox1.Parent" xml:space="preserve">
-    <value>tabPage1</value>
-  </data>
-  <data name="&gt;&gt;groupBox1.ZOrder" xml:space="preserve">
-    <value>4</value>
-  </data>
-  <data name="tabPage1.Location" type="System.Drawing.Point, System.Drawing">
-    <value>4, 22</value>
-  </data>
-  <data name="tabPage1.Padding" type="System.Windows.Forms.Padding, System.Windows.Forms">
-    <value>3, 3, 3, 3</value>
-  </data>
-  <data name="tabPage1.Size" type="System.Drawing.Size, System.Drawing">
-    <value>475, 346</value>
-  </data>
-  <data name="tabPage1.TabIndex" type="System.Int32, mscorlib">
-    <value>0</value>
-  </data>
-  <data name="tabPage1.Text" xml:space="preserve">
-    <value>General</value>
-  </data>
-  <data name="&gt;&gt;tabPage1.Name" xml:space="preserve">
-    <value>tabPage1</value>
-  </data>
-  <data name="&gt;&gt;tabPage1.Type" xml:space="preserve">
-    <value>System.Windows.Forms.TabPage, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-  </data>
-  <data name="&gt;&gt;tabPage1.Parent" xml:space="preserve">
-    <value>tabControl</value>
-  </data>
-  <data name="&gt;&gt;tabPage1.ZOrder" xml:space="preserve">
-    <value>0</value>
-  </data>
-  <data name="systemLanguageRadioButton.AutoSize" type="System.Boolean, mscorlib">
-    <value>True</value>
-  </data>
-  <data name="systemLanguageRadioButton.Location" type="System.Drawing.Point, System.Drawing">
-    <value>327, 68</value>
-  </data>
-  <data name="systemLanguageRadioButton.Size" type="System.Drawing.Size, System.Drawing">
-    <value>94, 17</value>
-  </data>
-  <data name="systemLanguageRadioButton.TabIndex" type="System.Int32, mscorlib">
-    <value>16</value>
-  </data>
-  <data name="systemLanguageRadioButton.Text" xml:space="preserve">
-    <value>System default</value>
-  </data>
-  <data name="&gt;&gt;systemLanguageRadioButton.Name" xml:space="preserve">
-    <value>systemLanguageRadioButton</value>
-  </data>
-  <data name="&gt;&gt;systemLanguageRadioButton.Type" xml:space="preserve">
-    <value>System.Windows.Forms.RadioButton, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-  </data>
-  <data name="&gt;&gt;systemLanguageRadioButton.Parent" xml:space="preserve">
-    <value>tabPage2</value>
-  </data>
-  <data name="&gt;&gt;systemLanguageRadioButton.ZOrder" xml:space="preserve">
-    <value>0</value>
-  </data>
-  <data name="zhRadioButton.AutoSize" type="System.Boolean, mscorlib">
-    <value>True</value>
-  </data>
-  <data name="zhRadioButton.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
-    <value>NoControl</value>
-  </data>
-  <data name="zhRadioButton.Location" type="System.Drawing.Point, System.Drawing">
-    <value>248, 68</value>
-  </data>
-  <data name="zhRadioButton.Size" type="System.Drawing.Size, System.Drawing">
-    <value>73, 17</value>
-  </data>
-  <data name="zhRadioButton.TabIndex" type="System.Int32, mscorlib">
-    <value>15</value>
-  </data>
-  <data name="zhRadioButton.Text" xml:space="preserve">
-    <value>简体中文</value>
-  </data>
-  <data name="&gt;&gt;zhRadioButton.Name" xml:space="preserve">
-    <value>zhRadioButton</value>
-  </data>
-  <data name="&gt;&gt;zhRadioButton.Type" xml:space="preserve">
-    <value>System.Windows.Forms.RadioButton, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-  </data>
-  <data name="&gt;&gt;zhRadioButton.Parent" xml:space="preserve">
-    <value>tabPage2</value>
-  </data>
-  <data name="&gt;&gt;zhRadioButton.ZOrder" xml:space="preserve">
-    <value>1</value>
-  </data>
-  <data name="ruRadioButton.AutoSize" type="System.Boolean, mscorlib">
-    <value>True</value>
-  </data>
-  <data name="ruRadioButton.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
-    <value>NoControl</value>
-  </data>
-  <data name="ruRadioButton.Location" type="System.Drawing.Point, System.Drawing">
-    <value>175, 68</value>
-  </data>
-  <data name="ruRadioButton.Size" type="System.Drawing.Size, System.Drawing">
-    <value>67, 17</value>
-  </data>
-  <data name="ruRadioButton.TabIndex" type="System.Int32, mscorlib">
-    <value>14</value>
-  </data>
-  <data name="ruRadioButton.Text" xml:space="preserve">
-    <value>Русский</value>
-  </data>
-  <data name="&gt;&gt;ruRadioButton.Name" xml:space="preserve">
-    <value>ruRadioButton</value>
-  </data>
-  <data name="&gt;&gt;ruRadioButton.Type" xml:space="preserve">
-    <value>System.Windows.Forms.RadioButton, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-  </data>
-  <data name="&gt;&gt;ruRadioButton.Parent" xml:space="preserve">
-    <value>tabPage2</value>
-  </data>
-  <data name="&gt;&gt;ruRadioButton.ZOrder" xml:space="preserve">
     <value>2</value>
   </data>
-  <data name="enRadioButton.AutoSize" type="System.Boolean, mscorlib">
-    <value>True</value>
+  <data name="includeSunbird.FlatStyle" type="System.Windows.Forms.FlatStyle, System.Windows.Forms">
+    <value>Flat</value>
   </data>
-  <data name="enRadioButton.Location" type="System.Drawing.Point, System.Drawing">
-    <value>108, 68</value>
+  <data name="includeSunbird.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
   </data>
-  <data name="enRadioButton.Size" type="System.Drawing.Size, System.Drawing">
-    <value>59, 17</value>
+  <data name="includeSunbird.Location" type="System.Drawing.Point, System.Drawing">
+    <value>11, 288</value>
   </data>
-  <data name="enRadioButton.TabIndex" type="System.Int32, mscorlib">
-    <value>13</value>
+  <data name="includeSunbird.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>0, 0, 0, 0</value>
   </data>
-  <data name="enRadioButton.Text" xml:space="preserve">
-    <value>English</value>
+  <data name="includeSunbird.Size" type="System.Drawing.Size, System.Drawing">
+    <value>586, 24</value>
   </data>
-  <data name="&gt;&gt;enRadioButton.Name" xml:space="preserve">
-    <value>enRadioButton</value>
+  <data name="includeSunbird.TabIndex" type="System.Int32, mscorlib">
+    <value>5</value>
   </data>
-  <data name="&gt;&gt;enRadioButton.Type" xml:space="preserve">
-    <value>System.Windows.Forms.RadioButton, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  <data name="includeSunbird.Text" xml:space="preserve">
+    <value>Sunbird support</value>
   </data>
-  <data name="&gt;&gt;enRadioButton.Parent" xml:space="preserve">
-    <value>tabPage2</value>
+  <data name="&gt;&gt;includeSunbird.Name" xml:space="preserve">
+    <value>includeSunbird</value>
   </data>
-  <data name="&gt;&gt;enRadioButton.ZOrder" xml:space="preserve">
+  <data name="&gt;&gt;includeSunbird.Type" xml:space="preserve">
+    <value>Droute.Ui.DrCheckBox, Droute.Ui, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;includeSunbird.Parent" xml:space="preserve">
+    <value>discordInstallationGroup</value>
+  </data>
+  <data name="&gt;&gt;includeSunbird.ZOrder" xml:space="preserve">
     <value>3</value>
   </data>
-  <data name="versionLabel.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
-    <value>Top, Right</value>
-  </data>
-  <data name="versionLabel.AutoSize" type="System.Boolean, mscorlib">
+  <data name="label3.AutoSize" type="System.Boolean, mscorlib">
     <value>True</value>
   </data>
-  <data name="versionLabel.Font" type="System.Drawing.Font, System.Drawing">
-    <value>Segoe UI, 8.25pt</value>
+  <data name="label3.Location" type="System.Drawing.Point, System.Drawing">
+    <value>8, 38</value>
   </data>
-  <data name="versionLabel.Location" type="System.Drawing.Point, System.Drawing">
-    <value>427, 89</value>
+  <data name="label3.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>0, 0, 0, 8</value>
   </data>
-  <data name="versionLabel.Size" type="System.Drawing.Size, System.Drawing">
-    <value>42, 13</value>
+  <data name="label3.Size" type="System.Drawing.Size, System.Drawing">
+    <value>104, 17</value>
   </data>
-  <data name="versionLabel.TabIndex" type="System.Int32, mscorlib">
-    <value>12</value>
+  <data name="label3.TabIndex" type="System.Int32, mscorlib">
+    <value>0</value>
   </data>
-  <data name="versionLabel.Text" xml:space="preserve">
-    <value>v. 0.0.0</value>
+  <data name="label3.Text" xml:space="preserve">
+    <value>Release channel</value>
   </data>
-  <data name="&gt;&gt;versionLabel.Name" xml:space="preserve">
-    <value>versionLabel</value>
+  <data name="&gt;&gt;label3.Name" xml:space="preserve">
+    <value>label3</value>
   </data>
-  <data name="&gt;&gt;versionLabel.Type" xml:space="preserve">
+  <data name="&gt;&gt;label3.Type" xml:space="preserve">
     <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </data>
-  <data name="&gt;&gt;versionLabel.Parent" xml:space="preserve">
-    <value>tabPage2</value>
+  <data name="&gt;&gt;label3.Parent" xml:space="preserve">
+    <value>discordInstallationGroup</value>
   </data>
-  <data name="&gt;&gt;versionLabel.ZOrder" xml:space="preserve">
+  <data name="&gt;&gt;label3.ZOrder" xml:space="preserve">
     <value>4</value>
   </data>
-  <data name="licenseLink.AutoSize" type="System.Boolean, mscorlib">
-    <value>True</value>
+  <data name="customTarget.FlatStyle" type="System.Windows.Forms.FlatStyle, System.Windows.Forms">
+    <value>Flat</value>
   </data>
-  <data name="licenseLink.Font" type="System.Drawing.Font, System.Drawing">
-    <value>Segoe UI, 8.25pt</value>
+  <data name="customTarget.Location" type="System.Drawing.Point, System.Drawing">
+    <value>131, 352</value>
   </data>
-  <data name="licenseLink.Location" type="System.Drawing.Point, System.Drawing">
-    <value>229, 163</value>
+  <data name="customTarget.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>0, 0, 4, 0</value>
   </data>
-  <data name="licenseLink.Size" type="System.Drawing.Size, System.Drawing">
-    <value>56, 13</value>
+  <data name="customTarget.Size" type="System.Drawing.Size, System.Drawing">
+    <value>140, 24</value>
   </data>
-  <data name="licenseLink.TabIndex" type="System.Int32, mscorlib">
+  <data name="customTarget.TabIndex" type="System.Int32, mscorlib">
     <value>8</value>
   </data>
-  <data name="licenseLink.Text" xml:space="preserve">
-    <value>[ License ]</value>
+  <data name="customTarget.Text" xml:space="preserve">
+    <value>Custom path</value>
   </data>
-  <data name="licenseLink.TextAlign" type="System.Drawing.ContentAlignment, System.Drawing">
-    <value>MiddleLeft</value>
+  <data name="&gt;&gt;customTarget.Name" xml:space="preserve">
+    <value>customTarget</value>
   </data>
-  <data name="&gt;&gt;licenseLink.Name" xml:space="preserve">
-    <value>licenseLink</value>
+  <data name="&gt;&gt;customTarget.Type" xml:space="preserve">
+    <value>Droute.Ui.DrRadioButton, Droute.Ui, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null</value>
   </data>
-  <data name="&gt;&gt;licenseLink.Type" xml:space="preserve">
-    <value>System.Windows.Forms.LinkLabel, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  <data name="&gt;&gt;customTarget.Parent" xml:space="preserve">
+    <value>discordInstallationGroup</value>
   </data>
-  <data name="&gt;&gt;licenseLink.Parent" xml:space="preserve">
-    <value>tabPage2</value>
-  </data>
-  <data name="&gt;&gt;licenseLink.ZOrder" xml:space="preserve">
+  <data name="&gt;&gt;customTarget.ZOrder" xml:space="preserve">
     <value>5</value>
   </data>
-  <data name="repoLink.AutoSize" type="System.Boolean, mscorlib">
+  <data name="label6.AutoSize" type="System.Boolean, mscorlib">
     <value>True</value>
   </data>
-  <data name="repoLink.Font" type="System.Drawing.Font, System.Drawing">
-    <value>Segoe UI, 8.25pt</value>
+  <data name="label6.Location" type="System.Drawing.Point, System.Drawing">
+    <value>8, 327</value>
   </data>
-  <data name="repoLink.Location" type="System.Drawing.Point, System.Drawing">
-    <value>107, 163</value>
+  <data name="label6.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>0, 16, 0, 8</value>
   </data>
-  <data name="repoLink.Size" type="System.Drawing.Size, System.Drawing">
-    <value>114, 13</value>
+  <data name="label6.Size" type="System.Drawing.Size, System.Drawing">
+    <value>92, 17</value>
   </data>
-  <data name="repoLink.TabIndex" type="System.Int32, mscorlib">
-    <value>7</value>
-  </data>
-  <data name="repoLink.Text" xml:space="preserve">
-    <value>[ GitHub Repository ]</value>
-  </data>
-  <data name="repoLink.TextAlign" type="System.Drawing.ContentAlignment, System.Drawing">
-    <value>MiddleLeft</value>
-  </data>
-  <data name="&gt;&gt;repoLink.Name" xml:space="preserve">
-    <value>repoLink</value>
-  </data>
-  <data name="&gt;&gt;repoLink.Type" xml:space="preserve">
-    <value>System.Windows.Forms.LinkLabel, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-  </data>
-  <data name="&gt;&gt;repoLink.Parent" xml:space="preserve">
-    <value>tabPage2</value>
-  </data>
-  <data name="&gt;&gt;repoLink.ZOrder" xml:space="preserve">
+  <data name="label6.TabIndex" type="System.Int32, mscorlib">
     <value>6</value>
   </data>
-  <data name="inspiredLink.AutoSize" type="System.Boolean, mscorlib">
-    <value>True</value>
+  <data name="label6.Text" xml:space="preserve">
+    <value>Launch target</value>
   </data>
-  <data name="inspiredLink.Font" type="System.Drawing.Font, System.Drawing">
-    <value>Segoe UI, 8.25pt</value>
+  <data name="&gt;&gt;label6.Name" xml:space="preserve">
+    <value>label6</value>
   </data>
-  <data name="inspiredLink.Location" type="System.Drawing.Point, System.Drawing">
-    <value>107, 138</value>
-  </data>
-  <data name="inspiredLink.Size" type="System.Drawing.Size, System.Drawing">
-    <value>77, 13</value>
-  </data>
-  <data name="inspiredLink.TabIndex" type="System.Int32, mscorlib">
-    <value>11</value>
-  </data>
-  <data name="inspiredLink.Text" xml:space="preserve">
-    <value>[ force-proxy ]</value>
-  </data>
-  <data name="inspiredLink.TextAlign" type="System.Drawing.ContentAlignment, System.Drawing">
-    <value>MiddleLeft</value>
-  </data>
-  <data name="&gt;&gt;inspiredLink.Name" xml:space="preserve">
-    <value>inspiredLink</value>
-  </data>
-  <data name="&gt;&gt;inspiredLink.Type" xml:space="preserve">
-    <value>System.Windows.Forms.LinkLabel, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-  </data>
-  <data name="&gt;&gt;inspiredLink.Parent" xml:space="preserve">
-    <value>tabPage2</value>
-  </data>
-  <data name="&gt;&gt;inspiredLink.ZOrder" xml:space="preserve">
-    <value>7</value>
-  </data>
-  <data name="label11.Font" type="System.Drawing.Font, System.Drawing">
-    <value>Segoe UI Semibold, 9.75pt, style=Bold</value>
-  </data>
-  <data name="label11.Location" type="System.Drawing.Point, System.Drawing">
-    <value>3, 133</value>
-  </data>
-  <data name="label11.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
-    <value>0, 0, 0, 0</value>
-  </data>
-  <data name="label11.Size" type="System.Drawing.Size, System.Drawing">
-    <value>98, 20</value>
-  </data>
-  <data name="label11.TabIndex" type="System.Int32, mscorlib">
-    <value>10</value>
-  </data>
-  <data name="label11.Text" xml:space="preserve">
-    <value>Inspired by:</value>
-  </data>
-  <data name="label11.TextAlign" type="System.Drawing.ContentAlignment, System.Drawing">
-    <value>MiddleLeft</value>
-  </data>
-  <data name="&gt;&gt;label11.Name" xml:space="preserve">
-    <value>label11</value>
-  </data>
-  <data name="&gt;&gt;label11.Type" xml:space="preserve">
+  <data name="&gt;&gt;label6.Type" xml:space="preserve">
     <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </data>
-  <data name="&gt;&gt;label11.Parent" xml:space="preserve">
-    <value>tabPage2</value>
+  <data name="&gt;&gt;label6.Parent" xml:space="preserve">
+    <value>discordInstallationGroup</value>
   </data>
-  <data name="&gt;&gt;label11.ZOrder" xml:space="preserve">
+  <data name="&gt;&gt;label6.ZOrder" xml:space="preserve">
+    <value>6</value>
+  </data>
+  <data name="standardTarget.FlatStyle" type="System.Windows.Forms.FlatStyle, System.Windows.Forms">
+    <value>Flat</value>
+  </data>
+  <data name="standardTarget.Location" type="System.Drawing.Point, System.Drawing">
+    <value>11, 352</value>
+  </data>
+  <data name="standardTarget.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>0, 0, 4, 0</value>
+  </data>
+  <data name="standardTarget.Size" type="System.Drawing.Size, System.Drawing">
+    <value>116, 24</value>
+  </data>
+  <data name="standardTarget.TabIndex" type="System.Int32, mscorlib">
+    <value>7</value>
+  </data>
+  <data name="standardTarget.Text" xml:space="preserve">
+    <value>Standard</value>
+  </data>
+  <data name="&gt;&gt;standardTarget.Name" xml:space="preserve">
+    <value>standardTarget</value>
+  </data>
+  <data name="&gt;&gt;standardTarget.Type" xml:space="preserve">
+    <value>Droute.Ui.DrRadioButton, Droute.Ui, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;standardTarget.Parent" xml:space="preserve">
+    <value>discordInstallationGroup</value>
+  </data>
+  <data name="&gt;&gt;standardTarget.ZOrder" xml:space="preserve">
+    <value>7</value>
+  </data>
+  <data name="discordBranches.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Left, Right</value>
+  </data>
+  <data name="discordBranches.FlatStyle" type="System.Windows.Forms.FlatStyle, System.Windows.Forms">
+    <value>Flat</value>
+  </data>
+  <data name="discordBranches.ItemHeight" type="System.Int32, mscorlib">
+    <value>32</value>
+  </data>
+  <data name="discordBranches.Items" xml:space="preserve">
+    <value>Stable</value>
+  </data>
+  <data name="discordBranches.Items1" xml:space="preserve">
+    <value>Canary</value>
+  </data>
+  <data name="discordBranches.Location" type="System.Drawing.Point, System.Drawing">
+    <value>11, 63</value>
+  </data>
+  <data name="discordBranches.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>0, 0, 0, 16</value>
+  </data>
+  <data name="discordBranches.Size" type="System.Drawing.Size, System.Drawing">
+    <value>586, 38</value>
+  </data>
+  <data name="discordBranches.TabIndex" type="System.Int32, mscorlib">
+    <value>1</value>
+  </data>
+  <data name="&gt;&gt;discordBranches.Name" xml:space="preserve">
+    <value>discordBranches</value>
+  </data>
+  <data name="&gt;&gt;discordBranches.Type" xml:space="preserve">
+    <value>Droute.Ui.DrDropDown, Droute.Ui, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;discordBranches.Parent" xml:space="preserve">
+    <value>discordInstallationGroup</value>
+  </data>
+  <data name="&gt;&gt;discordBranches.ZOrder" xml:space="preserve">
     <value>8</value>
   </data>
-  <data name="label10.Font" type="System.Drawing.Font, System.Drawing">
-    <value>Segoe UI Semibold, 9.75pt, style=Bold</value>
+  <data name="label4.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
   </data>
-  <data name="label10.Location" type="System.Drawing.Point, System.Drawing">
-    <value>3, 158</value>
+  <data name="label4.Location" type="System.Drawing.Point, System.Drawing">
+    <value>8, 117</value>
   </data>
-  <data name="label10.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
-    <value>0, 0, 0, 0</value>
+  <data name="label4.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>0, 0, 0, 8</value>
   </data>
-  <data name="label10.Size" type="System.Drawing.Size, System.Drawing">
-    <value>98, 20</value>
+  <data name="label4.Size" type="System.Drawing.Size, System.Drawing">
+    <value>112, 17</value>
   </data>
-  <data name="label10.TabIndex" type="System.Int32, mscorlib">
-    <value>9</value>
+  <data name="label4.TabIndex" type="System.Int32, mscorlib">
+    <value>2</value>
   </data>
-  <data name="label10.Text" xml:space="preserve">
-    <value>Links:</value>
+  <data name="label4.Text" xml:space="preserve">
+    <value>Discord directory</value>
   </data>
-  <data name="label10.TextAlign" type="System.Drawing.ContentAlignment, System.Drawing">
-    <value>MiddleLeft</value>
+  <data name="&gt;&gt;label4.Name" xml:space="preserve">
+    <value>label4</value>
   </data>
-  <data name="&gt;&gt;label10.Name" xml:space="preserve">
-    <value>label10</value>
-  </data>
-  <data name="&gt;&gt;label10.Type" xml:space="preserve">
+  <data name="&gt;&gt;label4.Type" xml:space="preserve">
     <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </data>
-  <data name="&gt;&gt;label10.Parent" xml:space="preserve">
-    <value>tabPage2</value>
+  <data name="&gt;&gt;label4.Parent" xml:space="preserve">
+    <value>discordInstallationGroup</value>
   </data>
-  <data name="&gt;&gt;label10.ZOrder" xml:space="preserve">
+  <data name="&gt;&gt;label4.ZOrder" xml:space="preserve">
     <value>9</value>
   </data>
-  <data name="label8.Font" type="System.Drawing.Font, System.Drawing">
-    <value>Segoe UI, 9.75pt</value>
+  <data name="chooseDirectoryButton.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Right</value>
   </data>
-  <data name="label8.Location" type="System.Drawing.Point, System.Drawing">
-    <value>107, 111</value>
+  <data name="chooseDirectoryButton.FlatStyle" type="System.Windows.Forms.FlatStyle, System.Windows.Forms">
+    <value>Flat</value>
   </data>
-  <data name="label8.Size" type="System.Drawing.Size, System.Drawing">
-    <value>68, 20</value>
+  <data name="chooseDirectoryButton.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Segoe UI, 9pt, style=Bold</value>
   </data>
-  <data name="label8.TabIndex" type="System.Int32, mscorlib">
-    <value>5</value>
+  <data name="chooseDirectoryButton.Image" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+    <value>
+        iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAABGdBTUEAALGPC/xhBQAAAAlwSFlzAAAO
+        vAAADrwBlbxySQAAABh0RVh0U29mdHdhcmUAUGFpbnQuTkVUIDUuMS45bG7aPgAAAi9JREFUWEfFl8+L
+        jlEUx0c2YqdoRBhSs0GZlD+AhaXFlGmyEQupWWsovyKxwc7Gr9WUrCQJScIKG2osZpJmN0ozfmuaj75v
+        59btPOcd7/tcHqc+p3fOufd7z/u8957nTg/Q8z+pBJqmEmiaSgBYFODH/DXShz7gMvAUeO54ATwBzgIr
+        vEApcv3AezqzV0CvFylB7q6JvwEOAkPAcMZeYAT4YOMuepES5H6Y8C6fdOy3cS+DXG3kZD+BzT7p2G1j
+        p4EzwEngVBtOA0eAHYFOWMAvYKtPOgaAeRvfjR0PtGoVIPYBN4EbwPUFuAo8zIrYE2jVKqBbVIhsLMi1
+        kPuXBRww/QdBroVcEwXcD3It5DopYCmwDthgXbMT1LCOmr46rOavN41VnRYgkXPAO+AL8LVLpCvT6Umx
+        b8An4DaweqECdOwmLC9Tw/IL/AkVPQt8dvF0nO+1K2AtMGm5cTt+m4LHXAc9frV42XxUwBLgcbb4muCn
+        KeWS6U/oj1RAasVXLDYDbA8ml3LY9GXDCqQC9IgPZUm9Ff3kUnZmG/OCYgrKtElGbYPI9ELxk0vZCEyZ
+        /h1gseJKyObsjSi7FUwuZRnwzPTfAitTTi6318DyQKCUa6av878tz8l9t6Q2na5nfnIpJ7IvOOjzculK
+        9tE2oa5g+ZWsDtrA0tJLKNkxv3gqoJtLaR1TBw0XTwUIdah21/I66Cr/CDgPbPGLRgXk+H9K6uJ1QyqB
+        pqkEmqYSaJrfxgDvQ206cVkAAAAASUVORK5CYII=
+</value>
   </data>
-  <data name="label8.Text" xml:space="preserve">
-    <value>snowluwu</value>
+  <data name="chooseDirectoryButton.Location" type="System.Drawing.Point, System.Drawing">
+    <value>561, 142</value>
   </data>
-  <data name="&gt;&gt;label8.Name" xml:space="preserve">
-    <value>label8</value>
+  <data name="chooseDirectoryButton.Size" type="System.Drawing.Size, System.Drawing">
+    <value>36, 36</value>
   </data>
-  <data name="&gt;&gt;label8.Type" xml:space="preserve">
-    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  <data name="chooseDirectoryButton.TabIndex" type="System.Int32, mscorlib">
+    <value>4</value>
   </data>
-  <data name="&gt;&gt;label8.Parent" xml:space="preserve">
-    <value>tabPage2</value>
+  <data name="&gt;&gt;chooseDirectoryButton.Name" xml:space="preserve">
+    <value>chooseDirectoryButton</value>
   </data>
-  <data name="&gt;&gt;label8.ZOrder" xml:space="preserve">
+  <data name="&gt;&gt;chooseDirectoryButton.Type" xml:space="preserve">
+    <value>Droute.Ui.DrButton, Droute.Ui, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;chooseDirectoryButton.Parent" xml:space="preserve">
+    <value>discordInstallationGroup</value>
+  </data>
+  <data name="&gt;&gt;chooseDirectoryButton.ZOrder" xml:space="preserve">
     <value>10</value>
   </data>
-  <data name="label9.Font" type="System.Drawing.Font, System.Drawing">
-    <value>Segoe UI Semibold, 9.75pt, style=Bold</value>
+  <data name="customDiscordPath.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Left, Right</value>
   </data>
-  <data name="label9.Location" type="System.Drawing.Point, System.Drawing">
-    <value>3, 109</value>
+  <data name="customDiscordPath.Location" type="System.Drawing.Point, System.Drawing">
+    <value>11, 142</value>
   </data>
-  <data name="label9.Size" type="System.Drawing.Size, System.Drawing">
-    <value>98, 20</value>
+  <data name="customDiscordPath.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>0, 0, 4, 0</value>
   </data>
-  <data name="label9.TabIndex" type="System.Int32, mscorlib">
-    <value>6</value>
+  <data name="customDiscordPath.Size" type="System.Drawing.Size, System.Drawing">
+    <value>543, 36</value>
   </data>
-  <data name="label9.Text" xml:space="preserve">
-    <value>Created by:</value>
-  </data>
-  <data name="label9.TextAlign" type="System.Drawing.ContentAlignment, System.Drawing">
-    <value>MiddleLeft</value>
-  </data>
-  <data name="&gt;&gt;label9.Name" xml:space="preserve">
-    <value>label9</value>
-  </data>
-  <data name="&gt;&gt;label9.Type" xml:space="preserve">
-    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-  </data>
-  <data name="&gt;&gt;label9.Parent" xml:space="preserve">
-    <value>tabPage2</value>
-  </data>
-  <data name="&gt;&gt;label9.ZOrder" xml:space="preserve">
-    <value>11</value>
-  </data>
-  <data name="label7.Font" type="System.Drawing.Font, System.Drawing">
-    <value>Segoe UI, 9.75pt</value>
-  </data>
-  <data name="label7.Location" type="System.Drawing.Point, System.Drawing">
-    <value>105, 42</value>
-  </data>
-  <data name="label7.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
-    <value>0, 0, 0, 0</value>
-  </data>
-  <data name="label7.Size" type="System.Drawing.Size, System.Drawing">
-    <value>318, 34</value>
-  </data>
-  <data name="label7.TabIndex" type="System.Int32, mscorlib">
+  <data name="customDiscordPath.TabIndex" type="System.Int32, mscorlib">
     <value>3</value>
   </data>
+  <data name="&gt;&gt;customDiscordPath.Name" xml:space="preserve">
+    <value>customDiscordPath</value>
+  </data>
+  <data name="&gt;&gt;customDiscordPath.Type" xml:space="preserve">
+    <value>Droute.Ui.DrTextBox, Droute.Ui, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;customDiscordPath.Parent" xml:space="preserve">
+    <value>discordInstallationGroup</value>
+  </data>
+  <data name="&gt;&gt;customDiscordPath.ZOrder" xml:space="preserve">
+    <value>11</value>
+  </data>
+  <data name="discordInstallationGroup.Location" type="System.Drawing.Point, System.Drawing">
+    <value>9, 9</value>
+  </data>
+  <data name="discordInstallationGroup.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>0, 0, 0, 16</value>
+  </data>
+  <data name="discordInstallationGroup.Padding" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>8, 8, 8, 8</value>
+  </data>
+  <data name="discordInstallationGroup.Size" type="System.Drawing.Size, System.Drawing">
+    <value>608, 393</value>
+  </data>
+  <data name="discordInstallationGroup.TabIndex" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="discordInstallationGroup.Text" xml:space="preserve">
+    <value>Discord Installation</value>
+  </data>
+  <data name="&gt;&gt;discordInstallationGroup.Name" xml:space="preserve">
+    <value>discordInstallationGroup</value>
+  </data>
+  <data name="&gt;&gt;discordInstallationGroup.Type" xml:space="preserve">
+    <value>Droute.Ui.DrGroupBox, Droute.Ui, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;discordInstallationGroup.Parent" xml:space="preserve">
+    <value>discordTab</value>
+  </data>
+  <data name="&gt;&gt;discordInstallationGroup.ZOrder" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <data name="discordTab.Image" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+    <value>
+        iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAABGdBTUEAALGPC/xhBQAAAAlwSFlzAAAO
+        vAAADrwBlbxySQAAABh0RVh0U29mdHdhcmUAUGFpbnQuTkVUIDUuMS45bG7aPgAAAkxJREFUWEfFlk2I
+        TlEYxyf5XiglFpiFWBnsLMTK52pSYmVhfJSVhY0tkSIWFqaJFVmx8ZUiyoyUMpQs2MxK2TBGNmiYn/71
+        3On433Pf+y7m3vnXv96e8zvPed5zz3nu7QF6ZtOlQNsuBdp2KdDBq4CVmbhbnOzxrEuBxPOALcBZYAT4
+        AbwG5mbYwhobDVZzNFc5KueUAsBC4ATwBpiirJvAEHAXeAI8jt+K3XA4cqgo5VTu2gIueoYZ1AVfzxff
+        DPz2WTMo5dYalQU89BkN6FFVATucbFC7cgXcc6pBaaf/K2AD8MupBqWzsCkt4IwTLehcUYCahO58nb50
+        uUtixNbprZqdClhfk/gzsA9YBvRF06mSnu3GYPcCnxxIpMfQpwIO+YipP702wGLgnUPAB2CJsXsqummh
+        w4KuejTRR2CBJZVPOwicz3B6vO8dTDQo6LlHE6mHz8kkPukgcCrDya8cTDQsYMyjib4DazJJ7zgYZ8O5
+        1cC4g4nGBE141KTFFiVJDwJ/HIpnPZBw84FbDpkmBOaSuXTorsS/nPTBRH+B+8HqmtVpUgXMpqZUQKce
+        0LR+qoBvHk2kW/Cs5i5XSXOe1nTZcRVwtMNJfRGvzu3Apfgm7HRodWtU9OWYsxt46VDoK3CkOLHrgNtO
+        JBoMTj2hF9gG7FcnCx+ImMaKvnHNkyTSWmvFFQUU3hkfmr7lxzJ3vM7HLYdyKrfWmOZ8UuGtwPXYplyD
+        6dYP4s2o3VBOH68soPAKYGkm3q01d3kmPu1SoG2XAm27FGjb/wBYYBu5SsbHmgAAAABJRU5ErkJggg==
+</value>
+  </data>
+  <data name="discordTab.Location" type="System.Drawing.Point, System.Drawing">
+    <value>164, 4</value>
+  </data>
+  <data name="discordTab.Padding" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>6, 6, 6, 6</value>
+  </data>
+  <data name="discordTab.Size" type="System.Drawing.Size, System.Drawing">
+    <value>623, 502</value>
+  </data>
+  <data name="discordTab.TabIndex" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="discordTab.Text" xml:space="preserve">
+    <value>Discord</value>
+  </data>
+  <data name="&gt;&gt;discordTab.Name" xml:space="preserve">
+    <value>discordTab</value>
+  </data>
+  <data name="&gt;&gt;discordTab.Type" xml:space="preserve">
+    <value>Droute.Ui.DrTabPage, Droute.Ui, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;discordTab.Parent" xml:space="preserve">
+    <value>sidebar</value>
+  </data>
+  <data name="&gt;&gt;discordTab.ZOrder" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <data name="applyProxySettings.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Left, Right</value>
+  </data>
+  <data name="applyProxySettings.FlatStyle" type="System.Windows.Forms.FlatStyle, System.Windows.Forms">
+    <value>Flat</value>
+  </data>
+  <data name="applyProxySettings.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Segoe UI, 9pt, style=Bold</value>
+  </data>
+  <data name="applyProxySettings.Location" type="System.Drawing.Point, System.Drawing">
+    <value>9, 231</value>
+  </data>
+  <data name="applyProxySettings.Size" type="System.Drawing.Size, System.Drawing">
+    <value>605, 32</value>
+  </data>
+  <data name="applyProxySettings.TabIndex" type="System.Int32, mscorlib">
+    <value>1</value>
+  </data>
+  <data name="applyProxySettings.Text" xml:space="preserve">
+    <value>Apply changes</value>
+  </data>
+  <data name="&gt;&gt;applyProxySettings.Name" xml:space="preserve">
+    <value>applyProxySettings</value>
+  </data>
+  <data name="&gt;&gt;applyProxySettings.Type" xml:space="preserve">
+    <value>Droute.Ui.DrButton, Droute.Ui, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;applyProxySettings.Parent" xml:space="preserve">
+    <value>proxyTab</value>
+  </data>
+  <data name="&gt;&gt;applyProxySettings.ZOrder" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <data name="proxyGroup.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Left, Right</value>
+  </data>
+  <data name="restartDiscordOnProxyChange.FlatStyle" type="System.Windows.Forms.FlatStyle, System.Windows.Forms">
+    <value>Flat</value>
+  </data>
+  <data name="restartDiscordOnProxyChange.Location" type="System.Drawing.Point, System.Drawing">
+    <value>11, 183</value>
+  </data>
+  <data name="restartDiscordOnProxyChange.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>0, 8, 0, 0</value>
+  </data>
+  <data name="restartDiscordOnProxyChange.Size" type="System.Drawing.Size, System.Drawing">
+    <value>584, 24</value>
+  </data>
+  <data name="restartDiscordOnProxyChange.TabIndex" type="System.Int32, mscorlib">
+    <value>7</value>
+  </data>
+  <data name="restartDiscordOnProxyChange.Text" xml:space="preserve">
+    <value>Restart Discord when proxy settings are changed</value>
+  </data>
+  <data name="&gt;&gt;restartDiscordOnProxyChange.Name" xml:space="preserve">
+    <value>restartDiscordOnProxyChange</value>
+  </data>
+  <data name="&gt;&gt;restartDiscordOnProxyChange.Type" xml:space="preserve">
+    <value>Droute.Ui.DrCheckBox, Droute.Ui, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;restartDiscordOnProxyChange.Parent" xml:space="preserve">
+    <value>proxyGroup</value>
+  </data>
+  <data name="&gt;&gt;restartDiscordOnProxyChange.ZOrder" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <data name="label7.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="label7.Location" type="System.Drawing.Point, System.Drawing">
+    <value>8, 38</value>
+  </data>
+  <data name="label7.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>0, 0, 0, 8</value>
+  </data>
+  <data name="label7.Size" type="System.Drawing.Size, System.Drawing">
+    <value>57, 17</value>
+  </data>
+  <data name="label7.TabIndex" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
   <data name="label7.Text" xml:space="preserve">
-    <value>SOCKS5 Support for Discord</value>
+    <value>Address</value>
   </data>
   <data name="&gt;&gt;label7.Name" xml:space="preserve">
     <value>label7</value>
@@ -1132,10 +867,719 @@
     <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </data>
   <data name="&gt;&gt;label7.Parent" xml:space="preserve">
-    <value>tabPage2</value>
+    <value>proxyGroup</value>
   </data>
   <data name="&gt;&gt;label7.ZOrder" xml:space="preserve">
-    <value>12</value>
+    <value>1</value>
+  </data>
+  <data name="proxyAddress.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Left, Right</value>
+  </data>
+  <data name="proxyAddress.Location" type="System.Drawing.Point, System.Drawing">
+    <value>11, 63</value>
+  </data>
+  <data name="proxyAddress.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>0, 0, 0, 0</value>
+  </data>
+  <data name="proxyAddress.Size" type="System.Drawing.Size, System.Drawing">
+    <value>374, 36</value>
+  </data>
+  <data name="proxyAddress.TabIndex" type="System.Int32, mscorlib">
+    <value>1</value>
+  </data>
+  <data name="&gt;&gt;proxyAddress.Name" xml:space="preserve">
+    <value>proxyAddress</value>
+  </data>
+  <data name="&gt;&gt;proxyAddress.Type" xml:space="preserve">
+    <value>Droute.Ui.DrTextBox, Droute.Ui, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;proxyAddress.Parent" xml:space="preserve">
+    <value>proxyGroup</value>
+  </data>
+  <data name="&gt;&gt;proxyAddress.ZOrder" xml:space="preserve">
+    <value>2</value>
+  </data>
+  <data name="proxyPort.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Right</value>
+  </data>
+  <data name="proxyPort.Location" type="System.Drawing.Point, System.Drawing">
+    <value>392, 63</value>
+  </data>
+  <data name="proxyPort.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>0, 0, 0, 0</value>
+  </data>
+  <data name="proxyPort.Size" type="System.Drawing.Size, System.Drawing">
+    <value>208, 36</value>
+  </data>
+  <data name="proxyPort.TabIndex" type="System.Int32, mscorlib">
+    <value>3</value>
+  </data>
+  <data name="&gt;&gt;proxyPort.Name" xml:space="preserve">
+    <value>proxyPort</value>
+  </data>
+  <data name="&gt;&gt;proxyPort.Type" xml:space="preserve">
+    <value>Droute.Ui.DrNumericUpDown, Droute.Ui, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;proxyPort.Parent" xml:space="preserve">
+    <value>proxyGroup</value>
+  </data>
+  <data name="&gt;&gt;proxyPort.ZOrder" xml:space="preserve">
+    <value>3</value>
+  </data>
+  <data name="proxyPassword.AccessibleName" xml:space="preserve">
+    <value>Password</value>
+  </data>
+  <data name="proxyPassword.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Right</value>
+  </data>
+  <data name="proxyPassword.Location" type="System.Drawing.Point, System.Drawing">
+    <value>310, 139</value>
+  </data>
+  <data name="proxyPassword.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>0, 0, 0, 0</value>
+  </data>
+  <data name="proxyPassword.PlaceholderText" xml:space="preserve">
+    <value>Password</value>
+  </data>
+  <data name="proxyPassword.Size" type="System.Drawing.Size, System.Drawing">
+    <value>291, 36</value>
+  </data>
+  <data name="proxyPassword.TabIndex" type="System.Int32, mscorlib">
+    <value>6</value>
+  </data>
+  <data name="&gt;&gt;proxyPassword.Name" xml:space="preserve">
+    <value>proxyPassword</value>
+  </data>
+  <data name="&gt;&gt;proxyPassword.Type" xml:space="preserve">
+    <value>Droute.Ui.DrTextBox, Droute.Ui, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;proxyPassword.Parent" xml:space="preserve">
+    <value>proxyGroup</value>
+  </data>
+  <data name="&gt;&gt;proxyPassword.ZOrder" xml:space="preserve">
+    <value>4</value>
+  </data>
+  <data name="proxyUser.AccessibleName" xml:space="preserve">
+    <value>Username</value>
+  </data>
+  <data name="proxyUser.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Left, Right</value>
+  </data>
+  <data name="proxyUser.Location" type="System.Drawing.Point, System.Drawing">
+    <value>11, 139</value>
+  </data>
+  <data name="proxyUser.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>0, 8, 8, 0</value>
+  </data>
+  <data name="proxyUser.PlaceholderText" xml:space="preserve">
+    <value>Username</value>
+  </data>
+  <data name="proxyUser.Size" type="System.Drawing.Size, System.Drawing">
+    <value>291, 36</value>
+  </data>
+  <data name="proxyUser.TabIndex" type="System.Int32, mscorlib">
+    <value>5</value>
+  </data>
+  <data name="&gt;&gt;proxyUser.Name" xml:space="preserve">
+    <value>proxyUser</value>
+  </data>
+  <data name="&gt;&gt;proxyUser.Type" xml:space="preserve">
+    <value>Droute.Ui.DrTextBox, Droute.Ui, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;proxyUser.Parent" xml:space="preserve">
+    <value>proxyGroup</value>
+  </data>
+  <data name="&gt;&gt;proxyUser.ZOrder" xml:space="preserve">
+    <value>5</value>
+  </data>
+  <data name="label8.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Right</value>
+  </data>
+  <data name="label8.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="label8.Location" type="System.Drawing.Point, System.Drawing">
+    <value>389, 38</value>
+  </data>
+  <data name="label8.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>0, 0, 0, 8</value>
+  </data>
+  <data name="label8.Size" type="System.Drawing.Size, System.Drawing">
+    <value>34, 17</value>
+  </data>
+  <data name="label8.TabIndex" type="System.Int32, mscorlib">
+    <value>2</value>
+  </data>
+  <data name="label8.Text" xml:space="preserve">
+    <value>Port</value>
+  </data>
+  <data name="label8.TextAlign" type="System.Drawing.ContentAlignment, System.Drawing">
+    <value>TopRight</value>
+  </data>
+  <data name="&gt;&gt;label8.Name" xml:space="preserve">
+    <value>label8</value>
+  </data>
+  <data name="&gt;&gt;label8.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;label8.Parent" xml:space="preserve">
+    <value>proxyGroup</value>
+  </data>
+  <data name="&gt;&gt;label8.ZOrder" xml:space="preserve">
+    <value>6</value>
+  </data>
+  <data name="proxyAuthentication.FlatStyle" type="System.Windows.Forms.FlatStyle, System.Windows.Forms">
+    <value>Flat</value>
+  </data>
+  <data name="proxyAuthentication.Location" type="System.Drawing.Point, System.Drawing">
+    <value>11, 107</value>
+  </data>
+  <data name="proxyAuthentication.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>0, 8, 0, 0</value>
+  </data>
+  <data name="proxyAuthentication.Size" type="System.Drawing.Size, System.Drawing">
+    <value>293, 24</value>
+  </data>
+  <data name="proxyAuthentication.TabIndex" type="System.Int32, mscorlib">
+    <value>4</value>
+  </data>
+  <data name="proxyAuthentication.Text" xml:space="preserve">
+    <value>Use authentication</value>
+  </data>
+  <data name="&gt;&gt;proxyAuthentication.Name" xml:space="preserve">
+    <value>proxyAuthentication</value>
+  </data>
+  <data name="&gt;&gt;proxyAuthentication.Type" xml:space="preserve">
+    <value>Droute.Ui.DrCheckBox, Droute.Ui, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;proxyAuthentication.Parent" xml:space="preserve">
+    <value>proxyGroup</value>
+  </data>
+  <data name="&gt;&gt;proxyAuthentication.ZOrder" xml:space="preserve">
+    <value>7</value>
+  </data>
+  <data name="proxyGroup.Location" type="System.Drawing.Point, System.Drawing">
+    <value>9, 9</value>
+  </data>
+  <data name="proxyGroup.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>0, 0, 0, 4</value>
+  </data>
+  <data name="proxyGroup.Padding" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>8, 8, 8, 8</value>
+  </data>
+  <data name="proxyGroup.Size" type="System.Drawing.Size, System.Drawing">
+    <value>608, 215</value>
+  </data>
+  <data name="proxyGroup.TabIndex" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="proxyGroup.Text" xml:space="preserve">
+    <value>SOCKS5 Configuration</value>
+  </data>
+  <data name="&gt;&gt;proxyGroup.Name" xml:space="preserve">
+    <value>proxyGroup</value>
+  </data>
+  <data name="&gt;&gt;proxyGroup.Type" xml:space="preserve">
+    <value>Droute.Ui.DrGroupBox, Droute.Ui, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;proxyGroup.Parent" xml:space="preserve">
+    <value>proxyTab</value>
+  </data>
+  <data name="&gt;&gt;proxyGroup.ZOrder" xml:space="preserve">
+    <value>1</value>
+  </data>
+  <data name="proxyTab.Image" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+    <value>
+        iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAABGdBTUEAALGPC/xhBQAAAAlwSFlzAAAO
+        vAAADrwBlbxySQAAABh0RVh0U29mdHdhcmUAUGFpbnQuTkVUIDUuMS45bG7aPgAAAtxJREFUWEfNl7tq
+        VkEQxyMiiqKIYGMQEe3ES6eFD6C1rckDqGilglYKdj6BN0xhZ+MLKFhrUEgTiArexWsaETX+5Bdmwn77
+        nc8cvxCPAwOzc/nPnN3ZPbsjwEhLHgXGgZvAY+ATMBesrG4ifPSt4xu5T9HAe4EbwBf66VdwTfoas68B
+        r3UB64HLwM8AfQt8DXkGOAq8DFZWJ+nzJmRjxRCrxv9jAbuAyQD5ABwHTsb4ObATWFEUoKxOm6SvMcZK
+        DwOzztNYwP74WulOrOcqYDp0h8JvQ1GAsjptkr7GGCuGJOaBOl+d3Cpz+i4V+lOhu1XomgqQ9ZGMSZ1Y
+        ktg9M1Emd52cqqSrUfFG4FHodhf+64oClFO/J3yNMVYMsZLMsdATZQE2SwY+KwJSfgocBLYGwGbgVbCy
+        Om36PKliU84PMVdPAW4XO/Y9sA3YBBwD7gE/ChDpG/A6uv57sLI6bSUZK4ZYYoptDnO5vRcKcM9Kp4sZ
+        Sb4ftmvA7dgddvvn4hxQVqdNH30lY2u8M2Ez53wBduos8C6msnR2De1e13l16FYCa4Ht0VSysjpt+qyJ
+        GG1ilJjmMJc5R1V4dEpXGqq16aS7DTYTZhMq13ZjpLJxk80ljTvw/JaONDgeDtv1BtugbZhsjCRGbTOX
+        NOFgKhppR4Njzs6FBtugbZh8MWLFqG3mMueUA9fCtXILCeTXyK7n2QA5F+O06bclOl9WrmPPR6xNV8ea
+        y5yzFuDv1O3ifs4vkl9EcZJd7ri0m9jtJCvXscZIYtSx5jLn3H9RQOdL0KYJbajattQmdAbmm7Dzbdjl
+        QTTmYLGj2LUyicerurZHsY3W6iiW82dkw9TVLvvPSP6Xv2PviX2/Y7nTC4nc5krmdSv9B23Dxa5kDwZd
+        yeROL6XJy3ktF7snX5082SpzOWyaE0M8TIwZ6mGSvJSnWc7g0E+zkjt7nNbseo4Vz/OPxfNcWZ22v3qe
+        /wZacLKtLEtyUQAAAABJRU5ErkJggg==
+</value>
+  </data>
+  <data name="proxyTab.Location" type="System.Drawing.Point, System.Drawing">
+    <value>164, 4</value>
+  </data>
+  <data name="proxyTab.Padding" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>6, 6, 6, 6</value>
+  </data>
+  <data name="proxyTab.Size" type="System.Drawing.Size, System.Drawing">
+    <value>623, 502</value>
+  </data>
+  <data name="proxyTab.TabIndex" type="System.Int32, mscorlib">
+    <value>1</value>
+  </data>
+  <data name="proxyTab.Text" xml:space="preserve">
+    <value>Proxy</value>
+  </data>
+  <data name="&gt;&gt;proxyTab.Name" xml:space="preserve">
+    <value>proxyTab</value>
+  </data>
+  <data name="&gt;&gt;proxyTab.Type" xml:space="preserve">
+    <value>Droute.Ui.DrTabPage, Droute.Ui, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;proxyTab.Parent" xml:space="preserve">
+    <value>sidebar</value>
+  </data>
+  <data name="&gt;&gt;proxyTab.ZOrder" xml:space="preserve">
+    <value>1</value>
+  </data>
+  <data name="integrationGroup.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Left, Right</value>
+  </data>
+  <data name="patchDiscordShortcuts.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Left, Right</value>
+  </data>
+  <data name="patchDiscordShortcuts.FlatStyle" type="System.Windows.Forms.FlatStyle, System.Windows.Forms">
+    <value>Flat</value>
+  </data>
+  <data name="patchDiscordShortcuts.Location" type="System.Drawing.Point, System.Drawing">
+    <value>11, 117</value>
+  </data>
+  <data name="patchDiscordShortcuts.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>0, 0, 0, 8</value>
+  </data>
+  <data name="patchDiscordShortcuts.Size" type="System.Drawing.Size, System.Drawing">
+    <value>592, 24</value>
+  </data>
+  <data name="patchDiscordShortcuts.TabIndex" type="System.Int32, mscorlib">
+    <value>3</value>
+  </data>
+  <data name="patchDiscordShortcuts.Text" xml:space="preserve">
+    <value>Change Discord shortcuts to launch Droute</value>
+  </data>
+  <data name="&gt;&gt;patchDiscordShortcuts.Name" xml:space="preserve">
+    <value>patchDiscordShortcuts</value>
+  </data>
+  <data name="&gt;&gt;patchDiscordShortcuts.Type" xml:space="preserve">
+    <value>Droute.Ui.DrCheckBox, Droute.Ui, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;patchDiscordShortcuts.Parent" xml:space="preserve">
+    <value>integrationGroup</value>
+  </data>
+  <data name="&gt;&gt;patchDiscordShortcuts.ZOrder" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <data name="label10.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="label10.Location" type="System.Drawing.Point, System.Drawing">
+    <value>8, 149</value>
+  </data>
+  <data name="label10.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>0, 0, 0, 8</value>
+  </data>
+  <data name="label10.Size" type="System.Drawing.Size, System.Drawing">
+    <value>59, 17</value>
+  </data>
+  <data name="label10.TabIndex" type="System.Int32, mscorlib">
+    <value>4</value>
+  </data>
+  <data name="label10.Text" xml:space="preserve">
+    <value>Autorun</value>
+  </data>
+  <data name="&gt;&gt;label10.Name" xml:space="preserve">
+    <value>label10</value>
+  </data>
+  <data name="&gt;&gt;label10.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;label10.Parent" xml:space="preserve">
+    <value>integrationGroup</value>
+  </data>
+  <data name="&gt;&gt;label10.ZOrder" xml:space="preserve">
+    <value>1</value>
+  </data>
+  <data name="launchDrunOnStartup.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Left, Right</value>
+  </data>
+  <data name="launchDrunOnStartup.FlatStyle" type="System.Windows.Forms.FlatStyle, System.Windows.Forms">
+    <value>Flat</value>
+  </data>
+  <data name="launchDrunOnStartup.Location" type="System.Drawing.Point, System.Drawing">
+    <value>11, 174</value>
+  </data>
+  <data name="launchDrunOnStartup.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>0, 0, 0, 3</value>
+  </data>
+  <data name="launchDrunOnStartup.Size" type="System.Drawing.Size, System.Drawing">
+    <value>592, 24</value>
+  </data>
+  <data name="launchDrunOnStartup.TabIndex" type="System.Int32, mscorlib">
+    <value>5</value>
+  </data>
+  <data name="launchDrunOnStartup.Text" xml:space="preserve">
+    <value>Autostart Discord via Droute</value>
+  </data>
+  <data name="&gt;&gt;launchDrunOnStartup.Name" xml:space="preserve">
+    <value>launchDrunOnStartup</value>
+  </data>
+  <data name="&gt;&gt;launchDrunOnStartup.Type" xml:space="preserve">
+    <value>Droute.Ui.DrCheckBox, Droute.Ui, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;launchDrunOnStartup.Parent" xml:space="preserve">
+    <value>integrationGroup</value>
+  </data>
+  <data name="&gt;&gt;launchDrunOnStartup.ZOrder" xml:space="preserve">
+    <value>2</value>
+  </data>
+  <data name="label9.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="label9.Location" type="System.Drawing.Point, System.Drawing">
+    <value>8, 38</value>
+  </data>
+  <data name="label9.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>0, 0, 0, 8</value>
+  </data>
+  <data name="label9.Size" type="System.Drawing.Size, System.Drawing">
+    <value>124, 17</value>
+  </data>
+  <data name="label9.TabIndex" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="label9.Text" xml:space="preserve">
+    <value>Launcher shortcuts</value>
+  </data>
+  <data name="&gt;&gt;label9.Name" xml:space="preserve">
+    <value>label9</value>
+  </data>
+  <data name="&gt;&gt;label9.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;label9.Parent" xml:space="preserve">
+    <value>integrationGroup</value>
+  </data>
+  <data name="&gt;&gt;label9.ZOrder" xml:space="preserve">
+    <value>3</value>
+  </data>
+  <data name="startMenuShortcut.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Left, Right</value>
+  </data>
+  <data name="startMenuShortcut.FlatStyle" type="System.Windows.Forms.FlatStyle, System.Windows.Forms">
+    <value>Flat</value>
+  </data>
+  <data name="startMenuShortcut.Location" type="System.Drawing.Point, System.Drawing">
+    <value>11, 90</value>
+  </data>
+  <data name="startMenuShortcut.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>0, 0, 0, 3</value>
+  </data>
+  <data name="startMenuShortcut.Size" type="System.Drawing.Size, System.Drawing">
+    <value>592, 24</value>
+  </data>
+  <data name="startMenuShortcut.TabIndex" type="System.Int32, mscorlib">
+    <value>2</value>
+  </data>
+  <data name="startMenuShortcut.Text" xml:space="preserve">
+    <value>Create Start menu shortcut</value>
+  </data>
+  <data name="&gt;&gt;startMenuShortcut.Name" xml:space="preserve">
+    <value>startMenuShortcut</value>
+  </data>
+  <data name="&gt;&gt;startMenuShortcut.Type" xml:space="preserve">
+    <value>Droute.Ui.DrCheckBox, Droute.Ui, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;startMenuShortcut.Parent" xml:space="preserve">
+    <value>integrationGroup</value>
+  </data>
+  <data name="&gt;&gt;startMenuShortcut.ZOrder" xml:space="preserve">
+    <value>4</value>
+  </data>
+  <data name="desktopShortcut.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Left, Right</value>
+  </data>
+  <data name="desktopShortcut.FlatStyle" type="System.Windows.Forms.FlatStyle, System.Windows.Forms">
+    <value>Flat</value>
+  </data>
+  <data name="desktopShortcut.Location" type="System.Drawing.Point, System.Drawing">
+    <value>11, 63</value>
+  </data>
+  <data name="desktopShortcut.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>0, 0, 0, 3</value>
+  </data>
+  <data name="desktopShortcut.Size" type="System.Drawing.Size, System.Drawing">
+    <value>592, 24</value>
+  </data>
+  <data name="desktopShortcut.TabIndex" type="System.Int32, mscorlib">
+    <value>1</value>
+  </data>
+  <data name="desktopShortcut.Text" xml:space="preserve">
+    <value>Create Desktop shortcut</value>
+  </data>
+  <data name="&gt;&gt;desktopShortcut.Name" xml:space="preserve">
+    <value>desktopShortcut</value>
+  </data>
+  <data name="&gt;&gt;desktopShortcut.Type" xml:space="preserve">
+    <value>Droute.Ui.DrCheckBox, Droute.Ui, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;desktopShortcut.Parent" xml:space="preserve">
+    <value>integrationGroup</value>
+  </data>
+  <data name="&gt;&gt;desktopShortcut.ZOrder" xml:space="preserve">
+    <value>5</value>
+  </data>
+  <data name="integrationGroup.Location" type="System.Drawing.Point, System.Drawing">
+    <value>9, 9</value>
+  </data>
+  <data name="integrationGroup.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>3, 3, 3, 8</value>
+  </data>
+  <data name="integrationGroup.Padding" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>8, 8, 8, 8</value>
+  </data>
+  <data name="integrationGroup.Size" type="System.Drawing.Size, System.Drawing">
+    <value>611, 214</value>
+  </data>
+  <data name="integrationGroup.TabIndex" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="integrationGroup.Text" xml:space="preserve">
+    <value>Droute Launcher</value>
+  </data>
+  <data name="&gt;&gt;integrationGroup.Name" xml:space="preserve">
+    <value>integrationGroup</value>
+  </data>
+  <data name="&gt;&gt;integrationGroup.Type" xml:space="preserve">
+    <value>Droute.Ui.DrGroupBox, Droute.Ui, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;integrationGroup.Parent" xml:space="preserve">
+    <value>integrationTab</value>
+  </data>
+  <data name="&gt;&gt;integrationGroup.ZOrder" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <data name="integrationTab.Image" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+    <value>
+        iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAABGdBTUEAALGPC/xhBQAAAAlwSFlzAAAO
+        vAAADrwBlbxySQAAABh0RVh0U29mdHdhcmUAUGFpbnQuTkVUIDUuMS45bG7aPgAAAo5JREFUWEetl7uP
+        TVEYxacY8YpWNCTEo/Kq/AmIghYFMwmV0HhWKhF/gUKi0UgUVMxICKKhZxKJxJsYo/JoRn6y5Duys87e
+        +55z713J2rl3ztrf+u759v727AlgYsxcAhwGZoF54A+wADwEpoFlqd4nj8rNwGPqeA5sa+Z4gFGooG/c
+        rYDPTRIeZFhuB965ywA8Uzk80DAsmb8HLgAHgHPAWxcAUx6sL0vmL4FNptV3L9EDD9iHNfMNGb141rQL
+        LujKncA3CybUzMX9pl90QVfuAe7FlvsUwV4A6zPalOctgXkXDMOVwL4O5hszJZtx0SDuAi4CN4HbwFXg
+        ILA8o02p5PSGHIdcWOI64Fa01Ry0uo9m5tXMVb5JF+eojvXaZxegt+PmWpgOJfxvm7qZU+Zetxp+JWtB
+        uyFnroa0tfFwwy7m34HrwBXgqT37AawG1nYxryUg81zrVC23ACuApaE9BXyJo/dYrJdczVvmpQRq5gp+
+        HPga+/9EzNEZr+2o5Eq//P8RXEugZK6geq1rgJ/27AlwOcqi8jiK5p6AXk/JvGmvaia/XVBB1TxNIHdS
+        CTL3DnfJRQVo67Zq7tQwCTzy2QXzhloHH3xCQM1KTUvrxee1qEGt1NHlYFkFHAGuAXeAG9GI1K5dW6SG
+        GTPX3letW+KESm5vbEd/1osatH9TnHaRUQtyLrQfo3x3gd0Z7UBqWLQE9MtawmBqnkL/nOzI6AdSgy4N
+        KU66KFjq7SpZdavVqEE3lhSvoumkQm3TsZuLGqY8aiShN6FynCkcSiObNwmoj+uS0AdjMRebDwqm61IX
+        DGyvfZh+UVBdHGvQwaMLaCvQsPQ/qBy6Qmth6mRTW9UWux9Xbl29fc5I/AvEXmcrK2tuDAAAAABJRU5E
+        rkJggg==
+</value>
+  </data>
+  <data name="integrationTab.Location" type="System.Drawing.Point, System.Drawing">
+    <value>164, 4</value>
+  </data>
+  <data name="integrationTab.Padding" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>6, 6, 6, 6</value>
+  </data>
+  <data name="integrationTab.Size" type="System.Drawing.Size, System.Drawing">
+    <value>623, 502</value>
+  </data>
+  <data name="integrationTab.TabIndex" type="System.Int32, mscorlib">
+    <value>2</value>
+  </data>
+  <data name="integrationTab.Text" xml:space="preserve">
+    <value>Integration</value>
+  </data>
+  <data name="&gt;&gt;integrationTab.Name" xml:space="preserve">
+    <value>integrationTab</value>
+  </data>
+  <data name="&gt;&gt;integrationTab.Type" xml:space="preserve">
+    <value>Droute.Ui.DrTabPage, Droute.Ui, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;integrationTab.Parent" xml:space="preserve">
+    <value>sidebar</value>
+  </data>
+  <data name="&gt;&gt;integrationTab.ZOrder" xml:space="preserve">
+    <value>2</value>
+  </data>
+  <data name="aboutDescription.Location" type="System.Drawing.Point, System.Drawing">
+    <value>146, 73</value>
+  </data>
+  <data name="aboutDescription.Size" type="System.Drawing.Size, System.Drawing">
+    <value>469, 55</value>
+  </data>
+  <data name="aboutDescription.TabIndex" type="System.Int32, mscorlib">
+    <value>3</value>
+  </data>
+  <data name="aboutDescription.Text" xml:space="preserve">
+    <value>Use a SOCKS5 proxy for Discord messages, media, voice calls and screen sharing on Windows.</value>
+  </data>
+  <data name="&gt;&gt;aboutDescription.Name" xml:space="preserve">
+    <value>aboutDescription</value>
+  </data>
+  <data name="&gt;&gt;aboutDescription.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;aboutDescription.Parent" xml:space="preserve">
+    <value>aboutTab</value>
+  </data>
+  <data name="&gt;&gt;aboutDescription.ZOrder" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <data name="projectButton.FlatStyle" type="System.Windows.Forms.FlatStyle, System.Windows.Forms">
+    <value>Flat</value>
+  </data>
+  <data name="projectButton.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Segoe UI, 9pt, style=Bold</value>
+  </data>
+  <data name="projectButton.Location" type="System.Drawing.Point, System.Drawing">
+    <value>9, 156</value>
+  </data>
+  <data name="projectButton.Size" type="System.Drawing.Size, System.Drawing">
+    <value>195, 36</value>
+  </data>
+  <data name="projectButton.TabIndex" type="System.Int32, mscorlib">
+    <value>4</value>
+  </data>
+  <data name="projectButton.Text" xml:space="preserve">
+    <value>View on GitHub</value>
+  </data>
+  <data name="&gt;&gt;projectButton.Name" xml:space="preserve">
+    <value>projectButton</value>
+  </data>
+  <data name="&gt;&gt;projectButton.Type" xml:space="preserve">
+    <value>Droute.Ui.DrButton, Droute.Ui, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;projectButton.Parent" xml:space="preserve">
+    <value>aboutTab</value>
+  </data>
+  <data name="&gt;&gt;projectButton.ZOrder" xml:space="preserve">
+    <value>1</value>
+  </data>
+  <data name="releasesButton.FlatStyle" type="System.Windows.Forms.FlatStyle, System.Windows.Forms">
+    <value>Flat</value>
+  </data>
+  <data name="releasesButton.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Segoe UI, 9pt, style=Bold</value>
+  </data>
+  <data name="releasesButton.Location" type="System.Drawing.Point, System.Drawing">
+    <value>214, 156</value>
+  </data>
+  <data name="releasesButton.Size" type="System.Drawing.Size, System.Drawing">
+    <value>195, 36</value>
+  </data>
+  <data name="releasesButton.TabIndex" type="System.Int32, mscorlib">
+    <value>5</value>
+  </data>
+  <data name="releasesButton.Text" xml:space="preserve">
+    <value>Releases</value>
+  </data>
+  <data name="&gt;&gt;releasesButton.Name" xml:space="preserve">
+    <value>releasesButton</value>
+  </data>
+  <data name="&gt;&gt;releasesButton.Type" xml:space="preserve">
+    <value>Droute.Ui.DrButton, Droute.Ui, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;releasesButton.Parent" xml:space="preserve">
+    <value>aboutTab</value>
+  </data>
+  <data name="&gt;&gt;releasesButton.ZOrder" xml:space="preserve">
+    <value>2</value>
+  </data>
+  <data name="licenseButton.FlatStyle" type="System.Windows.Forms.FlatStyle, System.Windows.Forms">
+    <value>Flat</value>
+  </data>
+  <data name="licenseButton.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Segoe UI, 9pt, style=Bold</value>
+  </data>
+  <data name="licenseButton.Location" type="System.Drawing.Point, System.Drawing">
+    <value>419, 156</value>
+  </data>
+  <data name="licenseButton.Size" type="System.Drawing.Size, System.Drawing">
+    <value>195, 36</value>
+  </data>
+  <data name="licenseButton.TabIndex" type="System.Int32, mscorlib">
+    <value>6</value>
+  </data>
+  <data name="licenseButton.Text" xml:space="preserve">
+    <value>License</value>
+  </data>
+  <data name="&gt;&gt;licenseButton.Name" xml:space="preserve">
+    <value>licenseButton</value>
+  </data>
+  <data name="&gt;&gt;licenseButton.Type" xml:space="preserve">
+    <value>Droute.Ui.DrButton, Droute.Ui, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;licenseButton.Parent" xml:space="preserve">
+    <value>aboutTab</value>
+  </data>
+  <data name="&gt;&gt;licenseButton.ZOrder" xml:space="preserve">
+    <value>3</value>
+  </data>
+  <data name="aboutVersion.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="aboutVersion.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Segoe UI, 11.25pt</value>
+  </data>
+  <data name="aboutVersion.Location" type="System.Drawing.Point, System.Drawing">
+    <value>145, 45</value>
+  </data>
+  <data name="aboutVersion.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>0, 0, 0, 8</value>
+  </data>
+  <data name="aboutVersion.Size" type="System.Drawing.Size, System.Drawing">
+    <value>202, 20</value>
+  </data>
+  <data name="aboutVersion.TabIndex" type="System.Int32, mscorlib">
+    <value>2</value>
+  </data>
+  <data name="aboutVersion.Text" xml:space="preserve">
+    <value>Version: 0.0.0 — by snowluwu</value>
+  </data>
+  <data name="&gt;&gt;aboutVersion.Name" xml:space="preserve">
+    <value>aboutVersion</value>
+  </data>
+  <data name="&gt;&gt;aboutVersion.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;aboutVersion.Parent" xml:space="preserve">
+    <value>aboutTab</value>
+  </data>
+  <data name="&gt;&gt;aboutVersion.ZOrder" xml:space="preserve">
+    <value>4</value>
+  </data>
+  <data name="aboutTitle.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Segoe UI Semibold, 18pt, style=Bold</value>
+  </data>
+  <data name="aboutTitle.Location" type="System.Drawing.Point, System.Drawing">
+    <value>143, 9</value>
+  </data>
+  <data name="aboutTitle.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>0, 0, 0, 4</value>
+  </data>
+  <data name="aboutTitle.Size" type="System.Drawing.Size, System.Drawing">
+    <value>460, 32</value>
+  </data>
+  <data name="aboutTitle.TabIndex" type="System.Int32, mscorlib">
+    <value>1</value>
+  </data>
+  <data name="aboutTitle.Text" xml:space="preserve">
+    <value>Droute: Proxy Support for Discord</value>
+  </data>
+  <data name="&gt;&gt;aboutTitle.Name" xml:space="preserve">
+    <value>aboutTitle</value>
+  </data>
+  <data name="&gt;&gt;aboutTitle.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;aboutTitle.Parent" xml:space="preserve">
+    <value>aboutTab</value>
+  </data>
+  <data name="&gt;&gt;aboutTitle.ZOrder" xml:space="preserve">
+    <value>5</value>
   </data>
   <data name="pictureBox1.Image" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
     <value>
@@ -1291,16 +1735,16 @@
 </value>
   </data>
   <data name="pictureBox1.Location" type="System.Drawing.Point, System.Drawing">
-    <value>6, 12</value>
+    <value>9, 9</value>
   </data>
   <data name="pictureBox1.Size" type="System.Drawing.Size, System.Drawing">
-    <value>95, 90</value>
+    <value>128, 128</value>
   </data>
   <data name="pictureBox1.SizeMode" type="System.Windows.Forms.PictureBoxSizeMode, System.Windows.Forms">
     <value>Zoom</value>
   </data>
   <data name="pictureBox1.TabIndex" type="System.Int32, mscorlib">
-    <value>1</value>
+    <value>0</value>
   </data>
   <data name="&gt;&gt;pictureBox1.Name" xml:space="preserve">
     <value>pictureBox1</value>
@@ -1309,31 +1753,70 @@
     <value>System.Windows.Forms.PictureBox, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </data>
   <data name="&gt;&gt;pictureBox1.Parent" xml:space="preserve">
-    <value>tabPage2</value>
+    <value>aboutTab</value>
   </data>
   <data name="&gt;&gt;pictureBox1.ZOrder" xml:space="preserve">
-    <value>13</value>
+    <value>6</value>
+  </data>
+  <data name="panel3.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Left, Right</value>
+  </data>
+  <data name="drouteStatus.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Right</value>
+  </data>
+  <data name="drouteStatus.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Segoe UI Semibold, 11.25pt, style=Bold</value>
+  </data>
+  <data name="drouteStatus.Location" type="System.Drawing.Point, System.Drawing">
+    <value>438, 8</value>
+  </data>
+  <data name="drouteStatus.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>0, 0, 0, 0</value>
+  </data>
+  <data name="drouteStatus.Size" type="System.Drawing.Size, System.Drawing">
+    <value>159, 20</value>
+  </data>
+  <data name="drouteStatus.TabIndex" type="System.Int32, mscorlib">
+    <value>1</value>
+  </data>
+  <data name="drouteStatus.Text" xml:space="preserve">
+    <value>Not installed</value>
+  </data>
+  <data name="drouteStatus.TextAlign" type="System.Drawing.ContentAlignment, System.Drawing">
+    <value>MiddleRight</value>
+  </data>
+  <data name="&gt;&gt;drouteStatus.Name" xml:space="preserve">
+    <value>drouteStatus</value>
+  </data>
+  <data name="&gt;&gt;drouteStatus.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;drouteStatus.Parent" xml:space="preserve">
+    <value>panel3</value>
+  </data>
+  <data name="&gt;&gt;drouteStatus.ZOrder" xml:space="preserve">
+    <value>0</value>
   </data>
   <data name="label5.AutoSize" type="System.Boolean, mscorlib">
     <value>True</value>
   </data>
   <data name="label5.Font" type="System.Drawing.Font, System.Drawing">
-    <value>Segoe UI Semibold, 18pt, style=Bold</value>
+    <value>Segoe UI, 11.25pt, style=Bold</value>
   </data>
   <data name="label5.Location" type="System.Drawing.Point, System.Drawing">
-    <value>101, 9</value>
+    <value>8, 8</value>
   </data>
   <data name="label5.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
     <value>0, 0, 0, 0</value>
   </data>
   <data name="label5.Size" type="System.Drawing.Size, System.Drawing">
-    <value>252, 32</value>
+    <value>105, 20</value>
   </data>
   <data name="label5.TabIndex" type="System.Int32, mscorlib">
     <value>0</value>
   </data>
   <data name="label5.Text" xml:space="preserve">
-    <value>Droute: Discord Proxy</value>
+    <value>Droute status</value>
   </data>
   <data name="&gt;&gt;label5.Name" xml:space="preserve">
     <value>label5</value>
@@ -1342,70 +1825,124 @@
     <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </data>
   <data name="&gt;&gt;label5.Parent" xml:space="preserve">
-    <value>tabPage2</value>
+    <value>panel3</value>
   </data>
   <data name="&gt;&gt;label5.ZOrder" xml:space="preserve">
-    <value>14</value>
-  </data>
-  <data name="tabPage2.Location" type="System.Drawing.Point, System.Drawing">
-    <value>4, 22</value>
-  </data>
-  <data name="tabPage2.Padding" type="System.Windows.Forms.Padding, System.Windows.Forms">
-    <value>3, 3, 3, 3</value>
-  </data>
-  <data name="tabPage2.Size" type="System.Drawing.Size, System.Drawing">
-    <value>475, 346</value>
-  </data>
-  <data name="tabPage2.TabIndex" type="System.Int32, mscorlib">
     <value>1</value>
   </data>
-  <data name="tabPage2.Text" xml:space="preserve">
+  <data name="panel3.Location" type="System.Drawing.Point, System.Drawing">
+    <value>9, 203</value>
+  </data>
+  <data name="panel3.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>0, 8, 0, 0</value>
+  </data>
+  <data name="panel3.Padding" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>8, 8, 8, 8</value>
+  </data>
+  <data name="panel3.Size" type="System.Drawing.Size, System.Drawing">
+    <value>605, 36</value>
+  </data>
+  <data name="panel3.TabIndex" type="System.Int32, mscorlib">
+    <value>13</value>
+  </data>
+  <data name="&gt;&gt;panel3.Name" xml:space="preserve">
+    <value>panel3</value>
+  </data>
+  <data name="&gt;&gt;panel3.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Panel, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;panel3.Parent" xml:space="preserve">
+    <value>aboutTab</value>
+  </data>
+  <data name="&gt;&gt;panel3.ZOrder" xml:space="preserve">
+    <value>7</value>
+  </data>
+  <data name="aboutTab.Image" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+    <value>
+        iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAABGdBTUEAALGPC/xhBQAAAAlwSFlzAAAO
+        vAAADrwBlbxySQAAABh0RVh0U29mdHdhcmUAUGFpbnQuTkVUIDUuMS45bG7aPgAAAqxJREFUWEe1l8uu
+        TUEQhk9ichBM3CaMiMvQCxjiBXCYCgnmYoQnwBBz1wc4hHdgcFwSJIQpObzAJ99O907tWr3W3mdvp5I/
+        Wav6r+pa3dVVvZaApSnYClwEXgF/mC7rwEvgQrHN/ibQUSSsAO/zDCWQz8Dbgi89wWl7vuF3agB7gBfJ
+        2TfgLnAKOABsA7YU+KzuNHCvcKM8Lz7zPM0AjgOfgvEP4Cqws8Htwy7gGvAz+PlYfE9ws6GEaPQY2JuN
+        NoB9wJPgz4+ZCCKSXaL45bcaDufF7eDXlRhvRyTFPf+fk1fcCf7NiZG+DpqpVVz2bNzCckk64XMeb+Fp
+        mOecOpWe1XrU3KNZ9nwH8CY4e110mZdhTtQcW3NulRaMKmZ7NmrhcrCpcqnBa+F6sFlRYdVSPLuzHrWb
+        wUmVGw1eCx7R78VmVUWtYBaZTO7DUeB3mPwXcKTB68P9YrfuSxUrXCYO4QTwsMDnPD6EM3VSXxRXwVKa
+        iZuFg8DfGICNxXqeiZuF7cDXGIAdzaaSiUM4XBJYHGqMD8G53i0awKNiqzxojA+hE4D9fKNbEEv3uLTO
+        iM4WzJOEz0IAltg8PoROEirW9EwcwiIBTBxD73CKN5lMHMIiAUwUonlKsYgB+JzH+9ApxbEZeY3KBn2Y
+        Nwk7zSi3Y1tmNmrhSnBkd8zjLexP7Xi5DsQLiXe4bNiHkwVZ34d4ITmrLg66jFW8w2XjRRGvZOOciQQv
+        il4YNyOIOPkHYHcdy0SvzOZBFbdj1pxowT2Py67vY5GTDYRBxJUwaTwdHp/M7YNcsz3+Y/jlE5OLbFjh
+        dsScUDy7FhCrmKXUel5/zXxW55ices6ruOfjZZ8lgAqvzh6XLNZxG5gdTdhYRrU9ibajbO9DR9GAdcK/
+        5NVQtodEjlxtpv4v/AMhHgQguFDm8QAAAABJRU5ErkJggg==
+</value>
+  </data>
+  <data name="aboutTab.Location" type="System.Drawing.Point, System.Drawing">
+    <value>164, 4</value>
+  </data>
+  <data name="aboutTab.Padding" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>6, 6, 6, 6</value>
+  </data>
+  <data name="aboutTab.Size" type="System.Drawing.Size, System.Drawing">
+    <value>623, 502</value>
+  </data>
+  <data name="aboutTab.TabIndex" type="System.Int32, mscorlib">
+    <value>3</value>
+  </data>
+  <data name="aboutTab.Text" xml:space="preserve">
     <value>About</value>
   </data>
-  <data name="&gt;&gt;tabPage2.Name" xml:space="preserve">
-    <value>tabPage2</value>
+  <data name="&gt;&gt;aboutTab.Name" xml:space="preserve">
+    <value>aboutTab</value>
   </data>
-  <data name="&gt;&gt;tabPage2.Type" xml:space="preserve">
-    <value>System.Windows.Forms.TabPage, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  <data name="&gt;&gt;aboutTab.Type" xml:space="preserve">
+    <value>Droute.Ui.DrTabPage, Droute.Ui, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null</value>
   </data>
-  <data name="&gt;&gt;tabPage2.Parent" xml:space="preserve">
-    <value>tabControl</value>
+  <data name="&gt;&gt;aboutTab.Parent" xml:space="preserve">
+    <value>sidebar</value>
   </data>
-  <data name="&gt;&gt;tabPage2.ZOrder" xml:space="preserve">
-    <value>1</value>
+  <data name="&gt;&gt;aboutTab.ZOrder" xml:space="preserve">
+    <value>3</value>
   </data>
-  <data name="tabControl.Dock" type="System.Windows.Forms.DockStyle, System.Windows.Forms">
+  <data name="sidebar.Dock" type="System.Windows.Forms.DockStyle, System.Windows.Forms">
     <value>Fill</value>
   </data>
-  <data name="tabControl.Location" type="System.Drawing.Point, System.Drawing">
-    <value>8, 8</value>
+  <data name="sidebar.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Segoe UI Semibold, 9.75pt, style=Bold</value>
   </data>
-  <data name="tabControl.Size" type="System.Drawing.Size, System.Drawing">
-    <value>483, 372</value>
+  <data name="sidebar.ItemSize" type="System.Drawing.Size, System.Drawing">
+    <value>42, 160</value>
   </data>
-  <data name="tabControl.TabIndex" type="System.Int32, mscorlib">
+  <data name="sidebar.Location" type="System.Drawing.Point, System.Drawing">
+    <value>4, 4</value>
+  </data>
+  <data name="sidebar.Size" type="System.Drawing.Size, System.Drawing">
+    <value>791, 510</value>
+  </data>
+  <data name="sidebar.TabIndex" type="System.Int32, mscorlib">
     <value>0</value>
   </data>
-  <data name="&gt;&gt;tabControl.Name" xml:space="preserve">
-    <value>tabControl</value>
+  <data name="&gt;&gt;sidebar.Name" xml:space="preserve">
+    <value>sidebar</value>
   </data>
-  <data name="&gt;&gt;tabControl.Type" xml:space="preserve">
-    <value>System.Windows.Forms.TabControl, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  <data name="&gt;&gt;sidebar.Type" xml:space="preserve">
+    <value>Droute.Ui.DrTabControl, Droute.Ui, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null</value>
   </data>
-  <data name="&gt;&gt;tabControl.Parent" xml:space="preserve">
+  <data name="&gt;&gt;sidebar.Parent" xml:space="preserve">
     <value>$this</value>
   </data>
-  <data name="&gt;&gt;tabControl.ZOrder" xml:space="preserve">
+  <data name="&gt;&gt;sidebar.ZOrder" xml:space="preserve">
     <value>0</value>
   </data>
   <metadata name="$this.Localizable" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
     <value>True</value>
   </metadata>
   <data name="$this.AutoScaleDimensions" type="System.Drawing.SizeF, System.Drawing">
-    <value>6, 13</value>
+    <value>96, 96</value>
   </data>
   <data name="$this.ClientSize" type="System.Drawing.Size, System.Drawing">
-    <value>499, 388</value>
+    <value>799, 560</value>
+  </data>
+  <data name="$this.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Segoe UI, 9.75pt</value>
   </data>
   <data name="$this.Icon" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
     <value>
@@ -1493,7 +2030,7 @@
 </value>
   </data>
   <data name="$this.Padding" type="System.Windows.Forms.Padding, System.Windows.Forms">
-    <value>8, 8, 8, 8</value>
+    <value>4, 4, 4, 4</value>
   </data>
   <data name="$this.StartPosition" type="System.Windows.Forms.FormStartPosition, System.Windows.Forms">
     <value>CenterScreen</value>

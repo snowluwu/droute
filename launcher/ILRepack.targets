@@ -1,0 +1,12 @@
+<Project xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Target Name="ILRepacker" AfterTargets="Build">
+    <ItemGroup>
+      <MergedDependencies Include="$(TargetDir)Droute.Core.dll" />
+    </ItemGroup>
+    <ILRepack InputAssemblies="@(IntermediateAssembly);@(MergedDependencies)"
+              OutputFile="$(TargetPath)"
+              TargetKind="SameAsPrimaryAssembly"
+              Internalize="true" />
+    <Delete Files="@(MergedDependencies)" />
+  </Target>
+</Project>

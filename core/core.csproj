@@ -50,19 +50,18 @@
     <Reference Include="System.Xml" />
   </ItemGroup>
   <ItemGroup>
-    <Compile Include="Discord\Discord.cs" />
-    <Compile Include="Discord\DiscordBranch.cs" />
-    <Compile Include="Discord\DiscordInstallation.cs" />
-    <Compile Include="Installation\InstallationFiles.cs" />
-    <Compile Include="Installation\PatchInstaller.cs" />
-    <Compile Include="Installation\PatchFiles.cs" />
+    <Compile Include="Enums.cs" />
+    <Compile Include="Settings.cs" />
+    <Compile Include="Discord.cs" />
+    <Compile Include="Installation.cs" />
+    <Compile Include="ShellShortcut.cs" />
+    <Compile Include="StartupManager.cs" />
+    <Compile Include="DrouteShortcuts.cs" />
+    <Compile Include="DrouteIntegration.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
   </ItemGroup>
   <ItemGroup>
     <PackageReference Include="Microsoft.NETFramework.ReferenceAssemblies" Version="1.0.3" PrivateAssets="all" />
-    <PackageReference Include="AsmResolver.PE">
-      <Version>6.0.0</Version>
-    </PackageReference>
   </ItemGroup>
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
 </Project>

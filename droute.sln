@@ -18,6 +18,13 @@ EndProject
 Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "weave", "external\weave\weave.vcxproj", "{B8438C57-71E7-49F9-81EB-58AB44503B72}"
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "launcher", "launcher\launcher.csproj", "{898405E3-1045-4F5A-AA04-E3A2E9AC483D}"
+	ProjectSection(ProjectDependencies) = postProject
+		{828C8590-E0A0-4682-A8B9-AF390FEC0340} = {828C8590-E0A0-4682-A8B9-AF390FEC0340}
+	EndProjectSection
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "drui", "installer\drui\drui.csproj", "{4A055B7D-A4F1-4443-8607-58C178F5E547}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "lib", "lib", "{E0017DC6-5D97-4F62-821A-864B9A9F30B2}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
@@ -49,13 +56,19 @@ Global
 		{898405E3-1045-4F5A-AA04-E3A2E9AC483D}.Debug|x64.Build.0 = Debug|Any CPU
 		{898405E3-1045-4F5A-AA04-E3A2E9AC483D}.Release|x64.ActiveCfg = Release|Any CPU
 		{898405E3-1045-4F5A-AA04-E3A2E9AC483D}.Release|x64.Build.0 = Release|Any CPU
+		{4A055B7D-A4F1-4443-8607-58C178F5E547}.Debug|x64.ActiveCfg = Debug|Any CPU
+		{4A055B7D-A4F1-4443-8607-58C178F5E547}.Debug|x64.Build.0 = Debug|Any CPU
+		{4A055B7D-A4F1-4443-8607-58C178F5E547}.Release|x64.ActiveCfg = Release|Any CPU
+		{4A055B7D-A4F1-4443-8607-58C178F5E547}.Release|x64.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
 	EndGlobalSection
 	GlobalSection(NestedProjects) = preSolution
 		{F142A341-5EE0-442D-A15F-98AE9B48DBAE} = {36D591C7-65C7-A0D1-1CBC-10CDE441BDC8}
+		{3B9A078A-7068-4DFB-B44A-0C32FAF7F931} = {E0017DC6-5D97-4F62-821A-864B9A9F30B2}
 		{B8438C57-71E7-49F9-81EB-58AB44503B72} = {36D591C7-65C7-A0D1-1CBC-10CDE441BDC8}
+		{4A055B7D-A4F1-4443-8607-58C178F5E547} = {E0017DC6-5D97-4F62-821A-864B9A9F30B2}
 	EndGlobalSection
 	GlobalSection(ExtensibilityGlobals) = postSolution
 		SolutionGuid = {04ED8E87-258C-4E25-A2D2-ED6BDB66E69D}

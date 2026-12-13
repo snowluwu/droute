@@ -71,11 +71,6 @@
     <ResourceCompile>
       <AdditionalIncludeDirectories>$(IntDir);%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
     </ResourceCompile>
-    <PostBuildEvent>
-      <Command>if not exist "$(SolutionDir)installer\Resources\" mkdir "$(SolutionDir)installer\Resources\"
-copy /Y "$(OutDir)$(TargetName).dll" "$(SolutionDir)installer\Resources\"
-copy /Y "$(ProjectDir)..\external\weave\dist\$(Platform)\$(Configuration)\weave_proxy.dll" "$(SolutionDir)installer\Resources\"</Command>
-    </PostBuildEvent>
   </ItemDefinitionGroup>
   <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
     <ClCompile>
@@ -99,11 +94,6 @@ copy /Y "$(ProjectDir)..\external\weave\dist\$(Platform)\$(Configuration)\weave_
     <ResourceCompile>
       <AdditionalIncludeDirectories>$(IntDir);%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
     </ResourceCompile>
-    <PostBuildEvent>
-      <Command>if not exist "$(SolutionDir)installer\Resources\" mkdir "$(SolutionDir)installer\Resources\"
-copy /Y "$(OutDir)$(TargetName).dll" "$(SolutionDir)installer\Resources\"
-copy /Y "$(ProjectDir)..\external\weave\dist\$(Platform)\$(Configuration)\weave_proxy.dll" "$(SolutionDir)installer\Resources\"</Command>
-    </PostBuildEvent>
   </ItemDefinitionGroup>
   <ItemGroup>
     <ClInclude Include="pch.h" />
@@ -128,6 +118,17 @@ copy /Y "$(ProjectDir)..\external\weave\dist\$(Platform)\$(Configuration)\weave_
       <Project>{F142A341-5EE0-442D-A15F-98AE9B48DBAE}</Project>
     </ProjectReference>
   </ItemGroup>
+  <Target Name="PrepareNativeResources" AfterTargets="Build">
+    <PropertyGroup>
+      <InstallerResources>$(ProjectDir)..\installer\Resources</InstallerResources>
+      <LauncherResources>$(ProjectDir)..\launcher\Resources</LauncherResources>
+      <WeaveLibrary>$(ProjectDir)..\external\weave\dist\$(Platform)\$(Configuration)\weave_proxy.dll</WeaveLibrary>
+    </PropertyGroup>
+    <MakeDir Directories="$(InstallerResources);$(LauncherResources)" />
+    <Copy SourceFiles="$(TargetPath);$(WeaveLibrary)" DestinationFolder="$(InstallerResources)" />
+    <Copy SourceFiles="$(TargetPath)" DestinationFiles="$(LauncherResources)\droute.dll" />
+    <Copy SourceFiles="$(WeaveLibrary)" DestinationFolder="$(LauncherResources)" />
+  </Target>
   <Target Name="GenerateVersion" BeforeTargets="ClCompile;ResourceCompile">
     <MakeDir Directories="$(IntDir)" />
     <Exec Command="powershell -NoProfile -ExecutionPolicy Bypass -File &quot;$(ProjectDir)tools\version.ps1&quot; -OutputDirectory &quot;$(IntDir).&quot;" />

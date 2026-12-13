@@ -13,35 +13,23 @@ namespace droute {
         if (!hasRegistryConfig)
             LOG_WARN("registry key not found (error=%ld), using defaults", res);
 
-        auto ReadString = [&](const char* name, std::string& out) -> bool {
-            if (!hasRegistryConfig)
-                return false;
+        HKEY proxy = nullptr;
+        if (hasRegistryConfig)
+            RegOpenKeyExA(hKey, "proxy", 0, KEY_QUERY_VALUE, &proxy);
 
-            DWORD type = 0;
+        auto ReadString = [&](const char* name, std::string& out) {
             DWORD size = 0;
-            if (RegQueryValueExA(hKey, name, nullptr, &type, nullptr, &size) != ERROR_SUCCESS || type != REG_SZ ||
-                size == 0)
-                return false;
+            if (!proxy || RegGetValueA(proxy, nullptr, name, RRF_RT_REG_SZ, nullptr, nullptr, &size) != ERROR_SUCCESS)
+                return;
 
             std::vector<char> buf(size + 1, '\0');
-            if (RegQueryValueExA(hKey, name, nullptr, &type, reinterpret_cast<LPBYTE>(buf.data()), &size) !=
-                ERROR_SUCCESS)
-                return false;
-
-            out.assign(buf.data(), strnlen_s(buf.data(), size));
-            return true;
+            if (RegGetValueA(proxy, nullptr, name, RRF_RT_REG_SZ, nullptr, buf.data(), &size) == ERROR_SUCCESS)
+                out.assign(buf.data());
         };
 
-        auto ReadDword = [&](const char* name, uint32_t& out) -> bool {
-            if (!hasRegistryConfig)
-                return false;
-            DWORD type = 0, val = 0, size = sizeof(val);
-            if (RegQueryValueExA(hKey, name, nullptr, &type, (LPBYTE)&val, &size) == ERROR_SUCCESS &&
-                type == REG_DWORD) {
-                out = val;
-                return true;
-            }
-            return false;
+        auto ReadDword = [](HKEY key, const char* name, uint32_t& out) {
+            DWORD size = sizeof(out);
+            return key && RegGetValueA(key, nullptr, name, RRF_RT_REG_DWORD, nullptr, &out, &size) == ERROR_SUCCESS;
         };
 
         ReadString("Host", host);
@@ -51,7 +39,7 @@ namespace droute {
         }
 
         uint32_t portTmp = port;
-        if (ReadDword("Port", portTmp)) {
+        if (ReadDword(proxy, "Port", portTmp)) {
             if (portTmp > 0 && portTmp <= UINT16_MAX) {
                 port = static_cast<uint16_t>(portTmp);
             } else {
@@ -63,19 +51,19 @@ namespace droute {
         ReadString("Password", password);
 
         uint32_t tmp;
-        if (ReadDword("ConnectTimeout", tmp)) {
+        if (ReadDword(proxy, "ConnectTimeout", tmp)) {
             if (tmp >= 100 && tmp <= INT_MAX)
                 connectTimeout = tmp;
             else
                 LOG_WARN("invalid ConnectTimeout=%u, using default %u", tmp, connectTimeout);
         }
-        if (ReadDword("ReconnectInterval", tmp)) {
+        if (ReadDword(proxy, "ReconnectInterval", tmp)) {
             if (tmp >= 100 && tmp <= INT_MAX)
                 reconnectInterval = tmp;
             else
                 LOG_WARN("invalid ReconnectInterval=%u, using default %u", tmp, reconnectInterval);
         }
-        if (ReadDword("LogLevel", tmp)) {
+        if (ReadDword(hKey, "LogLevel", tmp)) {
             if (tmp <= static_cast<uint32_t>(LogLevel::Error)) {
                 logLevel = static_cast<LogLevel>(tmp);
             } else {
@@ -83,6 +71,8 @@ namespace droute {
             }
         }
 
+        if (proxy)
+            RegCloseKey(proxy);
         if (hKey)
             RegCloseKey(hKey);
 

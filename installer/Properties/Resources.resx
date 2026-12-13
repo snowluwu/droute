@@ -124,74 +124,85 @@
   <data name="WeaveProxy" type="System.Resources.ResXFileRef, System.Windows.Forms">
     <value>..\Resources\weave_proxy.dll;System.Byte[], mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </data>
-  <data name="ConfigurationLoadError" xml:space="preserve">
-    <value>Error on load configuration</value>
+  <data name="DiscordFolderDescription" xml:space="preserve">
+    <value>Choose the folder where Discord is installed.</value>
   </data>
-  <data name="ConfigurationLoadDetails" xml:space="preserve">
-    <value>Error on load configuration: "{0}"
-Default settings will be loaded.</value>
+  <data name="DiscordNotFoundTitle" xml:space="preserve">
+    <value>Discord not found</value>
   </data>
-  <data name="DiscordRestartError" xml:space="preserve">
-    <value>Unable to restart Discord</value>
+  <data name="DiscordNotFoundMessage" xml:space="preserve">
+    <value>Droute couldn’t find Discord in the selected folder. Please choose another folder.</value>
   </data>
-  <data name="ConfigurationApplied" xml:space="preserve">
-    <value>Config has been applied!</value>
+  <data name="AboutVersion" xml:space="preserve">
+    <value>Version {0}  —  by {1}</value>
   </data>
-  <data name="ApplyConfigurationTitle" xml:space="preserve">
-    <value>Droute: apply changes</value>
+  <data name="Installed" xml:space="preserve">
+    <value>Installed</value>
   </data>
-  <data name="OpenLogsError" xml:space="preserve">
-    <value>Unable to open the logs folder.
-
-{0}</value>
+  <data name="NotInstalled" xml:space="preserve">
+    <value>Not installed</value>
   </data>
-  <data name="LogsTitle" xml:space="preserve">
-    <value>Droute: logs</value>
+  <data name="IntegrationSaveError" xml:space="preserve">
+    <value>Could not save integration settings</value>
   </data>
-  <data name="ConfigurationTitle" xml:space="preserve">
-    <value>Droute: configuration</value>
+  <data name="ChooseInstallation" xml:space="preserve">
+    <value>Choose a Discord installation</value>
   </data>
-  <data name="DiscordProcessCheckError" xml:space="preserve">
-    <value>Unable to check Discord processes</value>
+  <data name="SunbirdSaveError" xml:space="preserve">
+    <value>Could not save Sunbird settings</value>
+  </data>
+  <data name="ProxySaveError" xml:space="preserve">
+    <value>Could not save proxy settings</value>
+  </data>
+  <data name="InvalidProxyHost" xml:space="preserve">
+    <value>Enter a proxy hostname or IP address without a port.</value>
+  </data>
+  <data name="InvalidProxyUser" xml:space="preserve">
+    <value>Enter a username of up to 255 bytes.</value>
+  </data>
+  <data name="InvalidProxyPassword" xml:space="preserve">
+    <value>Enter a password of up to 255 bytes.</value>
+  </data>
+  <data name="ProxyRestartError" xml:space="preserve">
+    <value>Proxy saved, but Discord could not restart</value>
   </data>
   <data name="DiscordCloseTimeout" xml:space="preserve">
-    <value>Discord did not exit in time. Close it manually and try again.</value>
+    <value>Discord did not close in time.</value>
+  </data>
+  <data name="LinkOpenError" xml:space="preserve">
+    <value>Could not open link</value>
+  </data>
+  <data name="InstallComplete" xml:space="preserve">
+    <value>Installation completed!</value>
+  </data>
+  <data name="RemovalComplete" xml:space="preserve">
+    <value>Removal completed!</value>
+  </data>
+  <data name="ShortcutWarning" xml:space="preserve">
+    <value>Skipping shortcuts: {0}</value>
+  </data>
+  <data name="InstallFailed" xml:space="preserve">
+    <value>Installation failed</value>
+  </data>
+  <data name="RemovalFailed" xml:space="preserve">
+    <value>Removal failed</value>
+  </data>
+  <data name="ShortcutsSkipped" xml:space="preserve">
+    <value>Shortcuts skipped</value>
+  </data>
+  <data name="TargetSaveError" xml:space="preserve">
+    <value>Could not save launch settings</value>
+  </data>
+  <data name="CheckProxy" xml:space="preserve">
+    <value>Check proxy settings</value>
+  </data>
+  <data name="RestartFailed" xml:space="preserve">
+    <value>Discord restart failed</value>
   </data>
   <data name="DiscordCloseError" xml:space="preserve">
-    <value>Unable to close Discord</value>
+    <value>Could not close Discord</value>
   </data>
-  <data name="DiscordCloseDetails" xml:space="preserve">
-    <value>Unable to close Discord {0}.
-Error: "{1}"</value>
-  </data>
-  <data name="DiscordLaunchError" xml:space="preserve">
-    <value>Unable to launch Discord</value>
-  </data>
-  <data name="ResetConfirmation" xml:space="preserve">
-    <value>Droute settings will be deleted from registry. At the same time, patch itself will not be affected.</value>
-  </data>
-  <data name="ResetTitle" xml:space="preserve">
-    <value>Are you sure?</value>
-  </data>
-  <data name="InvalidDiscordFolder" xml:space="preserve">
-    <value>Invalid Discord folder</value>
-  </data>
-  <data name="DiscordFolderDescription" xml:space="preserve">
-    <value>Select the Discord root folder containing app-* folders.</value>
-  </data>
-  <data name="PatchInstalling" xml:space="preserve">
-    <value>Droute: Installing Patch...</value>
-  </data>
-  <data name="PatchRemoving" xml:space="preserve">
-    <value>Droute: Removing Patch...</value>
-  </data>
-  <data name="PatchCompleted" xml:space="preserve">
-    <value>Droute: Operation completed!</value>
-  </data>
-  <data name="PatchFailed" xml:space="preserve">
-    <value>Droute: Operation failed!</value>
-  </data>
-  <data name="UseInstalledBranch" xml:space="preserve">
-    <value>Choose branch</value>
+  <data name="InstallationPreferenceSaveError" xml:space="preserve">
+    <value>Could not save the installation preference</value>
   </data>
 </root>

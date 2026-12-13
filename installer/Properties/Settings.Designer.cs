@@ -26,6 +26,38 @@ namespace Droute.Installer.Properties {
         [global::System.Configuration.UserScopedSettingAttribute()]
         [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
         [global::System.Configuration.DefaultSettingValueAttribute("True")]
+        public bool CreateDesktopShortcut {
+            get { return (bool)this["CreateDesktopShortcut"]; }
+            set { this["CreateDesktopShortcut"] = value; }
+        }
+
+        [global::System.Configuration.UserScopedSettingAttribute()]
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
+        [global::System.Configuration.DefaultSettingValueAttribute("True")]
+        public bool CreateStartMenuShortcut {
+            get { return (bool)this["CreateStartMenuShortcut"]; }
+            set { this["CreateStartMenuShortcut"] = value; }
+        }
+
+        [global::System.Configuration.UserScopedSettingAttribute()]
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
+        [global::System.Configuration.DefaultSettingValueAttribute("False")]
+        public bool ReplaceDiscordShortcuts {
+            get { return (bool)this["ReplaceDiscordShortcuts"]; }
+            set { this["ReplaceDiscordShortcuts"] = value; }
+        }
+
+        [global::System.Configuration.UserScopedSettingAttribute()]
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
+        [global::System.Configuration.DefaultSettingValueAttribute("False")]
+        public bool LaunchDrunOnStartup {
+            get { return (bool)this["LaunchDrunOnStartup"]; }
+            set { this["LaunchDrunOnStartup"] = value; }
+        }
+
+        [global::System.Configuration.UserScopedSettingAttribute()]
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
+        [global::System.Configuration.DefaultSettingValueAttribute("True")]
         public bool ManageDiscordDuringPatch {
             get {
                 return ((bool)(this["ManageDiscordDuringPatch"]));
@@ -46,7 +78,7 @@ namespace Droute.Installer.Properties {
                 this["RestartDiscordOnProxyChange"] = value;
             }
         }
-
+        
         [global::System.Configuration.UserScopedSettingAttribute()]
         [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
         [global::System.Configuration.DefaultSettingValueAttribute("Stable")]
@@ -58,18 +90,7 @@ namespace Droute.Installer.Properties {
                 this["SelectedDiscordBranch"] = value;
             }
         }
-        [global::System.Configuration.UserScopedSettingAttribute()]
-        [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
-        [global::System.Configuration.DefaultSettingValueAttribute("")]
-        public string CustomDiscordRootDirectory {
-            get {
-                return ((string)(this["CustomDiscordRootDirectory"]));
-            }
-            set {
-                this["CustomDiscordRootDirectory"] = value;
-            }
-        }
-
+        
         [global::System.Configuration.UserScopedSettingAttribute()]
         [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
         [global::System.Configuration.DefaultSettingValueAttribute("")]

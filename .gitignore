@@ -431,5 +431,8 @@ FodyWeavers.xsd
 # Post-Build Resources
 installer/Resources/droute_*.dll
 installer/Resources/weave_proxy.dll
+installer/Resources/drun.exe
+launcher/Resources/droute.dll
+launcher/Resources/weave_proxy.dll
 
 droute/src/RC*
