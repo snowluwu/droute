@@ -126,5 +126,6 @@ jobs:
             release/droute_64.pdb
             release/weave_proxy.pdb
           fail_on_unmatched_files: true
+          prerelease: ${{ contains(github.ref_name, '-rc.') }}
           name: Release ${{ github.ref_name }}
           body_path: release/release-notes.md
