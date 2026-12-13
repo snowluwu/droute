@@ -14,6 +14,14 @@
 - Powered by [Weave](https://github.com/snowluwu/weave)
 - Use [MinHook](https://github.com/tsudakageyu/minhook) for hooks
 
+> [!IMPORTANT]
+> **🔥 Droute Phoenix is here!**
+>
+> Development of Droute is moving to the `phoenix` branch.  
+> The first release candidate of Droute 3.0 is available for testing.
+>
+> [Download 3.0.0-rc.1](https://github.com/snowluwu/droute/releases/tag/3.0.0-rc.1) or [Explore Phoenix](https://github.com/snowluwu/droute/tree/phoenix)
+
 > [!NOTE]
 > Requires a running SOCKS5 proxy. Voice calls and screen sharing also need UDP support. A local proxy from v2rayN, Clash Verge or NekoBox works too.
 
