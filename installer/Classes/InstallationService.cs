@@ -29,7 +29,10 @@ namespace Droute.Installer.Classes
 
             log?.Invoke(InstallationLogLevel.Stage, $"Installing Droute for Discord {branch}...");
             log?.Invoke(InstallationLogLevel.Info, $"Target: {Installation.DirectoryPath}");
-            log?.Invoke(InstallationLogLevel.Info, $"Sunbird Support: {(settings.UseSunbird ? "Enabled" : "Disabled")}");
+            bool sunbirdAvailable = File.Exists(Installation.SunbirdPath);
+            log?.Invoke(InstallationLogLevel.Info, $"Sunbird Support: {(settings.UseSunbird && sunbirdAvailable ? "Enabled" : "Disabled")}");
+            if (settings.UseSunbird && !sunbirdAvailable)
+                log?.Invoke(InstallationLogLevel.Warn, "Sunbird was requested, but phoenix.dll was not found.");
             log?.Invoke(InstallationLogLevel.Step, "Checking installation...");
 
             void LogStep(string message) => log?.Invoke(InstallationLogLevel.Step, message);

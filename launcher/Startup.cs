@@ -32,8 +32,13 @@ namespace Droute.Launcher
                 Program.GetModulePath("droute.dll")
             };
 
-            if (useSunbird && File.Exists(Installation.SunbirdPath))
-                modules.Add(Installation.SunbirdPath);
+            if (useSunbird)
+            {
+                if (File.Exists(Installation.SunbirdPath))
+                    modules.Add(Installation.SunbirdPath);
+                else
+                    Logger.Warning("event=launcher.sunbird.skipped reason=module_not_found");
+            }
 
             return modules;
         }
