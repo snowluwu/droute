@@ -6,7 +6,7 @@
 
 <p align="center">
   <a href="https://github.com/snowluwu/droute/releases/tag/3.0.0-rc.1">
-    <img src="https://img.shields.io/badge/Release-v.%203.0.0-C83D32?style=for-the-badge&labelColor=3A3A3A" alt="Release">
+    <img src="https://img.shields.io/badge/Phoenix-v.%203.0.0-C83D32?style=for-the-badge&labelColor=3A3A3A" alt="Phoenix">
   </a>
 </p>
 
