@@ -16,7 +16,7 @@
 
 > **Save your proxy settings before opening the 3.x installer.** It moves them to a new registry key as soon as it opens. If you switch back to 2.3.x, you may need to enter them again.
 
-- **Preferences.** If the installer finds your 2.3.1 settings, it imports your language, restart preferences, and Discord channel or custom folder.
+- **Preferences.** If the installer finds your 2.3.1 settings, it imports your restart preferences and Discord channel or custom folder. The installer uses your Windows display language.
 - **Existing patch.** The 3.x installer leaves the 2.3.x patch in your Discord folder.
 
 ## First launch

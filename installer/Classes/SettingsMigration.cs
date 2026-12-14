@@ -62,9 +62,8 @@ namespace Droute.Installer.Classes
                 return;
 
             var current = ReadSettingsSection(currentPath);
-            ImportPreference(legacy, current, nameof(Settings.ManageDiscordDuringPatch));
-            ImportPreference(legacy, current, nameof(Settings.RestartDiscordOnProxyChange));
-            ImportPreference(legacy, current, nameof(Settings.InterfaceLanguage));
+            ImportBooleanPreference(legacy, current, nameof(Settings.ManageDiscordDuringPatch));
+            ImportBooleanPreference(legacy, current, nameof(Settings.RestartDiscordOnProxyChange));
             Settings.Default.Save();
 
             string directory = ReadSetting(legacy, "CustomDiscordRootDirectory");
@@ -106,21 +105,13 @@ namespace Droute.Installer.Classes
             => section?.Elements("setting")
                 .FirstOrDefault(entry => (string)entry.Attribute("name") == name)?.Element("value")?.Value;
 
-        private static void ImportPreference(XElement legacy, XElement current, string name)
+        private static void ImportBooleanPreference(XElement legacy, XElement current, string name)
         {
             if (ReadSetting(current, name) != null)
                 return;
 
-            string value = ReadSetting(legacy, name);
-            if (Settings.Default.Properties[name].PropertyType == typeof(bool))
-            {
-                if (bool.TryParse(value, out bool enabled))
-                    Settings.Default[name] = enabled;
-            }
-            else if (value == "en" || value == "ru" || value == "zh-Hans")
-            {
-                Settings.Default[name] = value;
-            }
+            if (bool.TryParse(ReadSetting(legacy, name), out bool enabled))
+                Settings.Default[name] = enabled;
         }
 
         private static void MigrateLaunchTarget(string directory, string selectedBranch)

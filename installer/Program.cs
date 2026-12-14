@@ -1,9 +1,7 @@
 using Droute.Installer.Classes;
 using Droute.Installer.Cli;
 using Droute.Installer.Forms;
-using Droute.Installer.Properties;
 using System;
-using System.Globalization;
 using System.Threading;
 using System.Windows.Forms;
 
@@ -30,14 +28,6 @@ namespace Droute.Installer
         {
             Migration.MigrateInstaller();
             Migration.MigrateRegistry();
-
-            string language = Settings.Default.InterfaceLanguage;
-            if (language == "en" || language == "ru" || language == "zh-Hans")
-            {
-                var culture = CultureInfo.GetCultureInfo(language);
-                CultureInfo.DefaultThreadCurrentUICulture = culture;
-                Thread.CurrentThread.CurrentUICulture = culture;
-            }
 
             Application.EnableVisualStyles();
             Application.SetCompatibleTextRenderingDefault(false);
