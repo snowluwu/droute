@@ -5,12 +5,14 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/snowluwu/droute/releases/tag/3.0.0"><img src="https://img.shields.io/github/v/release/snowluwu/droute?style=for-the-badge&label=Release&labelColor=3A3A3A&color=C83D32" alt="Release"></a>
+  <a href="https://github.com/snowluwu/droute/releases/tag/3.0.0-rc.1">
+    <img src="https://img.shields.io/badge/Release-v.%203.0.0-C83D32?style=for-the-badge&labelColor=3A3A3A" alt="Release">
+  </a>
 </p>
 
 **Droute** adds SOCKS5 proxy support to Discord Phoenix on Windows for chat, media, voice calls and screen sharing.
 
-- Inspired by [force-proxy](https://github.com/runetfreedom/force-proxy)
+- Inspired by [Force Proxy](https://github.com/runetfreedom/force-proxy)
 - Powered by [Weave](https://github.com/snowluwu/weave)
 - Uses [MinHook](https://github.com/tsudakageyu/minhook) for hooks
 
