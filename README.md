@@ -33,8 +33,8 @@
 1. Download and extract the [Droute 3.x release archive](https://github.com/snowluwu/droute/releases).
 2. Open `droute.exe`. On the **Proxy** tab, enter your proxy address and port, add credentials if required, and click **Apply changes**.
 3. Select **Stable** or **Canary** on the **Discord** tab. For a custom installation, select **Custom path** and choose its root folder.
-4. Choose where to create **Discord Droute** shortcuts on the **Integration** tab, then click **Install**.
-5. Open **Discord Droute** from the desktop or Start menu. If you did not create a shortcut, open `%LOCALAPPDATA%\droute\drun.exe` directly.
+4. On the **Integration** tab, choose whether to create **Discord Droute** shortcuts or replace existing Discord shortcuts. Click **Install**.
+5. Open **Discord Droute** from the desktop or Start menu, or use your usual Discord shortcut if you chose to replace it.
 
 With **Close Discord during installation or removal** enabled, the installer closes the selected Discord client before either operation. After a successful install, it reopens Discord through Droute if it was running beforehand. **Uninstall** leaves Discord closed. With the option off, close Discord yourself before installing or uninstalling.
 
