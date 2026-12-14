@@ -129,14 +129,17 @@
     <value>就绪</value>
   </data>
   <data name="discordInstallationGroup.Text" xml:space="preserve">
-    <value>Discord 安装</value>
+    <value>Discord Phoenix</value>
+  </data>
+  <data name="fixElectronFallback.Text" xml:space="preserve">
+    <value>防止启动 Electron 而不是 Phoenix</value>
   </data>
   <data name="includeSunbird.Text" xml:space="preserve">
-    <value>Sunbird 支持</value>
+    <value>加载 Droute 时同时加载 Sunbird</value>
   </data>
 
   <data name="restartDiscordBeforeChanges.Text" xml:space="preserve">
-    <value>安装或卸载时关闭 Discord</value>
+    <value>安装或卸载 Droute 前关闭 Discord</value>
   </data>
   <data name="label2.Text" xml:space="preserve">
     <value>可选</value>
@@ -145,16 +148,16 @@
     <value>更新频道</value>
   </data>
   <data name="customTarget.Text" xml:space="preserve">
-    <value>自定义路径</value>
+    <value>选择文件夹</value>
   </data>
   <data name="label6.Text" xml:space="preserve">
-    <value>启动方式</value>
+    <value>查找 Discord 的方式</value>
   </data>
   <data name="standardTarget.Text" xml:space="preserve">
-    <value>标准</value>
+    <value>按频道</value>
   </data>
   <data name="label4.Text" xml:space="preserve">
-    <value>Discord 目录</value>
+    <value>Discord 文件夹</value>
   </data>
   <data name="proxyTab.Text" xml:space="preserve">
     <value>代理</value>
@@ -163,10 +166,10 @@
     <value>应用更改</value>
   </data>
   <data name="proxyGroup.Text" xml:space="preserve">
-    <value>SOCKS5 设置</value>
+    <value>SOCKS5 代理</value>
   </data>
   <data name="restartDiscordOnProxyChange.Text" xml:space="preserve">
-    <value>更改代理设置后重启 Discord</value>
+    <value>代理设置更改后重启 Discord</value>
   </data>
   <data name="label7.Text" xml:space="preserve">
     <value>地址</value>
@@ -195,29 +198,26 @@
   <data name="integrationGroup.Text" xml:space="preserve">
     <value>通过 Droute 启动 Discord</value>
   </data>
-  <data name="patchDiscordShortcuts.Text" xml:space="preserve">
-    <value>修改 Discord 快捷方式以启动 Droute</value>
+  <data name="replaceDiscordShortcuts.Text" xml:space="preserve">
+    <value>为 Discord 快捷方式打补丁</value>
   </data>
   <data name="label10.Text" xml:space="preserve">
-    <value>开机启动</value>
+    <value>登录时启动</value>
   </data>
   <data name="launchDrunOnStartup.Text" xml:space="preserve">
-    <value>通过 Droute 自动启动 Discord</value>
+    <value>登录 Windows 时通过 Droute 启动 Discord</value>
   </data>
   <data name="label9.Text" xml:space="preserve">
-    <value>启动器快捷方式</value>
+    <value>桌面和开始菜单快捷方式</value>
   </data>
-  <data name="startMenuShortcut.Text" xml:space="preserve">
-    <value>在开始菜单中创建快捷方式</value>
-  </data>
-  <data name="desktopShortcut.Text" xml:space="preserve">
-    <value>创建桌面快捷方式</value>
+  <data name="createShortcuts.Text" xml:space="preserve">
+    <value>创建“Discord Droute”快捷方式</value>
   </data>
   <data name="aboutTab.Text" xml:space="preserve">
     <value>关于</value>
   </data>
   <data name="aboutDescription.Text" xml:space="preserve">
-    <value>在 Windows 上通过 SOCKS5 代理使用 Discord，支持聊天、媒体、语音通话和屏幕共享。</value>
+    <value>Droute 通过 SOCKS5 代理传输 Discord 的消息、媒体、语音通话和屏幕共享数据。</value>
   </data>
   <data name="projectButton.Text" xml:space="preserve">
     <value>在 GitHub 上查看</value>
@@ -229,7 +229,7 @@
     <value>许可证</value>
   </data>
   <data name="aboutTitle.Text" xml:space="preserve">
-    <value>Droute — Discord 代理</value>
+    <value>适用于 Discord Phoenix 的 Droute</value>
   </data>
   <data name="drouteStatus.Text" xml:space="preserve">
     <value>未安装</value>
@@ -239,5 +239,20 @@
   </data>
   <data name="$this.Text" xml:space="preserve">
     <value>Droute — Discord 代理设置</value>
+  </data>
+  <data name="migrationTitle.Text" xml:space="preserve">
+    <value>Droute 3.x 和 Discord Phoenix</value>
+  </data>
+  <data name="migrationDescription.Text" xml:space="preserve">
+    <value>Droute 3.x 仅支持 Discord Phoenix。安装后，请通过 Droute 启动 Discord。</value>
+  </data>
+  <data name="migrationLink.Text" xml:space="preserve">
+    <value>从 2.3.x 升级？</value>
+  </data>
+  <data name="integrationAlertTitle.Text" xml:space="preserve">
+    <value>Discord 快捷方式</value>
+  </data>
+  <data name="integrationAlertDescription.Text" xml:space="preserve">
+    <value>修改后的快捷方式将通过 Droute 启动 Discord。卸载 Droute 时会恢复快捷方式的原始设置。</value>
   </data>
 </root>

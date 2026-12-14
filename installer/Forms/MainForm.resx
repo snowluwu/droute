@@ -117,14 +117,126 @@
   <resheader name="writer">
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
+  <data name="&gt;&gt;panel2.Name" xml:space="preserve">
+    <value>panel2</value>
+  </data>
+  <data name="&gt;&gt;panel2.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Panel, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;panel2.Parent" xml:space="preserve">
+    <value>panel1</value>
+  </data>
+  <data name="&gt;&gt;panel2.ZOrder" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <data name="&gt;&gt;statusLabel.Name" xml:space="preserve">
+    <value>statusLabel</value>
+  </data>
+  <data name="&gt;&gt;statusLabel.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;statusLabel.Parent" xml:space="preserve">
+    <value>panel1</value>
+  </data>
+  <data name="&gt;&gt;statusLabel.ZOrder" xml:space="preserve">
+    <value>1</value>
+  </data>
+  <data name="&gt;&gt;statusDot.Name" xml:space="preserve">
+    <value>statusDot</value>
+  </data>
+  <data name="&gt;&gt;statusDot.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;statusDot.Parent" xml:space="preserve">
+    <value>panel1</value>
+  </data>
+  <data name="&gt;&gt;statusDot.ZOrder" xml:space="preserve">
+    <value>2</value>
+  </data>
   <assembly alias="System.Windows.Forms" name="System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" />
+  <data name="panel1.Dock" type="System.Windows.Forms.DockStyle, System.Windows.Forms">
+    <value>Bottom</value>
+  </data>
+  <assembly alias="System.Drawing" name="System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a" />
+  <data name="panel1.Location" type="System.Drawing.Point, System.Drawing">
+    <value>4, 645</value>
+  </data>
+  <data name="panel1.Padding" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>4, 4, 4, 4</value>
+  </data>
+  <data name="panel1.Size" type="System.Drawing.Size, System.Drawing">
+    <value>791, 42</value>
+  </data>
+  <assembly alias="mscorlib" name="mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" />
+  <data name="panel1.TabIndex" type="System.Int32, mscorlib">
+    <value>1</value>
+  </data>
+  <data name="&gt;&gt;panel1.Name" xml:space="preserve">
+    <value>panel1</value>
+  </data>
+  <data name="&gt;&gt;panel1.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Panel, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;panel1.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;panel1.ZOrder" xml:space="preserve">
+    <value>1</value>
+  </data>
+  <data name="&gt;&gt;uninstallButton.Name" xml:space="preserve">
+    <value>uninstallButton</value>
+  </data>
+  <data name="&gt;&gt;uninstallButton.Type" xml:space="preserve">
+    <value>Droute.Ui.DrButton, Droute.Ui, Version=3.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;uninstallButton.Parent" xml:space="preserve">
+    <value>panel2</value>
+  </data>
+  <data name="&gt;&gt;uninstallButton.ZOrder" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <data name="&gt;&gt;installButton.Name" xml:space="preserve">
+    <value>installButton</value>
+  </data>
+  <data name="&gt;&gt;installButton.Type" xml:space="preserve">
+    <value>Droute.Ui.DrButton, Droute.Ui, Version=3.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;installButton.Parent" xml:space="preserve">
+    <value>panel2</value>
+  </data>
+  <data name="&gt;&gt;installButton.ZOrder" xml:space="preserve">
+    <value>1</value>
+  </data>
+  <data name="panel2.Dock" type="System.Windows.Forms.DockStyle, System.Windows.Forms">
+    <value>Right</value>
+  </data>
+  <data name="panel2.Location" type="System.Drawing.Point, System.Drawing">
+    <value>512, 4</value>
+  </data>
+  <data name="panel2.Size" type="System.Drawing.Size, System.Drawing">
+    <value>275, 34</value>
+  </data>
+  <data name="panel2.TabIndex" type="System.Int32, mscorlib">
+    <value>2</value>
+  </data>
+  <data name="&gt;&gt;panel2.Name" xml:space="preserve">
+    <value>panel2</value>
+  </data>
+  <data name="&gt;&gt;panel2.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Panel, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;panel2.Parent" xml:space="preserve">
+    <value>panel1</value>
+  </data>
+  <data name="&gt;&gt;panel2.ZOrder" xml:space="preserve">
+    <value>0</value>
+  </data>
   <data name="uninstallButton.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
     <value>Top, Right</value>
   </data>
   <data name="uninstallButton.FlatStyle" type="System.Windows.Forms.FlatStyle, System.Windows.Forms">
     <value>Flat</value>
   </data>
-  <assembly alias="System.Drawing" name="System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a" />
   <data name="uninstallButton.Font" type="System.Drawing.Font, System.Drawing">
     <value>Segoe UI Semibold, 9pt, style=Bold</value>
   </data>
@@ -134,7 +246,6 @@
   <data name="uninstallButton.Size" type="System.Drawing.Size, System.Drawing">
     <value>132, 32</value>
   </data>
-  <assembly alias="mscorlib" name="mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" />
   <data name="uninstallButton.TabIndex" type="System.Int32, mscorlib">
     <value>0</value>
   </data>
@@ -145,7 +256,7 @@
     <value>uninstallButton</value>
   </data>
   <data name="&gt;&gt;uninstallButton.Type" xml:space="preserve">
-    <value>Droute.Ui.DrButton, Droute.Ui, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+    <value>Droute.Ui.DrButton, Droute.Ui, Version=3.0.0.0, Culture=neutral, PublicKeyToken=null</value>
   </data>
   <data name="&gt;&gt;uninstallButton.Parent" xml:space="preserve">
     <value>panel2</value>
@@ -178,37 +289,13 @@
     <value>installButton</value>
   </data>
   <data name="&gt;&gt;installButton.Type" xml:space="preserve">
-    <value>Droute.Ui.DrButton, Droute.Ui, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+    <value>Droute.Ui.DrButton, Droute.Ui, Version=3.0.0.0, Culture=neutral, PublicKeyToken=null</value>
   </data>
   <data name="&gt;&gt;installButton.Parent" xml:space="preserve">
     <value>panel2</value>
   </data>
   <data name="&gt;&gt;installButton.ZOrder" xml:space="preserve">
     <value>1</value>
-  </data>
-  <data name="panel2.Dock" type="System.Windows.Forms.DockStyle, System.Windows.Forms">
-    <value>Right</value>
-  </data>
-  <data name="panel2.Location" type="System.Drawing.Point, System.Drawing">
-    <value>512, 4</value>
-  </data>
-  <data name="panel2.Size" type="System.Drawing.Size, System.Drawing">
-    <value>275, 34</value>
-  </data>
-  <data name="panel2.TabIndex" type="System.Int32, mscorlib">
-    <value>2</value>
-  </data>
-  <data name="&gt;&gt;panel2.Name" xml:space="preserve">
-    <value>panel2</value>
-  </data>
-  <data name="&gt;&gt;panel2.Type" xml:space="preserve">
-    <value>System.Windows.Forms.Panel, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-  </data>
-  <data name="&gt;&gt;panel2.Parent" xml:space="preserve">
-    <value>panel1</value>
-  </data>
-  <data name="&gt;&gt;panel2.ZOrder" xml:space="preserve">
-    <value>0</value>
   </data>
   <data name="statusLabel.Dock" type="System.Windows.Forms.DockStyle, System.Windows.Forms">
     <value>Left</value>
@@ -276,38 +363,1465 @@
   <data name="&gt;&gt;statusDot.ZOrder" xml:space="preserve">
     <value>2</value>
   </data>
-  <data name="panel1.Dock" type="System.Windows.Forms.DockStyle, System.Windows.Forms">
-    <value>Bottom</value>
-  </data>
-  <data name="panel1.Location" type="System.Drawing.Point, System.Drawing">
-    <value>4, 514</value>
-  </data>
-  <data name="panel1.Padding" type="System.Windows.Forms.Padding, System.Windows.Forms">
-    <value>4, 4, 4, 4</value>
-  </data>
-  <data name="panel1.Size" type="System.Drawing.Size, System.Drawing">
-    <value>791, 42</value>
-  </data>
-  <data name="panel1.TabIndex" type="System.Int32, mscorlib">
-    <value>1</value>
-  </data>
-  <data name="&gt;&gt;panel1.Name" xml:space="preserve">
-    <value>panel1</value>
-  </data>
-  <data name="&gt;&gt;panel1.Type" xml:space="preserve">
-    <value>System.Windows.Forms.Panel, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-  </data>
-  <data name="&gt;&gt;panel1.Parent" xml:space="preserve">
-    <value>$this</value>
-  </data>
-  <data name="&gt;&gt;panel1.ZOrder" xml:space="preserve">
-    <value>1</value>
-  </data>
   <data name="sidebar.Alignment" type="System.Windows.Forms.TabAlignment, System.Windows.Forms">
     <value>Left</value>
   </data>
+  <data name="&gt;&gt;migrationAlertPanel.Name" xml:space="preserve">
+    <value>migrationAlertPanel</value>
+  </data>
+  <data name="&gt;&gt;migrationAlertPanel.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Panel, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;migrationAlertPanel.Parent" xml:space="preserve">
+    <value>discordTab</value>
+  </data>
+  <data name="&gt;&gt;migrationAlertPanel.ZOrder" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <data name="&gt;&gt;discordInstallationGroup.Name" xml:space="preserve">
+    <value>discordInstallationGroup</value>
+  </data>
+  <data name="&gt;&gt;discordInstallationGroup.Type" xml:space="preserve">
+    <value>Droute.Ui.DrGroupBox, Droute.Ui, Version=3.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;discordInstallationGroup.Parent" xml:space="preserve">
+    <value>discordTab</value>
+  </data>
+  <data name="&gt;&gt;discordInstallationGroup.ZOrder" xml:space="preserve">
+    <value>1</value>
+  </data>
+  <data name="discordTab.Image" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+    <value>
+        iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAABGdBTUEAALGPC/xhBQAAAAlwSFlzAAAO
+        vAAADrwBlbxySQAAABh0RVh0U29mdHdhcmUAUGFpbnQuTkVUIDUuMS45bG7aPgAAAkxJREFUWEfFlk2I
+        TlEYxyf5XiglFpiFWBnsLMTK52pSYmVhfJSVhY0tkSIWFqaJFVmx8ZUiyoyUMpQs2MxK2TBGNmiYn/71
+        3On433Pf+y7m3vnXv96e8zvPed5zz3nu7QF6ZtOlQNsuBdp2KdDBq4CVmbhbnOzxrEuBxPOALcBZYAT4
+        AbwG5mbYwhobDVZzNFc5KueUAsBC4ATwBpiirJvAEHAXeAI8jt+K3XA4cqgo5VTu2gIueoYZ1AVfzxff
+        DPz2WTMo5dYalQU89BkN6FFVATucbFC7cgXcc6pBaaf/K2AD8MupBqWzsCkt4IwTLehcUYCahO58nb50
+        uUtixNbprZqdClhfk/gzsA9YBvRF06mSnu3GYPcCnxxIpMfQpwIO+YipP702wGLgnUPAB2CJsXsqummh
+        w4KuejTRR2CBJZVPOwicz3B6vO8dTDQo6LlHE6mHz8kkPukgcCrDya8cTDQsYMyjib4DazJJ7zgYZ8O5
+        1cC4g4nGBE141KTFFiVJDwJ/HIpnPZBw84FbDpkmBOaSuXTorsS/nPTBRH+B+8HqmtVpUgXMpqZUQKce
+        0LR+qoBvHk2kW/Cs5i5XSXOe1nTZcRVwtMNJfRGvzu3Apfgm7HRodWtU9OWYsxt46VDoK3CkOLHrgNtO
+        JBoMTj2hF9gG7FcnCx+ImMaKvnHNkyTSWmvFFQUU3hkfmr7lxzJ3vM7HLYdyKrfWmOZ8UuGtwPXYplyD
+        6dYP4s2o3VBOH68soPAKYGkm3q01d3kmPu1SoG2XAm27FGjb/wBYYBu5SsbHmgAAAABJRU5ErkJggg==
+</value>
+  </data>
+  <data name="discordTab.Location" type="System.Drawing.Point, System.Drawing">
+    <value>164, 4</value>
+  </data>
+  <data name="discordTab.Padding" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>6, 6, 6, 6</value>
+  </data>
+  <data name="discordTab.Size" type="System.Drawing.Size, System.Drawing">
+    <value>623, 633</value>
+  </data>
+  <data name="discordTab.TabIndex" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="discordTab.Text" xml:space="preserve">
+    <value>Discord</value>
+  </data>
+  <data name="&gt;&gt;discordTab.Name" xml:space="preserve">
+    <value>discordTab</value>
+  </data>
+  <data name="&gt;&gt;discordTab.Type" xml:space="preserve">
+    <value>Droute.Ui.DrTabPage, Droute.Ui, Version=3.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;discordTab.Parent" xml:space="preserve">
+    <value>sidebar</value>
+  </data>
+  <data name="&gt;&gt;discordTab.ZOrder" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <data name="&gt;&gt;applyProxySettings.Name" xml:space="preserve">
+    <value>applyProxySettings</value>
+  </data>
+  <data name="&gt;&gt;applyProxySettings.Type" xml:space="preserve">
+    <value>Droute.Ui.DrButton, Droute.Ui, Version=3.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;applyProxySettings.Parent" xml:space="preserve">
+    <value>proxyTab</value>
+  </data>
+  <data name="&gt;&gt;applyProxySettings.ZOrder" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <data name="&gt;&gt;proxyGroup.Name" xml:space="preserve">
+    <value>proxyGroup</value>
+  </data>
+  <data name="&gt;&gt;proxyGroup.Type" xml:space="preserve">
+    <value>Droute.Ui.DrGroupBox, Droute.Ui, Version=3.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;proxyGroup.Parent" xml:space="preserve">
+    <value>proxyTab</value>
+  </data>
+  <data name="&gt;&gt;proxyGroup.ZOrder" xml:space="preserve">
+    <value>1</value>
+  </data>
+  <data name="proxyTab.Image" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+    <value>
+        iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAABGdBTUEAALGPC/xhBQAAAAlwSFlzAAAO
+        vAAADrwBlbxySQAAABh0RVh0U29mdHdhcmUAUGFpbnQuTkVUIDUuMS45bG7aPgAAAtxJREFUWEfNl7tq
+        VkEQxyMiiqKIYGMQEe3ES6eFD6C1rckDqGilglYKdj6BN0xhZ+MLKFhrUEgTiArexWsaETX+5Bdmwn77
+        nc8cvxCPAwOzc/nPnN3ZPbsjwEhLHgXGgZvAY+ATMBesrG4ifPSt4xu5T9HAe4EbwBf66VdwTfoas68B
+        r3UB64HLwM8AfQt8DXkGOAq8DFZWJ+nzJmRjxRCrxv9jAbuAyQD5ABwHTsb4ObATWFEUoKxOm6SvMcZK
+        DwOzztNYwP74WulOrOcqYDp0h8JvQ1GAsjptkr7GGCuGJOaBOl+d3Cpz+i4V+lOhu1XomgqQ9ZGMSZ1Y
+        ktg9M1Emd52cqqSrUfFG4FHodhf+64oClFO/J3yNMVYMsZLMsdATZQE2SwY+KwJSfgocBLYGwGbgVbCy
+        Om36PKliU84PMVdPAW4XO/Y9sA3YBBwD7gE/ChDpG/A6uv57sLI6bSUZK4ZYYoptDnO5vRcKcM9Kp4sZ
+        Sb4ftmvA7dgddvvn4hxQVqdNH30lY2u8M2Ez53wBduos8C6msnR2De1e13l16FYCa4Ht0VSysjpt+qyJ
+        GG1ilJjmMJc5R1V4dEpXGqq16aS7DTYTZhMq13ZjpLJxk80ljTvw/JaONDgeDtv1BtugbZhsjCRGbTOX
+        NOFgKhppR4Njzs6FBtugbZh8MWLFqG3mMueUA9fCtXILCeTXyK7n2QA5F+O06bclOl9WrmPPR6xNV8ea
+        y5yzFuDv1O3ifs4vkl9EcZJd7ri0m9jtJCvXscZIYtSx5jLn3H9RQOdL0KYJbajattQmdAbmm7Dzbdjl
+        QTTmYLGj2LUyicerurZHsY3W6iiW82dkw9TVLvvPSP6Xv2PviX2/Y7nTC4nc5krmdSv9B23Dxa5kDwZd
+        yeROL6XJy3ktF7snX5082SpzOWyaE0M8TIwZ6mGSvJSnWc7g0E+zkjt7nNbseo4Vz/OPxfNcWZ22v3qe
+        /wZacLKtLEtyUQAAAABJRU5ErkJggg==
+</value>
+  </data>
+  <data name="proxyTab.Location" type="System.Drawing.Point, System.Drawing">
+    <value>164, 4</value>
+  </data>
+  <data name="proxyTab.Padding" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>6, 6, 6, 6</value>
+  </data>
+  <data name="proxyTab.Size" type="System.Drawing.Size, System.Drawing">
+    <value>623, 633</value>
+  </data>
+  <data name="proxyTab.TabIndex" type="System.Int32, mscorlib">
+    <value>1</value>
+  </data>
+  <data name="proxyTab.Text" xml:space="preserve">
+    <value>Proxy</value>
+  </data>
+  <data name="&gt;&gt;proxyTab.Name" xml:space="preserve">
+    <value>proxyTab</value>
+  </data>
+  <data name="&gt;&gt;proxyTab.Type" xml:space="preserve">
+    <value>Droute.Ui.DrTabPage, Droute.Ui, Version=3.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;proxyTab.Parent" xml:space="preserve">
+    <value>sidebar</value>
+  </data>
+  <data name="&gt;&gt;proxyTab.ZOrder" xml:space="preserve">
+    <value>1</value>
+  </data>
+  <data name="integrationAlertPanel.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Left, Right</value>
+  </data>
+  <data name="pictureBox3.Image" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+    <value>
+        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
+        Szo2gG06Vho+2jCDstosXexXBFl2EXrMWped26bBrLwnds35j71vzn/ona/0x94bBShuxTYdKw0fbTwb
+        dj9e3YbPhrELmJKubhrfYvgxG+QLAtdw38u/zn/o/Xap0Gz35Pxtb+9FMirGNh0rrSba2Bau/bL90Sx8
+        d3TJ4STMOu/wY9a67Lzuc6/ay2i9LDBvMvyXQDwQ23S0W0O0sW3MoPxkU3RmuObXiRbfRr9+Idbicl33
+        ksScv+sdtBSWd/FJ+bOAj3T1mLxt+2z4PvzAce0vzFh0NkQrZPYdR24b67Lz2h/N3pb3w7Zp1mue/9A7
+        bSkqb/ddby+FMjqCzvZ29xlt7ArXvnF6lLHobOj63p2l0cesddl57Y+np+X9sE0ui86TpYLy7u7034uO
+        obN9peG/sWW/9tkaia4TqKnouqGvp3XZud3VXrWXWyY9pOi8MnxqiDWJts5rYyY4hi/trgaj6Wl/GHt2
+        7DaizXY27iOO3DXW5Of1cDR9Wt4P2+D8Xe/7liJyHTUZYTWaTJbddbSxDzLOoFyu50y911zQ2c4UY9a6
+        7LzuYinJGh3sN3lqayWsxDYd7e4q2tgnmWZQsm0Mv4qIs51XRh+z1mXntT+evynvh01y6wbx67n1Yhkd
+        JVp366bcVbSxTzJc+yaC7Q9PQ3c835Wos51XRh+z2ddlp3aLy7/O/9h73FI0bsLwy1+wJrbpaHcX0ca+
+        GYznr8rfO4yj6elgFPsM7/sSebazMfqYTbsumwvL+2ETbKCD/WbF7WhjMJkelDc4tx9t1EDIGZTR9LSJ
+        1bNuk7SK6LOdjdHHbMZ12fzJTS8l2WAH+01a4oRldLavcIvRRi2EuvYKzhuJPtu5MMGYzbQum4WTzSY4
+        Ted5S6G4acOPSayJzvZ2y88pIl2/9s0azsPh7KWCczUZZjuvLH/3aGRYl82Vbmyv2g13sN+mPT2xTH80
+        f9tyk6d309FGjXRyV4NmL87x/E1/NP+i/H3wKZez2mlmyaKPWWvyU7uRvTG31MG+Wkdoog3bdKxww9FG
+        jXRpBsXs5v0ZjKfflp9jaIOPWWvyU3tS3g/3ZYsd7DcZfo9drEHIJpPNGP6bWtUzKM3MpmJzbUKt4b27
+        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
+</value>
+  </data>
+  <data name="pictureBox3.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="pictureBox3.Location" type="System.Drawing.Point, System.Drawing">
+    <value>9, -1</value>
+  </data>
+  <data name="pictureBox3.Size" type="System.Drawing.Size, System.Drawing">
+    <value>102, 100</value>
+  </data>
+  <data name="pictureBox3.SizeMode" type="System.Windows.Forms.PictureBoxSizeMode, System.Windows.Forms">
+    <value>Zoom</value>
+  </data>
+  <data name="pictureBox3.TabIndex" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="&gt;&gt;pictureBox3.Name" xml:space="preserve">
+    <value>pictureBox3</value>
+  </data>
+  <data name="&gt;&gt;pictureBox3.Type" xml:space="preserve">
+    <value>System.Windows.Forms.PictureBox, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;pictureBox3.Parent" xml:space="preserve">
+    <value>integrationAlertPanel</value>
+  </data>
+  <data name="&gt;&gt;pictureBox3.ZOrder" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <data name="integrationAlertTitle.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Segoe UI, 9pt, style=Bold</value>
+  </data>
+  <data name="integrationAlertTitle.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="integrationAlertTitle.Location" type="System.Drawing.Point, System.Drawing">
+    <value>122, 8</value>
+  </data>
+  <data name="integrationAlertTitle.Size" type="System.Drawing.Size, System.Drawing">
+    <value>470, 21</value>
+  </data>
+  <data name="integrationAlertTitle.TabIndex" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="integrationAlertTitle.Text" xml:space="preserve">
+    <value>Discord shortcuts</value>
+  </data>
+  <data name="&gt;&gt;integrationAlertTitle.Name" xml:space="preserve">
+    <value>integrationAlertTitle</value>
+  </data>
+  <data name="&gt;&gt;integrationAlertTitle.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;integrationAlertTitle.Parent" xml:space="preserve">
+    <value>integrationAlertPanel</value>
+  </data>
+  <data name="&gt;&gt;integrationAlertTitle.ZOrder" xml:space="preserve">
+    <value>1</value>
+  </data>
+  <data name="integrationAlertDescription.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="integrationAlertDescription.Location" type="System.Drawing.Point, System.Drawing">
+    <value>122, 30</value>
+  </data>
+  <data name="integrationAlertDescription.Size" type="System.Drawing.Size, System.Drawing">
+    <value>470, 58</value>
+  </data>
+  <data name="integrationAlertDescription.TabIndex" type="System.Int32, mscorlib">
+    <value>1</value>
+  </data>
+  <data name="integrationAlertDescription.Text" xml:space="preserve">
+    <value>Patched shortcuts launch Discord through Droute. Their original settings are restored when Droute is uninstalled.</value>
+  </data>
+  <data name="&gt;&gt;integrationAlertDescription.Name" xml:space="preserve">
+    <value>integrationAlertDescription</value>
+  </data>
+  <data name="&gt;&gt;integrationAlertDescription.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;integrationAlertDescription.Parent" xml:space="preserve">
+    <value>integrationAlertPanel</value>
+  </data>
+  <data name="&gt;&gt;integrationAlertDescription.ZOrder" xml:space="preserve">
+    <value>2</value>
+  </data>
+<data name="linkLabel1.Location" type="System.Drawing.Point, System.Drawing">
+    <value>122, 70</value>
+  </data>
+<data name="linkLabel1.TabIndex" type="System.Int32, mscorlib">
+    <value>2</value>
+  </data>
+<data name="&gt;&gt;linkLabel1.Name" xml:space="preserve">
+    <value>linkLabel1</value>
+  </data>
+<data name="&gt;&gt;linkLabel1.Parent" xml:space="preserve">
+    <value>integrationAlertPanel</value>
+  </data>
+<data name="integrationAlertPanel.Location" type="System.Drawing.Point, System.Drawing">
+    <value>9, 207</value>
+  </data>
+  <data name="integrationAlertPanel.Size" type="System.Drawing.Size, System.Drawing">
+    <value>611, 100</value>
+  </data>
+  <data name="integrationAlertPanel.TabIndex" type="System.Int32, mscorlib">
+    <value>2</value>
+  </data>
+  <data name="&gt;&gt;integrationAlertPanel.Name" xml:space="preserve">
+    <value>integrationAlertPanel</value>
+  </data>
+  <data name="&gt;&gt;integrationAlertPanel.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Panel, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;integrationAlertPanel.Parent" xml:space="preserve">
+    <value>integrationTab</value>
+  </data>
+  <data name="&gt;&gt;integrationAlertPanel.ZOrder" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <data name="integrationGroup.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Left, Right</value>
+  </data>
+  <data name="&gt;&gt;replaceDiscordShortcuts.Name" xml:space="preserve">
+    <value>replaceDiscordShortcuts</value>
+  </data>
+  <data name="&gt;&gt;replaceDiscordShortcuts.Type" xml:space="preserve">
+    <value>Droute.Ui.DrRadioButton, Droute.Ui, Version=3.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;replaceDiscordShortcuts.Parent" xml:space="preserve">
+    <value>integrationGroup</value>
+  </data>
+  <data name="&gt;&gt;replaceDiscordShortcuts.ZOrder" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <data name="&gt;&gt;label10.Name" xml:space="preserve">
+    <value>label10</value>
+  </data>
+  <data name="&gt;&gt;label10.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;label10.Parent" xml:space="preserve">
+    <value>integrationGroup</value>
+  </data>
+  <data name="&gt;&gt;label10.ZOrder" xml:space="preserve">
+    <value>1</value>
+  </data>
+  <data name="&gt;&gt;launchDrunOnStartup.Name" xml:space="preserve">
+    <value>launchDrunOnStartup</value>
+  </data>
+  <data name="&gt;&gt;launchDrunOnStartup.Type" xml:space="preserve">
+    <value>Droute.Ui.DrCheckBox, Droute.Ui, Version=3.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;launchDrunOnStartup.Parent" xml:space="preserve">
+    <value>integrationGroup</value>
+  </data>
+  <data name="&gt;&gt;launchDrunOnStartup.ZOrder" xml:space="preserve">
+    <value>2</value>
+  </data>
+  <data name="&gt;&gt;label9.Name" xml:space="preserve">
+    <value>label9</value>
+  </data>
+  <data name="&gt;&gt;label9.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;label9.Parent" xml:space="preserve">
+    <value>integrationGroup</value>
+  </data>
+  <data name="&gt;&gt;label9.ZOrder" xml:space="preserve">
+    <value>3</value>
+  </data>
+  <data name="&gt;&gt;createShortcuts.Name" xml:space="preserve">
+    <value>createShortcuts</value>
+  </data>
+  <data name="&gt;&gt;createShortcuts.Type" xml:space="preserve">
+    <value>Droute.Ui.DrRadioButton, Droute.Ui, Version=3.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;createShortcuts.Parent" xml:space="preserve">
+    <value>integrationGroup</value>
+  </data>
+  <data name="&gt;&gt;createShortcuts.ZOrder" xml:space="preserve">
+    <value>4</value>
+  </data>
+  <data name="integrationGroup.Location" type="System.Drawing.Point, System.Drawing">
+    <value>9, 9</value>
+  </data>
+  <data name="integrationGroup.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>3, 3, 3, 8</value>
+  </data>
+  <data name="integrationGroup.Padding" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>8, 8, 8, 8</value>
+  </data>
+  <data name="integrationGroup.Size" type="System.Drawing.Size, System.Drawing">
+    <value>611, 187</value>
+  </data>
+  <data name="integrationGroup.TabIndex" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="integrationGroup.Text" xml:space="preserve">
+    <value>Droute Launcher</value>
+  </data>
+  <data name="&gt;&gt;integrationGroup.Name" xml:space="preserve">
+    <value>integrationGroup</value>
+  </data>
+  <data name="&gt;&gt;integrationGroup.Type" xml:space="preserve">
+    <value>Droute.Ui.DrGroupBox, Droute.Ui, Version=3.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;integrationGroup.Parent" xml:space="preserve">
+    <value>integrationTab</value>
+  </data>
+  <data name="&gt;&gt;integrationGroup.ZOrder" xml:space="preserve">
+    <value>1</value>
+  </data>
+  <data name="integrationTab.Image" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+    <value>
+        iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAABGdBTUEAALGPC/xhBQAAAAlwSFlzAAAO
+        vAAADrwBlbxySQAAABh0RVh0U29mdHdhcmUAUGFpbnQuTkVUIDUuMS45bG7aPgAAAo5JREFUWEetl7uP
+        TVEYxacY8YpWNCTEo/Kq/AmIghYFMwmV0HhWKhF/gUKi0UgUVMxICKKhZxKJxJsYo/JoRn6y5Duys87e
+        +55z713J2rl3ztrf+u759v727AlgYsxcAhwGZoF54A+wADwEpoFlqd4nj8rNwGPqeA5sa+Z4gFGooG/c
+        rYDPTRIeZFhuB965ywA8Uzk80DAsmb8HLgAHgHPAWxcAUx6sL0vmL4FNptV3L9EDD9iHNfMNGb141rQL
+        LujKncA3CybUzMX9pl90QVfuAe7FlvsUwV4A6zPalOctgXkXDMOVwL4O5hszJZtx0SDuAi4CN4HbwFXg
+        ILA8o02p5PSGHIdcWOI64Fa01Ry0uo9m5tXMVb5JF+eojvXaZxegt+PmWpgOJfxvm7qZU+Zetxp+JWtB
+        uyFnroa0tfFwwy7m34HrwBXgqT37AawG1nYxryUg81zrVC23ACuApaE9BXyJo/dYrJdczVvmpQRq5gp+
+        HPga+/9EzNEZr+2o5Eq//P8RXEugZK6geq1rgJ/27AlwOcqi8jiK5p6AXk/JvGmvaia/XVBB1TxNIHdS
+        CTL3DnfJRQVo67Zq7tQwCTzy2QXzhloHH3xCQM1KTUvrxee1qEGt1NHlYFkFHAGuAXeAG9GI1K5dW6SG
+        GTPX3letW+KESm5vbEd/1osatH9TnHaRUQtyLrQfo3x3gd0Z7UBqWLQE9MtawmBqnkL/nOzI6AdSgy4N
+        KU66KFjq7SpZdavVqEE3lhSvoumkQm3TsZuLGqY8aiShN6FynCkcSiObNwmoj+uS0AdjMRebDwqm61IX
+        DGyvfZh+UVBdHGvQwaMLaCvQsPQ/qBy6Qmth6mRTW9UWux9Xbl29fc5I/AvEXmcrK2tuDAAAAABJRU5E
+        rkJggg==
+</value>
+  </data>
+  <data name="integrationTab.Location" type="System.Drawing.Point, System.Drawing">
+    <value>164, 4</value>
+  </data>
+  <data name="integrationTab.Padding" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>6, 6, 6, 6</value>
+  </data>
+  <data name="integrationTab.Size" type="System.Drawing.Size, System.Drawing">
+    <value>623, 633</value>
+  </data>
+  <data name="integrationTab.TabIndex" type="System.Int32, mscorlib">
+    <value>2</value>
+  </data>
+  <data name="integrationTab.Text" xml:space="preserve">
+    <value>Integration</value>
+  </data>
+  <data name="&gt;&gt;integrationTab.Name" xml:space="preserve">
+    <value>integrationTab</value>
+  </data>
+  <data name="&gt;&gt;integrationTab.Type" xml:space="preserve">
+    <value>Droute.Ui.DrTabPage, Droute.Ui, Version=3.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;integrationTab.Parent" xml:space="preserve">
+    <value>sidebar</value>
+  </data>
+  <data name="&gt;&gt;integrationTab.ZOrder" xml:space="preserve">
+    <value>2</value>
+  </data>
+  <data name="&gt;&gt;aboutDescription.Name" xml:space="preserve">
+    <value>aboutDescription</value>
+  </data>
+  <data name="&gt;&gt;aboutDescription.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;aboutDescription.Parent" xml:space="preserve">
+    <value>aboutTab</value>
+  </data>
+  <data name="&gt;&gt;aboutDescription.ZOrder" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <data name="&gt;&gt;projectButton.Name" xml:space="preserve">
+    <value>projectButton</value>
+  </data>
+  <data name="&gt;&gt;projectButton.Type" xml:space="preserve">
+    <value>Droute.Ui.DrButton, Droute.Ui, Version=3.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;projectButton.Parent" xml:space="preserve">
+    <value>aboutTab</value>
+  </data>
+  <data name="&gt;&gt;projectButton.ZOrder" xml:space="preserve">
+    <value>1</value>
+  </data>
+  <data name="&gt;&gt;releasesButton.Name" xml:space="preserve">
+    <value>releasesButton</value>
+  </data>
+  <data name="&gt;&gt;releasesButton.Type" xml:space="preserve">
+    <value>Droute.Ui.DrButton, Droute.Ui, Version=3.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;releasesButton.Parent" xml:space="preserve">
+    <value>aboutTab</value>
+  </data>
+  <data name="&gt;&gt;releasesButton.ZOrder" xml:space="preserve">
+    <value>2</value>
+  </data>
+  <data name="&gt;&gt;licenseButton.Name" xml:space="preserve">
+    <value>licenseButton</value>
+  </data>
+  <data name="&gt;&gt;licenseButton.Type" xml:space="preserve">
+    <value>Droute.Ui.DrButton, Droute.Ui, Version=3.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;licenseButton.Parent" xml:space="preserve">
+    <value>aboutTab</value>
+  </data>
+  <data name="&gt;&gt;licenseButton.ZOrder" xml:space="preserve">
+    <value>3</value>
+  </data>
+  <data name="&gt;&gt;aboutVersion.Name" xml:space="preserve">
+    <value>aboutVersion</value>
+  </data>
+  <data name="&gt;&gt;aboutVersion.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;aboutVersion.Parent" xml:space="preserve">
+    <value>aboutTab</value>
+  </data>
+  <data name="&gt;&gt;aboutVersion.ZOrder" xml:space="preserve">
+    <value>4</value>
+  </data>
+  <data name="&gt;&gt;aboutTitle.Name" xml:space="preserve">
+    <value>aboutTitle</value>
+  </data>
+  <data name="&gt;&gt;aboutTitle.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;aboutTitle.Parent" xml:space="preserve">
+    <value>aboutTab</value>
+  </data>
+  <data name="&gt;&gt;aboutTitle.ZOrder" xml:space="preserve">
+    <value>5</value>
+  </data>
+  <data name="&gt;&gt;pictureBox1.Name" xml:space="preserve">
+    <value>pictureBox1</value>
+  </data>
+  <data name="&gt;&gt;pictureBox1.Type" xml:space="preserve">
+    <value>System.Windows.Forms.PictureBox, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;pictureBox1.Parent" xml:space="preserve">
+    <value>aboutTab</value>
+  </data>
+  <data name="&gt;&gt;pictureBox1.ZOrder" xml:space="preserve">
+    <value>6</value>
+  </data>
+  <data name="&gt;&gt;panel3.Name" xml:space="preserve">
+    <value>panel3</value>
+  </data>
+  <data name="&gt;&gt;panel3.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Panel, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;panel3.Parent" xml:space="preserve">
+    <value>aboutTab</value>
+  </data>
+  <data name="&gt;&gt;panel3.ZOrder" xml:space="preserve">
+    <value>7</value>
+  </data>
+  <data name="aboutTab.Image" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+    <value>
+        iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAABGdBTUEAALGPC/xhBQAAAAlwSFlzAAAO
+        vAAADrwBlbxySQAAABh0RVh0U29mdHdhcmUAUGFpbnQuTkVUIDUuMS45bG7aPgAAAqxJREFUWEe1l8uu
+        TUEQhk9ichBM3CaMiMvQCxjiBXCYCgnmYoQnwBBz1wc4hHdgcFwSJIQpObzAJ99O907tWr3W3mdvp5I/
+        Wav6r+pa3dVVvZaApSnYClwEXgF/mC7rwEvgQrHN/ibQUSSsAO/zDCWQz8Dbgi89wWl7vuF3agB7gBfJ
+        2TfgLnAKOABsA7YU+KzuNHCvcKM8Lz7zPM0AjgOfgvEP4Cqws8Htwy7gGvAz+PlYfE9ws6GEaPQY2JuN
+        NoB9wJPgz4+ZCCKSXaL45bcaDufF7eDXlRhvRyTFPf+fk1fcCf7NiZG+DpqpVVz2bNzCckk64XMeb+Fp
+        mOecOpWe1XrU3KNZ9nwH8CY4e110mZdhTtQcW3NulRaMKmZ7NmrhcrCpcqnBa+F6sFlRYdVSPLuzHrWb
+        wUmVGw1eCx7R78VmVUWtYBaZTO7DUeB3mPwXcKTB68P9YrfuSxUrXCYO4QTwsMDnPD6EM3VSXxRXwVKa
+        iZuFg8DfGICNxXqeiZuF7cDXGIAdzaaSiUM4XBJYHGqMD8G53i0awKNiqzxojA+hE4D9fKNbEEv3uLTO
+        iM4WzJOEz0IAltg8PoROEirW9EwcwiIBTBxD73CKN5lMHMIiAUwUonlKsYgB+JzH+9ApxbEZeY3KBn2Y
+        Nwk7zSi3Y1tmNmrhSnBkd8zjLexP7Xi5DsQLiXe4bNiHkwVZ34d4ITmrLg66jFW8w2XjRRGvZOOciQQv
+        il4YNyOIOPkHYHcdy0SvzOZBFbdj1pxowT2Py67vY5GTDYRBxJUwaTwdHp/M7YNcsz3+Y/jlE5OLbFjh
+        dsScUDy7FhCrmKXUel5/zXxW55ices6ruOfjZZ8lgAqvzh6XLNZxG5gdTdhYRrU9ibajbO9DR9GAdcK/
+        5NVQtodEjlxtpv4v/AMhHgQguFDm8QAAAABJRU5ErkJggg==
+</value>
+  </data>
+  <data name="aboutTab.Location" type="System.Drawing.Point, System.Drawing">
+    <value>164, 4</value>
+  </data>
+  <data name="aboutTab.Padding" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>6, 6, 6, 6</value>
+  </data>
+  <data name="aboutTab.Size" type="System.Drawing.Size, System.Drawing">
+    <value>623, 633</value>
+  </data>
+  <data name="aboutTab.TabIndex" type="System.Int32, mscorlib">
+    <value>3</value>
+  </data>
+  <data name="aboutTab.Text" xml:space="preserve">
+    <value>About</value>
+  </data>
+  <data name="&gt;&gt;aboutTab.Name" xml:space="preserve">
+    <value>aboutTab</value>
+  </data>
+  <data name="&gt;&gt;aboutTab.Type" xml:space="preserve">
+    <value>Droute.Ui.DrTabPage, Droute.Ui, Version=3.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;aboutTab.Parent" xml:space="preserve">
+    <value>sidebar</value>
+  </data>
+  <data name="&gt;&gt;aboutTab.ZOrder" xml:space="preserve">
+    <value>3</value>
+  </data>
+  <data name="sidebar.Dock" type="System.Windows.Forms.DockStyle, System.Windows.Forms">
+    <value>Fill</value>
+  </data>
+  <data name="sidebar.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Segoe UI Semibold, 9.75pt, style=Bold</value>
+  </data>
+  <data name="sidebar.ItemSize" type="System.Drawing.Size, System.Drawing">
+    <value>42, 160</value>
+  </data>
+  <data name="sidebar.Location" type="System.Drawing.Point, System.Drawing">
+    <value>4, 4</value>
+  </data>
+  <data name="sidebar.Size" type="System.Drawing.Size, System.Drawing">
+    <value>791, 641</value>
+  </data>
+  <data name="sidebar.TabIndex" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="&gt;&gt;sidebar.Name" xml:space="preserve">
+    <value>sidebar</value>
+  </data>
+  <data name="&gt;&gt;sidebar.Type" xml:space="preserve">
+    <value>Droute.Ui.DrTabControl, Droute.Ui, Version=3.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;sidebar.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;sidebar.ZOrder" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <data name="migrationAlertPanel.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Left, Right</value>
+  </data>
+  <data name="&gt;&gt;pictureBox2.Name" xml:space="preserve">
+    <value>pictureBox2</value>
+  </data>
+  <data name="&gt;&gt;pictureBox2.Type" xml:space="preserve">
+    <value>System.Windows.Forms.PictureBox, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;pictureBox2.Parent" xml:space="preserve">
+    <value>migrationAlertPanel</value>
+  </data>
+  <data name="&gt;&gt;pictureBox2.ZOrder" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <data name="&gt;&gt;migrationTitle.Name" xml:space="preserve">
+    <value>migrationTitle</value>
+  </data>
+  <data name="&gt;&gt;migrationTitle.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;migrationTitle.Parent" xml:space="preserve">
+    <value>migrationAlertPanel</value>
+  </data>
+  <data name="&gt;&gt;migrationTitle.ZOrder" xml:space="preserve">
+    <value>1</value>
+  </data>
+  <data name="&gt;&gt;migrationDescription.Name" xml:space="preserve">
+    <value>migrationDescription</value>
+  </data>
+  <data name="&gt;&gt;migrationDescription.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;migrationDescription.Parent" xml:space="preserve">
+    <value>migrationAlertPanel</value>
+  </data>
+  <data name="&gt;&gt;migrationDescription.ZOrder" xml:space="preserve">
+    <value>2</value>
+  </data>
+  <data name="&gt;&gt;migrationLink.Name" xml:space="preserve">
+    <value>migrationLink</value>
+  </data>
+  <data name="&gt;&gt;migrationLink.Type" xml:space="preserve">
+    <value>System.Windows.Forms.LinkLabel, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;migrationLink.Parent" xml:space="preserve">
+    <value>migrationAlertPanel</value>
+  </data>
+  <data name="&gt;&gt;migrationLink.ZOrder" xml:space="preserve">
+    <value>3</value>
+  </data>
+  <data name="migrationAlertPanel.Location" type="System.Drawing.Point, System.Drawing">
+    <value>9, 442</value>
+  </data>
+  <data name="migrationAlertPanel.Size" type="System.Drawing.Size, System.Drawing">
+    <value>608, 100</value>
+  </data>
+  <data name="migrationAlertPanel.TabIndex" type="System.Int32, mscorlib">
+    <value>1</value>
+  </data>
+  <data name="&gt;&gt;migrationAlertPanel.Name" xml:space="preserve">
+    <value>migrationAlertPanel</value>
+  </data>
+  <data name="&gt;&gt;migrationAlertPanel.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Panel, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;migrationAlertPanel.Parent" xml:space="preserve">
+    <value>discordTab</value>
+  </data>
+  <data name="&gt;&gt;migrationAlertPanel.ZOrder" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <data name="pictureBox2.Image" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+    <value>
+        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
+        Szo2gG06Vho+2jCDstosXexXBFl2EXrMWped26bBrLwnds35j71vzn/ona/0x94bBShuxTYdKw0fbTwb
+        dj9e3YbPhrELmJKubhrfYvgxG+QLAtdw38u/zn/o/Xap0Gz35Pxtb+9FMirGNh0rrSba2Bau/bL90Sx8
+        d3TJ4STMOu/wY9a67Lzuc6/ay2i9LDBvMvyXQDwQ23S0W0O0sW3MoPxkU3RmuObXiRbfRr9+Idbicl33
+        ksScv+sdtBSWd/FJ+bOAj3T1mLxt+2z4PvzAce0vzFh0NkQrZPYdR24b67Lz2h/N3pb3w7Zp1mue/9A7
+        bSkqb/ddby+FMjqCzvZ29xlt7ArXvnF6lLHobOj63p2l0cesddl57Y+np+X9sE0ui86TpYLy7u7034uO
+        obN9peG/sWW/9tkaia4TqKnouqGvp3XZud3VXrWXWyY9pOi8MnxqiDWJts5rYyY4hi/trgaj6Wl/GHt2
+        7DaizXY27iOO3DXW5Of1cDR9Wt4P2+D8Xe/7liJyHTUZYTWaTJbddbSxDzLOoFyu50y911zQ2c4UY9a6
+        7LzuYinJGh3sN3lqayWsxDYd7e4q2tgnmWZQsm0Mv4qIs51XRh+z1mXntT+evynvh01y6wbx67n1Yhkd
+        JVp366bcVbSxTzJc+yaC7Q9PQ3c835Wos51XRh+z2ddlp3aLy7/O/9h73FI0bsLwy1+wJrbpaHcX0ca+
+        GYznr8rfO4yj6elgFPsM7/sSebazMfqYTbsumwvL+2ETbKCD/WbF7WhjMJkelDc4tx9t1EDIGZTR9LSJ
+        1bNuk7SK6LOdjdHHbMZ12fzJTS8l2WAH+01a4oRldLavcIvRRi2EuvYKzhuJPtu5MMGYzbQum4WTzSY4
+        Ted5S6G4acOPSayJzvZ2y88pIl2/9s0azsPh7KWCczUZZjuvLH/3aGRYl82Vbmyv2g13sN+mPT2xTH80
+        f9tyk6d309FGjXRyV4NmL87x/E1/NP+i/H3wKZez2mlmyaKPWWvyU7uRvTG31MG+Wkdoog3bdKxww9FG
+        jXRpBsXs5v0ZjKfflp9jaIOPWWvyU3tS3g/3ZYsd7DcZfo9drEHIJpPNGP6bWtUzKM3MpmJzbUKt4b27
+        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
+</value>
+  </data>
+  <data name="pictureBox2.Location" type="System.Drawing.Point, System.Drawing">
+    <value>9, -1</value>
+  </data>
+  <data name="pictureBox2.Size" type="System.Drawing.Size, System.Drawing">
+    <value>102, 100</value>
+  </data>
+  <data name="pictureBox2.SizeMode" type="System.Windows.Forms.PictureBoxSizeMode, System.Windows.Forms">
+    <value>Zoom</value>
+  </data>
+  <data name="pictureBox2.TabIndex" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="&gt;&gt;pictureBox2.Name" xml:space="preserve">
+    <value>pictureBox2</value>
+  </data>
+  <data name="&gt;&gt;pictureBox2.Type" xml:space="preserve">
+    <value>System.Windows.Forms.PictureBox, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;pictureBox2.Parent" xml:space="preserve">
+    <value>migrationAlertPanel</value>
+  </data>
+  <data name="&gt;&gt;pictureBox2.ZOrder" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <data name="migrationTitle.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Segoe UI, 9pt, style=Bold</value>
+  </data>
+  <data name="migrationTitle.Location" type="System.Drawing.Point, System.Drawing">
+    <value>122, 8</value>
+  </data>
+  <data name="migrationTitle.Size" type="System.Drawing.Size, System.Drawing">
+    <value>470, 21</value>
+  </data>
+  <data name="migrationTitle.TabIndex" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="migrationTitle.Text" xml:space="preserve">
+    <value>Droute 3.x and Discord Phoenix</value>
+  </data>
+  <data name="&gt;&gt;migrationTitle.Name" xml:space="preserve">
+    <value>migrationTitle</value>
+  </data>
+  <data name="&gt;&gt;migrationTitle.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;migrationTitle.Parent" xml:space="preserve">
+    <value>migrationAlertPanel</value>
+  </data>
+  <data name="&gt;&gt;migrationTitle.ZOrder" xml:space="preserve">
+    <value>1</value>
+  </data>
+  <data name="migrationDescription.Location" type="System.Drawing.Point, System.Drawing">
+    <value>122, 30</value>
+  </data>
+  <data name="migrationDescription.Size" type="System.Drawing.Size, System.Drawing">
+    <value>470, 36</value>
+  </data>
+  <data name="migrationDescription.TabIndex" type="System.Int32, mscorlib">
+    <value>1</value>
+  </data>
+  <data name="migrationDescription.Text" xml:space="preserve">
+    <value>Droute 3.x only supports Discord Phoenix. Open Discord through Droute after installation.</value>
+  </data>
+  <data name="&gt;&gt;migrationDescription.Name" xml:space="preserve">
+    <value>migrationDescription</value>
+  </data>
+  <data name="&gt;&gt;migrationDescription.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;migrationDescription.Parent" xml:space="preserve">
+    <value>migrationAlertPanel</value>
+  </data>
+  <data name="&gt;&gt;migrationDescription.ZOrder" xml:space="preserve">
+    <value>2</value>
+  </data>
+  <data name="migrationLink.Location" type="System.Drawing.Point, System.Drawing">
+    <value>122, 70</value>
+  </data>
+  <data name="migrationLink.Size" type="System.Drawing.Size, System.Drawing">
+    <value>470, 21</value>
+  </data>
+  <data name="migrationLink.TabIndex" type="System.Int32, mscorlib">
+    <value>2</value>
+  </data>
+  <data name="migrationLink.Text" xml:space="preserve">
+    <value>Upgrading from 2.3.x?</value>
+  </data>
+  <data name="&gt;&gt;migrationLink.Name" xml:space="preserve">
+    <value>migrationLink</value>
+  </data>
+  <data name="&gt;&gt;migrationLink.Type" xml:space="preserve">
+    <value>System.Windows.Forms.LinkLabel, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;migrationLink.Parent" xml:space="preserve">
+    <value>migrationAlertPanel</value>
+  </data>
+  <data name="&gt;&gt;migrationLink.ZOrder" xml:space="preserve">
+    <value>3</value>
+  </data>
   <data name="discordInstallationGroup.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
     <value>Top, Left, Right</value>
+  </data>
+  <data name="&gt;&gt;fixElectronFallback.Name" xml:space="preserve">
+    <value>fixElectronFallback</value>
+  </data>
+  <data name="&gt;&gt;fixElectronFallback.Type" xml:space="preserve">
+    <value>Droute.Ui.DrCheckBox, Droute.Ui, Version=3.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;fixElectronFallback.Parent" xml:space="preserve">
+    <value>discordInstallationGroup</value>
+  </data>
+  <data name="&gt;&gt;fixElectronFallback.ZOrder" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <data name="&gt;&gt;label2.Name" xml:space="preserve">
+    <value>label2</value>
+  </data>
+  <data name="&gt;&gt;label2.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;label2.Parent" xml:space="preserve">
+    <value>discordInstallationGroup</value>
+  </data>
+  <data name="&gt;&gt;label2.ZOrder" xml:space="preserve">
+    <value>1</value>
+  </data>
+  <data name="&gt;&gt;restartDiscordBeforeChanges.Name" xml:space="preserve">
+    <value>restartDiscordBeforeChanges</value>
+  </data>
+  <data name="&gt;&gt;restartDiscordBeforeChanges.Type" xml:space="preserve">
+    <value>Droute.Ui.DrCheckBox, Droute.Ui, Version=3.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;restartDiscordBeforeChanges.Parent" xml:space="preserve">
+    <value>discordInstallationGroup</value>
+  </data>
+  <data name="&gt;&gt;restartDiscordBeforeChanges.ZOrder" xml:space="preserve">
+    <value>2</value>
+  </data>
+  <data name="&gt;&gt;label1.Name" xml:space="preserve">
+    <value>label1</value>
+  </data>
+  <data name="&gt;&gt;label1.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;label1.Parent" xml:space="preserve">
+    <value>discordInstallationGroup</value>
+  </data>
+  <data name="&gt;&gt;label1.ZOrder" xml:space="preserve">
+    <value>3</value>
+  </data>
+  <data name="&gt;&gt;includeSunbird.Name" xml:space="preserve">
+    <value>includeSunbird</value>
+  </data>
+  <data name="&gt;&gt;includeSunbird.Type" xml:space="preserve">
+    <value>Droute.Ui.DrCheckBox, Droute.Ui, Version=3.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;includeSunbird.Parent" xml:space="preserve">
+    <value>discordInstallationGroup</value>
+  </data>
+  <data name="&gt;&gt;includeSunbird.ZOrder" xml:space="preserve">
+    <value>4</value>
+  </data>
+  <data name="&gt;&gt;label3.Name" xml:space="preserve">
+    <value>label3</value>
+  </data>
+  <data name="&gt;&gt;label3.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;label3.Parent" xml:space="preserve">
+    <value>discordInstallationGroup</value>
+  </data>
+  <data name="&gt;&gt;label3.ZOrder" xml:space="preserve">
+    <value>5</value>
+  </data>
+  <data name="&gt;&gt;customTarget.Name" xml:space="preserve">
+    <value>customTarget</value>
+  </data>
+  <data name="&gt;&gt;customTarget.Type" xml:space="preserve">
+    <value>Droute.Ui.DrRadioButton, Droute.Ui, Version=3.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;customTarget.Parent" xml:space="preserve">
+    <value>discordInstallationGroup</value>
+  </data>
+  <data name="&gt;&gt;customTarget.ZOrder" xml:space="preserve">
+    <value>6</value>
+  </data>
+  <data name="&gt;&gt;label6.Name" xml:space="preserve">
+    <value>label6</value>
+  </data>
+  <data name="&gt;&gt;label6.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;label6.Parent" xml:space="preserve">
+    <value>discordInstallationGroup</value>
+  </data>
+  <data name="&gt;&gt;label6.ZOrder" xml:space="preserve">
+    <value>7</value>
+  </data>
+  <data name="&gt;&gt;standardTarget.Name" xml:space="preserve">
+    <value>standardTarget</value>
+  </data>
+  <data name="&gt;&gt;standardTarget.Type" xml:space="preserve">
+    <value>Droute.Ui.DrRadioButton, Droute.Ui, Version=3.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;standardTarget.Parent" xml:space="preserve">
+    <value>discordInstallationGroup</value>
+  </data>
+  <data name="&gt;&gt;standardTarget.ZOrder" xml:space="preserve">
+    <value>8</value>
+  </data>
+  <data name="&gt;&gt;discordBranches.Name" xml:space="preserve">
+    <value>discordBranches</value>
+  </data>
+  <data name="&gt;&gt;discordBranches.Type" xml:space="preserve">
+    <value>Droute.Ui.DrDropDown, Droute.Ui, Version=3.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;discordBranches.Parent" xml:space="preserve">
+    <value>discordInstallationGroup</value>
+  </data>
+  <data name="&gt;&gt;discordBranches.ZOrder" xml:space="preserve">
+    <value>9</value>
+  </data>
+  <data name="&gt;&gt;label4.Name" xml:space="preserve">
+    <value>label4</value>
+  </data>
+  <data name="&gt;&gt;label4.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;label4.Parent" xml:space="preserve">
+    <value>discordInstallationGroup</value>
+  </data>
+  <data name="&gt;&gt;label4.ZOrder" xml:space="preserve">
+    <value>10</value>
+  </data>
+  <data name="&gt;&gt;chooseDirectoryButton.Name" xml:space="preserve">
+    <value>chooseDirectoryButton</value>
+  </data>
+  <data name="&gt;&gt;chooseDirectoryButton.Type" xml:space="preserve">
+    <value>Droute.Ui.DrButton, Droute.Ui, Version=3.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;chooseDirectoryButton.Parent" xml:space="preserve">
+    <value>discordInstallationGroup</value>
+  </data>
+  <data name="&gt;&gt;chooseDirectoryButton.ZOrder" xml:space="preserve">
+    <value>11</value>
+  </data>
+  <data name="&gt;&gt;customDiscordPath.Name" xml:space="preserve">
+    <value>customDiscordPath</value>
+  </data>
+  <data name="&gt;&gt;customDiscordPath.Type" xml:space="preserve">
+    <value>Droute.Ui.DrTextBox, Droute.Ui, Version=3.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;customDiscordPath.Parent" xml:space="preserve">
+    <value>discordInstallationGroup</value>
+  </data>
+  <data name="&gt;&gt;customDiscordPath.ZOrder" xml:space="preserve">
+    <value>12</value>
+  </data>
+  <data name="discordInstallationGroup.Location" type="System.Drawing.Point, System.Drawing">
+    <value>9, 9</value>
+  </data>
+  <data name="discordInstallationGroup.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>0, 0, 0, 16</value>
+  </data>
+  <data name="discordInstallationGroup.Padding" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>8, 8, 8, 8</value>
+  </data>
+  <data name="discordInstallationGroup.Size" type="System.Drawing.Size, System.Drawing">
+    <value>608, 414</value>
+  </data>
+  <data name="discordInstallationGroup.TabIndex" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="discordInstallationGroup.Text" xml:space="preserve">
+    <value>Discord Installation</value>
+  </data>
+  <data name="&gt;&gt;discordInstallationGroup.Name" xml:space="preserve">
+    <value>discordInstallationGroup</value>
+  </data>
+  <data name="&gt;&gt;discordInstallationGroup.Type" xml:space="preserve">
+    <value>Droute.Ui.DrGroupBox, Droute.Ui, Version=3.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;discordInstallationGroup.Parent" xml:space="preserve">
+    <value>discordTab</value>
+  </data>
+  <data name="&gt;&gt;discordInstallationGroup.ZOrder" xml:space="preserve">
+    <value>1</value>
+  </data>
+  <data name="fixElectronFallback.FlatStyle" type="System.Windows.Forms.FlatStyle, System.Windows.Forms">
+    <value>Flat</value>
+  </data>
+  <data name="fixElectronFallback.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="fixElectronFallback.Location" type="System.Drawing.Point, System.Drawing">
+    <value>11, 315</value>
+  </data>
+  <data name="fixElectronFallback.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>0, 0, 0, 0</value>
+  </data>
+  <data name="fixElectronFallback.Size" type="System.Drawing.Size, System.Drawing">
+    <value>586, 24</value>
+  </data>
+  <data name="fixElectronFallback.TabIndex" type="System.Int32, mscorlib">
+    <value>9</value>
+  </data>
+  <data name="fixElectronFallback.Text" xml:space="preserve">
+    <value>Prevent Electron from launching instead of Phoenix</value>
+  </data>
+  <data name="&gt;&gt;fixElectronFallback.Name" xml:space="preserve">
+    <value>fixElectronFallback</value>
+  </data>
+  <data name="&gt;&gt;fixElectronFallback.Type" xml:space="preserve">
+    <value>Droute.Ui.DrCheckBox, Droute.Ui, Version=3.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;fixElectronFallback.Parent" xml:space="preserve">
+    <value>discordInstallationGroup</value>
+  </data>
+  <data name="&gt;&gt;fixElectronFallback.ZOrder" xml:space="preserve">
+    <value>0</value>
   </data>
   <data name="label2.AutoSize" type="System.Boolean, mscorlib">
     <value>True</value>
@@ -322,10 +1836,10 @@
     <value>0, 16, 0, 8</value>
   </data>
   <data name="label2.Size" type="System.Drawing.Size, System.Drawing">
-    <value>70, 17</value>
+    <value>60, 17</value>
   </data>
   <data name="label2.TabIndex" type="System.Int32, mscorlib">
-    <value>11</value>
+    <value>7</value>
   </data>
   <data name="label2.Text" xml:space="preserve">
     <value>Optional</value>
@@ -340,7 +1854,7 @@
     <value>discordInstallationGroup</value>
   </data>
   <data name="&gt;&gt;label2.ZOrder" xml:space="preserve">
-    <value>0</value>
+    <value>1</value>
   </data>
   <data name="restartDiscordBeforeChanges.FlatStyle" type="System.Windows.Forms.FlatStyle, System.Windows.Forms">
     <value>Flat</value>
@@ -358,22 +1872,22 @@
     <value>586, 24</value>
   </data>
   <data name="restartDiscordBeforeChanges.TabIndex" type="System.Int32, mscorlib">
-    <value>10</value>
+    <value>6</value>
   </data>
   <data name="restartDiscordBeforeChanges.Text" xml:space="preserve">
-    <value>Close Discord during installation or removal</value>
+    <value>Close Discord before installing or uninstalling Droute</value>
   </data>
   <data name="&gt;&gt;restartDiscordBeforeChanges.Name" xml:space="preserve">
     <value>restartDiscordBeforeChanges</value>
   </data>
   <data name="&gt;&gt;restartDiscordBeforeChanges.Type" xml:space="preserve">
-    <value>Droute.Ui.DrCheckBox, Droute.Ui, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+    <value>Droute.Ui.DrCheckBox, Droute.Ui, Version=3.0.0.0, Culture=neutral, PublicKeyToken=null</value>
   </data>
   <data name="&gt;&gt;restartDiscordBeforeChanges.Parent" xml:space="preserve">
     <value>discordInstallationGroup</value>
   </data>
   <data name="&gt;&gt;restartDiscordBeforeChanges.ZOrder" xml:space="preserve">
-    <value>1</value>
+    <value>2</value>
   </data>
   <data name="label1.AutoSize" type="System.Boolean, mscorlib">
     <value>True</value>
@@ -391,7 +1905,7 @@
     <value>50, 17</value>
   </data>
   <data name="label1.TabIndex" type="System.Int32, mscorlib">
-    <value>9</value>
+    <value>5</value>
   </data>
   <data name="label1.Text" xml:space="preserve">
     <value>Droute</value>
@@ -406,7 +1920,7 @@
     <value>discordInstallationGroup</value>
   </data>
   <data name="&gt;&gt;label1.ZOrder" xml:space="preserve">
-    <value>2</value>
+    <value>3</value>
   </data>
   <data name="includeSunbird.FlatStyle" type="System.Windows.Forms.FlatStyle, System.Windows.Forms">
     <value>Flat</value>
@@ -418,28 +1932,28 @@
     <value>11, 288</value>
   </data>
   <data name="includeSunbird.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
-    <value>0, 0, 0, 0</value>
+    <value>0, 0, 0, 3</value>
   </data>
   <data name="includeSunbird.Size" type="System.Drawing.Size, System.Drawing">
     <value>586, 24</value>
   </data>
   <data name="includeSunbird.TabIndex" type="System.Int32, mscorlib">
-    <value>5</value>
+    <value>8</value>
   </data>
   <data name="includeSunbird.Text" xml:space="preserve">
-    <value>Sunbird support</value>
+    <value>Load Sunbird with Droute</value>
   </data>
   <data name="&gt;&gt;includeSunbird.Name" xml:space="preserve">
     <value>includeSunbird</value>
   </data>
   <data name="&gt;&gt;includeSunbird.Type" xml:space="preserve">
-    <value>Droute.Ui.DrCheckBox, Droute.Ui, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+    <value>Droute.Ui.DrCheckBox, Droute.Ui, Version=3.0.0.0, Culture=neutral, PublicKeyToken=null</value>
   </data>
   <data name="&gt;&gt;includeSunbird.Parent" xml:space="preserve">
     <value>discordInstallationGroup</value>
   </data>
   <data name="&gt;&gt;includeSunbird.ZOrder" xml:space="preserve">
-    <value>3</value>
+    <value>4</value>
   </data>
   <data name="label3.AutoSize" type="System.Boolean, mscorlib">
     <value>True</value>
@@ -469,13 +1983,13 @@
     <value>discordInstallationGroup</value>
   </data>
   <data name="&gt;&gt;label3.ZOrder" xml:space="preserve">
-    <value>4</value>
+    <value>5</value>
   </data>
   <data name="customTarget.FlatStyle" type="System.Windows.Forms.FlatStyle, System.Windows.Forms">
     <value>Flat</value>
   </data>
   <data name="customTarget.Location" type="System.Drawing.Point, System.Drawing">
-    <value>131, 352</value>
+    <value>131, 373</value>
   </data>
   <data name="customTarget.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
     <value>0, 0, 4, 0</value>
@@ -484,40 +1998,40 @@
     <value>140, 24</value>
   </data>
   <data name="customTarget.TabIndex" type="System.Int32, mscorlib">
-    <value>8</value>
+    <value>12</value>
   </data>
   <data name="customTarget.Text" xml:space="preserve">
-    <value>Custom path</value>
+    <value>Choose a folder</value>
   </data>
   <data name="&gt;&gt;customTarget.Name" xml:space="preserve">
     <value>customTarget</value>
   </data>
   <data name="&gt;&gt;customTarget.Type" xml:space="preserve">
-    <value>Droute.Ui.DrRadioButton, Droute.Ui, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+    <value>Droute.Ui.DrRadioButton, Droute.Ui, Version=3.0.0.0, Culture=neutral, PublicKeyToken=null</value>
   </data>
   <data name="&gt;&gt;customTarget.Parent" xml:space="preserve">
     <value>discordInstallationGroup</value>
   </data>
   <data name="&gt;&gt;customTarget.ZOrder" xml:space="preserve">
-    <value>5</value>
+    <value>6</value>
   </data>
   <data name="label6.AutoSize" type="System.Boolean, mscorlib">
     <value>True</value>
   </data>
   <data name="label6.Location" type="System.Drawing.Point, System.Drawing">
-    <value>8, 327</value>
+    <value>8, 348</value>
   </data>
   <data name="label6.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
     <value>0, 16, 0, 8</value>
   </data>
   <data name="label6.Size" type="System.Drawing.Size, System.Drawing">
-    <value>92, 17</value>
+    <value>129, 17</value>
   </data>
   <data name="label6.TabIndex" type="System.Int32, mscorlib">
-    <value>6</value>
+    <value>10</value>
   </data>
   <data name="label6.Text" xml:space="preserve">
-    <value>Launch target</value>
+    <value>How to find Discord</value>
   </data>
   <data name="&gt;&gt;label6.Name" xml:space="preserve">
     <value>label6</value>
@@ -529,13 +2043,13 @@
     <value>discordInstallationGroup</value>
   </data>
   <data name="&gt;&gt;label6.ZOrder" xml:space="preserve">
-    <value>6</value>
+    <value>7</value>
   </data>
   <data name="standardTarget.FlatStyle" type="System.Windows.Forms.FlatStyle, System.Windows.Forms">
     <value>Flat</value>
   </data>
   <data name="standardTarget.Location" type="System.Drawing.Point, System.Drawing">
-    <value>11, 352</value>
+    <value>11, 373</value>
   </data>
   <data name="standardTarget.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
     <value>0, 0, 4, 0</value>
@@ -544,22 +2058,22 @@
     <value>116, 24</value>
   </data>
   <data name="standardTarget.TabIndex" type="System.Int32, mscorlib">
-    <value>7</value>
+    <value>11</value>
   </data>
   <data name="standardTarget.Text" xml:space="preserve">
-    <value>Standard</value>
+    <value>By channel</value>
   </data>
   <data name="&gt;&gt;standardTarget.Name" xml:space="preserve">
     <value>standardTarget</value>
   </data>
   <data name="&gt;&gt;standardTarget.Type" xml:space="preserve">
-    <value>Droute.Ui.DrRadioButton, Droute.Ui, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+    <value>Droute.Ui.DrRadioButton, Droute.Ui, Version=3.0.0.0, Culture=neutral, PublicKeyToken=null</value>
   </data>
   <data name="&gt;&gt;standardTarget.Parent" xml:space="preserve">
     <value>discordInstallationGroup</value>
   </data>
   <data name="&gt;&gt;standardTarget.ZOrder" xml:space="preserve">
-    <value>7</value>
+    <value>8</value>
   </data>
   <data name="discordBranches.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
     <value>Top, Left, Right</value>
@@ -592,13 +2106,13 @@
     <value>discordBranches</value>
   </data>
   <data name="&gt;&gt;discordBranches.Type" xml:space="preserve">
-    <value>Droute.Ui.DrDropDown, Droute.Ui, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+    <value>Droute.Ui.DrDropDown, Droute.Ui, Version=3.0.0.0, Culture=neutral, PublicKeyToken=null</value>
   </data>
   <data name="&gt;&gt;discordBranches.Parent" xml:space="preserve">
     <value>discordInstallationGroup</value>
   </data>
   <data name="&gt;&gt;discordBranches.ZOrder" xml:space="preserve">
-    <value>8</value>
+    <value>9</value>
   </data>
   <data name="label4.AutoSize" type="System.Boolean, mscorlib">
     <value>True</value>
@@ -628,7 +2142,7 @@
     <value>discordInstallationGroup</value>
   </data>
   <data name="&gt;&gt;label4.ZOrder" xml:space="preserve">
-    <value>9</value>
+    <value>10</value>
   </data>
   <data name="chooseDirectoryButton.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
     <value>Top, Right</value>
@@ -668,13 +2182,13 @@
     <value>chooseDirectoryButton</value>
   </data>
   <data name="&gt;&gt;chooseDirectoryButton.Type" xml:space="preserve">
-    <value>Droute.Ui.DrButton, Droute.Ui, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+    <value>Droute.Ui.DrButton, Droute.Ui, Version=3.0.0.0, Culture=neutral, PublicKeyToken=null</value>
   </data>
   <data name="&gt;&gt;chooseDirectoryButton.Parent" xml:space="preserve">
     <value>discordInstallationGroup</value>
   </data>
   <data name="&gt;&gt;chooseDirectoryButton.ZOrder" xml:space="preserve">
-    <value>10</value>
+    <value>11</value>
   </data>
   <data name="customDiscordPath.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
     <value>Top, Left, Right</value>
@@ -695,86 +2209,13 @@
     <value>customDiscordPath</value>
   </data>
   <data name="&gt;&gt;customDiscordPath.Type" xml:space="preserve">
-    <value>Droute.Ui.DrTextBox, Droute.Ui, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+    <value>Droute.Ui.DrTextBox, Droute.Ui, Version=3.0.0.0, Culture=neutral, PublicKeyToken=null</value>
   </data>
   <data name="&gt;&gt;customDiscordPath.Parent" xml:space="preserve">
     <value>discordInstallationGroup</value>
   </data>
   <data name="&gt;&gt;customDiscordPath.ZOrder" xml:space="preserve">
-    <value>11</value>
-  </data>
-  <data name="discordInstallationGroup.Location" type="System.Drawing.Point, System.Drawing">
-    <value>9, 9</value>
-  </data>
-  <data name="discordInstallationGroup.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
-    <value>0, 0, 0, 16</value>
-  </data>
-  <data name="discordInstallationGroup.Padding" type="System.Windows.Forms.Padding, System.Windows.Forms">
-    <value>8, 8, 8, 8</value>
-  </data>
-  <data name="discordInstallationGroup.Size" type="System.Drawing.Size, System.Drawing">
-    <value>608, 393</value>
-  </data>
-  <data name="discordInstallationGroup.TabIndex" type="System.Int32, mscorlib">
-    <value>0</value>
-  </data>
-  <data name="discordInstallationGroup.Text" xml:space="preserve">
-    <value>Discord Installation</value>
-  </data>
-  <data name="&gt;&gt;discordInstallationGroup.Name" xml:space="preserve">
-    <value>discordInstallationGroup</value>
-  </data>
-  <data name="&gt;&gt;discordInstallationGroup.Type" xml:space="preserve">
-    <value>Droute.Ui.DrGroupBox, Droute.Ui, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null</value>
-  </data>
-  <data name="&gt;&gt;discordInstallationGroup.Parent" xml:space="preserve">
-    <value>discordTab</value>
-  </data>
-  <data name="&gt;&gt;discordInstallationGroup.ZOrder" xml:space="preserve">
-    <value>0</value>
-  </data>
-  <data name="discordTab.Image" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
-    <value>
-        iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAABGdBTUEAALGPC/xhBQAAAAlwSFlzAAAO
-        vAAADrwBlbxySQAAABh0RVh0U29mdHdhcmUAUGFpbnQuTkVUIDUuMS45bG7aPgAAAkxJREFUWEfFlk2I
-        TlEYxyf5XiglFpiFWBnsLMTK52pSYmVhfJSVhY0tkSIWFqaJFVmx8ZUiyoyUMpQs2MxK2TBGNmiYn/71
-        3On433Pf+y7m3vnXv96e8zvPed5zz3nu7QF6ZtOlQNsuBdp2KdDBq4CVmbhbnOzxrEuBxPOALcBZYAT4
-        AbwG5mbYwhobDVZzNFc5KueUAsBC4ATwBpiirJvAEHAXeAI8jt+K3XA4cqgo5VTu2gIueoYZ1AVfzxff
-        DPz2WTMo5dYalQU89BkN6FFVATucbFC7cgXcc6pBaaf/K2AD8MupBqWzsCkt4IwTLehcUYCahO58nb50
-        uUtixNbprZqdClhfk/gzsA9YBvRF06mSnu3GYPcCnxxIpMfQpwIO+YipP702wGLgnUPAB2CJsXsqummh
-        w4KuejTRR2CBJZVPOwicz3B6vO8dTDQo6LlHE6mHz8kkPukgcCrDya8cTDQsYMyjib4DazJJ7zgYZ8O5
-        1cC4g4nGBE141KTFFiVJDwJ/HIpnPZBw84FbDpkmBOaSuXTorsS/nPTBRH+B+8HqmtVpUgXMpqZUQKce
-        0LR+qoBvHk2kW/Cs5i5XSXOe1nTZcRVwtMNJfRGvzu3Apfgm7HRodWtU9OWYsxt46VDoK3CkOLHrgNtO
-        JBoMTj2hF9gG7FcnCx+ImMaKvnHNkyTSWmvFFQUU3hkfmr7lxzJ3vM7HLYdyKrfWmOZ8UuGtwPXYplyD
-        6dYP4s2o3VBOH68soPAKYGkm3q01d3kmPu1SoG2XAm27FGjb/wBYYBu5SsbHmgAAAABJRU5ErkJggg==
-</value>
-  </data>
-  <data name="discordTab.Location" type="System.Drawing.Point, System.Drawing">
-    <value>164, 4</value>
-  </data>
-  <data name="discordTab.Padding" type="System.Windows.Forms.Padding, System.Windows.Forms">
-    <value>6, 6, 6, 6</value>
-  </data>
-  <data name="discordTab.Size" type="System.Drawing.Size, System.Drawing">
-    <value>623, 502</value>
-  </data>
-  <data name="discordTab.TabIndex" type="System.Int32, mscorlib">
-    <value>0</value>
-  </data>
-  <data name="discordTab.Text" xml:space="preserve">
-    <value>Discord</value>
-  </data>
-  <data name="&gt;&gt;discordTab.Name" xml:space="preserve">
-    <value>discordTab</value>
-  </data>
-  <data name="&gt;&gt;discordTab.Type" xml:space="preserve">
-    <value>Droute.Ui.DrTabPage, Droute.Ui, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null</value>
-  </data>
-  <data name="&gt;&gt;discordTab.Parent" xml:space="preserve">
-    <value>sidebar</value>
-  </data>
-  <data name="&gt;&gt;discordTab.ZOrder" xml:space="preserve">
-    <value>0</value>
+    <value>12</value>
   </data>
   <data name="applyProxySettings.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
     <value>Top, Left, Right</value>
@@ -801,7 +2242,7 @@
     <value>applyProxySettings</value>
   </data>
   <data name="&gt;&gt;applyProxySettings.Type" xml:space="preserve">
-    <value>Droute.Ui.DrButton, Droute.Ui, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+    <value>Droute.Ui.DrButton, Droute.Ui, Version=3.0.0.0, Culture=neutral, PublicKeyToken=null</value>
   </data>
   <data name="&gt;&gt;applyProxySettings.Parent" xml:space="preserve">
     <value>proxyTab</value>
@@ -811,6 +2252,132 @@
   </data>
   <data name="proxyGroup.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
     <value>Top, Left, Right</value>
+  </data>
+  <data name="&gt;&gt;restartDiscordOnProxyChange.Name" xml:space="preserve">
+    <value>restartDiscordOnProxyChange</value>
+  </data>
+  <data name="&gt;&gt;restartDiscordOnProxyChange.Type" xml:space="preserve">
+    <value>Droute.Ui.DrCheckBox, Droute.Ui, Version=3.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;restartDiscordOnProxyChange.Parent" xml:space="preserve">
+    <value>proxyGroup</value>
+  </data>
+  <data name="&gt;&gt;restartDiscordOnProxyChange.ZOrder" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <data name="&gt;&gt;label7.Name" xml:space="preserve">
+    <value>label7</value>
+  </data>
+  <data name="&gt;&gt;label7.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;label7.Parent" xml:space="preserve">
+    <value>proxyGroup</value>
+  </data>
+  <data name="&gt;&gt;label7.ZOrder" xml:space="preserve">
+    <value>1</value>
+  </data>
+  <data name="&gt;&gt;proxyAddress.Name" xml:space="preserve">
+    <value>proxyAddress</value>
+  </data>
+  <data name="&gt;&gt;proxyAddress.Type" xml:space="preserve">
+    <value>Droute.Ui.DrTextBox, Droute.Ui, Version=3.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;proxyAddress.Parent" xml:space="preserve">
+    <value>proxyGroup</value>
+  </data>
+  <data name="&gt;&gt;proxyAddress.ZOrder" xml:space="preserve">
+    <value>2</value>
+  </data>
+  <data name="&gt;&gt;proxyPort.Name" xml:space="preserve">
+    <value>proxyPort</value>
+  </data>
+  <data name="&gt;&gt;proxyPort.Type" xml:space="preserve">
+    <value>Droute.Ui.DrNumericUpDown, Droute.Ui, Version=3.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;proxyPort.Parent" xml:space="preserve">
+    <value>proxyGroup</value>
+  </data>
+  <data name="&gt;&gt;proxyPort.ZOrder" xml:space="preserve">
+    <value>3</value>
+  </data>
+  <data name="&gt;&gt;proxyPassword.Name" xml:space="preserve">
+    <value>proxyPassword</value>
+  </data>
+  <data name="&gt;&gt;proxyPassword.Type" xml:space="preserve">
+    <value>Droute.Ui.DrTextBox, Droute.Ui, Version=3.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;proxyPassword.Parent" xml:space="preserve">
+    <value>proxyGroup</value>
+  </data>
+  <data name="&gt;&gt;proxyPassword.ZOrder" xml:space="preserve">
+    <value>4</value>
+  </data>
+  <data name="&gt;&gt;proxyUser.Name" xml:space="preserve">
+    <value>proxyUser</value>
+  </data>
+  <data name="&gt;&gt;proxyUser.Type" xml:space="preserve">
+    <value>Droute.Ui.DrTextBox, Droute.Ui, Version=3.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;proxyUser.Parent" xml:space="preserve">
+    <value>proxyGroup</value>
+  </data>
+  <data name="&gt;&gt;proxyUser.ZOrder" xml:space="preserve">
+    <value>5</value>
+  </data>
+  <data name="&gt;&gt;label8.Name" xml:space="preserve">
+    <value>label8</value>
+  </data>
+  <data name="&gt;&gt;label8.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;label8.Parent" xml:space="preserve">
+    <value>proxyGroup</value>
+  </data>
+  <data name="&gt;&gt;label8.ZOrder" xml:space="preserve">
+    <value>6</value>
+  </data>
+  <data name="&gt;&gt;proxyAuthentication.Name" xml:space="preserve">
+    <value>proxyAuthentication</value>
+  </data>
+  <data name="&gt;&gt;proxyAuthentication.Type" xml:space="preserve">
+    <value>Droute.Ui.DrCheckBox, Droute.Ui, Version=3.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;proxyAuthentication.Parent" xml:space="preserve">
+    <value>proxyGroup</value>
+  </data>
+  <data name="&gt;&gt;proxyAuthentication.ZOrder" xml:space="preserve">
+    <value>7</value>
+  </data>
+  <data name="proxyGroup.Location" type="System.Drawing.Point, System.Drawing">
+    <value>9, 9</value>
+  </data>
+  <data name="proxyGroup.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>0, 0, 0, 4</value>
+  </data>
+  <data name="proxyGroup.Padding" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>8, 8, 8, 8</value>
+  </data>
+  <data name="proxyGroup.Size" type="System.Drawing.Size, System.Drawing">
+    <value>608, 215</value>
+  </data>
+  <data name="proxyGroup.TabIndex" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="proxyGroup.Text" xml:space="preserve">
+    <value>SOCKS5 Configuration</value>
+  </data>
+  <data name="&gt;&gt;proxyGroup.Name" xml:space="preserve">
+    <value>proxyGroup</value>
+  </data>
+  <data name="&gt;&gt;proxyGroup.Type" xml:space="preserve">
+    <value>Droute.Ui.DrGroupBox, Droute.Ui, Version=3.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;proxyGroup.Parent" xml:space="preserve">
+    <value>proxyTab</value>
+  </data>
+  <data name="&gt;&gt;proxyGroup.ZOrder" xml:space="preserve">
+    <value>1</value>
   </data>
   <data name="restartDiscordOnProxyChange.FlatStyle" type="System.Windows.Forms.FlatStyle, System.Windows.Forms">
     <value>Flat</value>
@@ -834,7 +2401,7 @@
     <value>restartDiscordOnProxyChange</value>
   </data>
   <data name="&gt;&gt;restartDiscordOnProxyChange.Type" xml:space="preserve">
-    <value>Droute.Ui.DrCheckBox, Droute.Ui, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+    <value>Droute.Ui.DrCheckBox, Droute.Ui, Version=3.0.0.0, Culture=neutral, PublicKeyToken=null</value>
   </data>
   <data name="&gt;&gt;restartDiscordOnProxyChange.Parent" xml:space="preserve">
     <value>proxyGroup</value>
@@ -891,7 +2458,7 @@
     <value>proxyAddress</value>
   </data>
   <data name="&gt;&gt;proxyAddress.Type" xml:space="preserve">
-    <value>Droute.Ui.DrTextBox, Droute.Ui, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+    <value>Droute.Ui.DrTextBox, Droute.Ui, Version=3.0.0.0, Culture=neutral, PublicKeyToken=null</value>
   </data>
   <data name="&gt;&gt;proxyAddress.Parent" xml:space="preserve">
     <value>proxyGroup</value>
@@ -918,7 +2485,7 @@
     <value>proxyPort</value>
   </data>
   <data name="&gt;&gt;proxyPort.Type" xml:space="preserve">
-    <value>Droute.Ui.DrNumericUpDown, Droute.Ui, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+    <value>Droute.Ui.DrNumericUpDown, Droute.Ui, Version=3.0.0.0, Culture=neutral, PublicKeyToken=null</value>
   </data>
   <data name="&gt;&gt;proxyPort.Parent" xml:space="preserve">
     <value>proxyGroup</value>
@@ -951,7 +2518,7 @@
     <value>proxyPassword</value>
   </data>
   <data name="&gt;&gt;proxyPassword.Type" xml:space="preserve">
-    <value>Droute.Ui.DrTextBox, Droute.Ui, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+    <value>Droute.Ui.DrTextBox, Droute.Ui, Version=3.0.0.0, Culture=neutral, PublicKeyToken=null</value>
   </data>
   <data name="&gt;&gt;proxyPassword.Parent" xml:space="preserve">
     <value>proxyGroup</value>
@@ -984,7 +2551,7 @@
     <value>proxyUser</value>
   </data>
   <data name="&gt;&gt;proxyUser.Type" xml:space="preserve">
-    <value>Droute.Ui.DrTextBox, Droute.Ui, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+    <value>Droute.Ui.DrTextBox, Droute.Ui, Version=3.0.0.0, Culture=neutral, PublicKeyToken=null</value>
   </data>
   <data name="&gt;&gt;proxyUser.Parent" xml:space="preserve">
     <value>proxyGroup</value>
@@ -1050,7 +2617,7 @@
     <value>proxyAuthentication</value>
   </data>
   <data name="&gt;&gt;proxyAuthentication.Type" xml:space="preserve">
-    <value>Droute.Ui.DrCheckBox, Droute.Ui, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+    <value>Droute.Ui.DrCheckBox, Droute.Ui, Version=3.0.0.0, Culture=neutral, PublicKeyToken=null</value>
   </data>
   <data name="&gt;&gt;proxyAuthentication.Parent" xml:space="preserve">
     <value>proxyGroup</value>
@@ -1058,123 +2625,44 @@
   <data name="&gt;&gt;proxyAuthentication.ZOrder" xml:space="preserve">
     <value>7</value>
   </data>
-  <data name="proxyGroup.Location" type="System.Drawing.Point, System.Drawing">
-    <value>9, 9</value>
-  </data>
-  <data name="proxyGroup.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
-    <value>0, 0, 0, 4</value>
-  </data>
-  <data name="proxyGroup.Padding" type="System.Windows.Forms.Padding, System.Windows.Forms">
-    <value>8, 8, 8, 8</value>
-  </data>
-  <data name="proxyGroup.Size" type="System.Drawing.Size, System.Drawing">
-    <value>608, 215</value>
-  </data>
-  <data name="proxyGroup.TabIndex" type="System.Int32, mscorlib">
-    <value>0</value>
-  </data>
-  <data name="proxyGroup.Text" xml:space="preserve">
-    <value>SOCKS5 Configuration</value>
-  </data>
-  <data name="&gt;&gt;proxyGroup.Name" xml:space="preserve">
-    <value>proxyGroup</value>
-  </data>
-  <data name="&gt;&gt;proxyGroup.Type" xml:space="preserve">
-    <value>Droute.Ui.DrGroupBox, Droute.Ui, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null</value>
-  </data>
-  <data name="&gt;&gt;proxyGroup.Parent" xml:space="preserve">
-    <value>proxyTab</value>
-  </data>
-  <data name="&gt;&gt;proxyGroup.ZOrder" xml:space="preserve">
-    <value>1</value>
-  </data>
-  <data name="proxyTab.Image" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
-    <value>
-        iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAABGdBTUEAALGPC/xhBQAAAAlwSFlzAAAO
-        vAAADrwBlbxySQAAABh0RVh0U29mdHdhcmUAUGFpbnQuTkVUIDUuMS45bG7aPgAAAtxJREFUWEfNl7tq
-        VkEQxyMiiqKIYGMQEe3ES6eFD6C1rckDqGilglYKdj6BN0xhZ+MLKFhrUEgTiArexWsaETX+5Bdmwn77
-        nc8cvxCPAwOzc/nPnN3ZPbsjwEhLHgXGgZvAY+ATMBesrG4ifPSt4xu5T9HAe4EbwBf66VdwTfoas68B
-        r3UB64HLwM8AfQt8DXkGOAq8DFZWJ+nzJmRjxRCrxv9jAbuAyQD5ABwHTsb4ObATWFEUoKxOm6SvMcZK
-        DwOzztNYwP74WulOrOcqYDp0h8JvQ1GAsjptkr7GGCuGJOaBOl+d3Cpz+i4V+lOhu1XomgqQ9ZGMSZ1Y
-        ktg9M1Emd52cqqSrUfFG4FHodhf+64oClFO/J3yNMVYMsZLMsdATZQE2SwY+KwJSfgocBLYGwGbgVbCy
-        Om36PKliU84PMVdPAW4XO/Y9sA3YBBwD7gE/ChDpG/A6uv57sLI6bSUZK4ZYYoptDnO5vRcKcM9Kp4sZ
-        Sb4ftmvA7dgddvvn4hxQVqdNH30lY2u8M2Ez53wBduos8C6msnR2De1e13l16FYCa4Ht0VSysjpt+qyJ
-        GG1ilJjmMJc5R1V4dEpXGqq16aS7DTYTZhMq13ZjpLJxk80ljTvw/JaONDgeDtv1BtugbZhsjCRGbTOX
-        NOFgKhppR4Njzs6FBtugbZh8MWLFqG3mMueUA9fCtXILCeTXyK7n2QA5F+O06bclOl9WrmPPR6xNV8ea
-        y5yzFuDv1O3ifs4vkl9EcZJd7ri0m9jtJCvXscZIYtSx5jLn3H9RQOdL0KYJbajattQmdAbmm7Dzbdjl
-        QTTmYLGj2LUyicerurZHsY3W6iiW82dkw9TVLvvPSP6Xv2PviX2/Y7nTC4nc5krmdSv9B23Dxa5kDwZd
-        yeROL6XJy3ktF7snX5082SpzOWyaE0M8TIwZ6mGSvJSnWc7g0E+zkjt7nNbseo4Vz/OPxfNcWZ22v3qe
-        /wZacLKtLEtyUQAAAABJRU5ErkJggg==
-</value>
-  </data>
-  <data name="proxyTab.Location" type="System.Drawing.Point, System.Drawing">
-    <value>164, 4</value>
-  </data>
-  <data name="proxyTab.Padding" type="System.Windows.Forms.Padding, System.Windows.Forms">
-    <value>6, 6, 6, 6</value>
-  </data>
-  <data name="proxyTab.Size" type="System.Drawing.Size, System.Drawing">
-    <value>623, 502</value>
-  </data>
-  <data name="proxyTab.TabIndex" type="System.Int32, mscorlib">
-    <value>1</value>
-  </data>
-  <data name="proxyTab.Text" xml:space="preserve">
-    <value>Proxy</value>
-  </data>
-  <data name="&gt;&gt;proxyTab.Name" xml:space="preserve">
-    <value>proxyTab</value>
-  </data>
-  <data name="&gt;&gt;proxyTab.Type" xml:space="preserve">
-    <value>Droute.Ui.DrTabPage, Droute.Ui, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null</value>
-  </data>
-  <data name="&gt;&gt;proxyTab.Parent" xml:space="preserve">
-    <value>sidebar</value>
-  </data>
-  <data name="&gt;&gt;proxyTab.ZOrder" xml:space="preserve">
-    <value>1</value>
-  </data>
-  <data name="integrationGroup.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+  <data name="replaceDiscordShortcuts.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
     <value>Top, Left, Right</value>
   </data>
-  <data name="patchDiscordShortcuts.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
-    <value>Top, Left, Right</value>
-  </data>
-  <data name="patchDiscordShortcuts.FlatStyle" type="System.Windows.Forms.FlatStyle, System.Windows.Forms">
+  <data name="replaceDiscordShortcuts.FlatStyle" type="System.Windows.Forms.FlatStyle, System.Windows.Forms">
     <value>Flat</value>
   </data>
-  <data name="patchDiscordShortcuts.Location" type="System.Drawing.Point, System.Drawing">
-    <value>11, 117</value>
+  <data name="replaceDiscordShortcuts.Location" type="System.Drawing.Point, System.Drawing">
+    <value>11, 90</value>
   </data>
-  <data name="patchDiscordShortcuts.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+  <data name="replaceDiscordShortcuts.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
     <value>0, 0, 0, 8</value>
   </data>
-  <data name="patchDiscordShortcuts.Size" type="System.Drawing.Size, System.Drawing">
+  <data name="replaceDiscordShortcuts.Size" type="System.Drawing.Size, System.Drawing">
     <value>592, 24</value>
   </data>
-  <data name="patchDiscordShortcuts.TabIndex" type="System.Int32, mscorlib">
-    <value>3</value>
+  <data name="replaceDiscordShortcuts.TabIndex" type="System.Int32, mscorlib">
+    <value>2</value>
   </data>
-  <data name="patchDiscordShortcuts.Text" xml:space="preserve">
-    <value>Change Discord shortcuts to launch Droute</value>
+  <data name="replaceDiscordShortcuts.Text" xml:space="preserve">
+    <value>Patch Discord shortcuts</value>
   </data>
-  <data name="&gt;&gt;patchDiscordShortcuts.Name" xml:space="preserve">
-    <value>patchDiscordShortcuts</value>
+  <data name="&gt;&gt;replaceDiscordShortcuts.Name" xml:space="preserve">
+    <value>replaceDiscordShortcuts</value>
   </data>
-  <data name="&gt;&gt;patchDiscordShortcuts.Type" xml:space="preserve">
-    <value>Droute.Ui.DrCheckBox, Droute.Ui, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  <data name="&gt;&gt;replaceDiscordShortcuts.Type" xml:space="preserve">
+    <value>Droute.Ui.DrRadioButton, Droute.Ui, Version=3.0.0.0, Culture=neutral, PublicKeyToken=null</value>
   </data>
-  <data name="&gt;&gt;patchDiscordShortcuts.Parent" xml:space="preserve">
+  <data name="&gt;&gt;replaceDiscordShortcuts.Parent" xml:space="preserve">
     <value>integrationGroup</value>
   </data>
-  <data name="&gt;&gt;patchDiscordShortcuts.ZOrder" xml:space="preserve">
+  <data name="&gt;&gt;replaceDiscordShortcuts.ZOrder" xml:space="preserve">
     <value>0</value>
   </data>
   <data name="label10.AutoSize" type="System.Boolean, mscorlib">
     <value>True</value>
   </data>
   <data name="label10.Location" type="System.Drawing.Point, System.Drawing">
-    <value>8, 149</value>
+    <value>8, 122</value>
   </data>
   <data name="label10.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
     <value>0, 0, 0, 8</value>
@@ -1183,7 +2671,7 @@
     <value>59, 17</value>
   </data>
   <data name="label10.TabIndex" type="System.Int32, mscorlib">
-    <value>4</value>
+    <value>3</value>
   </data>
   <data name="label10.Text" xml:space="preserve">
     <value>Autorun</value>
@@ -1207,7 +2695,7 @@
     <value>Flat</value>
   </data>
   <data name="launchDrunOnStartup.Location" type="System.Drawing.Point, System.Drawing">
-    <value>11, 174</value>
+    <value>11, 147</value>
   </data>
   <data name="launchDrunOnStartup.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
     <value>0, 0, 0, 3</value>
@@ -1216,16 +2704,16 @@
     <value>592, 24</value>
   </data>
   <data name="launchDrunOnStartup.TabIndex" type="System.Int32, mscorlib">
-    <value>5</value>
+    <value>4</value>
   </data>
   <data name="launchDrunOnStartup.Text" xml:space="preserve">
-    <value>Autostart Discord via Droute</value>
+    <value>Autostart Discord with Droute</value>
   </data>
   <data name="&gt;&gt;launchDrunOnStartup.Name" xml:space="preserve">
     <value>launchDrunOnStartup</value>
   </data>
   <data name="&gt;&gt;launchDrunOnStartup.Type" xml:space="preserve">
-    <value>Droute.Ui.DrCheckBox, Droute.Ui, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+    <value>Droute.Ui.DrCheckBox, Droute.Ui, Version=3.0.0.0, Culture=neutral, PublicKeyToken=null</value>
   </data>
   <data name="&gt;&gt;launchDrunOnStartup.Parent" xml:space="preserve">
     <value>integrationGroup</value>
@@ -1243,13 +2731,13 @@
     <value>0, 0, 0, 8</value>
   </data>
   <data name="label9.Size" type="System.Drawing.Size, System.Drawing">
-    <value>124, 17</value>
+    <value>218, 17</value>
   </data>
   <data name="label9.TabIndex" type="System.Int32, mscorlib">
     <value>0</value>
   </data>
   <data name="label9.Text" xml:space="preserve">
-    <value>Launcher shortcuts</value>
+    <value>Desktop and Start menu shortcuts</value>
   </data>
   <data name="&gt;&gt;label9.Name" xml:space="preserve">
     <value>label9</value>
@@ -1263,146 +2751,38 @@
   <data name="&gt;&gt;label9.ZOrder" xml:space="preserve">
     <value>3</value>
   </data>
-  <data name="startMenuShortcut.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+  <data name="createShortcuts.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
     <value>Top, Left, Right</value>
   </data>
-  <data name="startMenuShortcut.FlatStyle" type="System.Windows.Forms.FlatStyle, System.Windows.Forms">
+  <data name="createShortcuts.FlatStyle" type="System.Windows.Forms.FlatStyle, System.Windows.Forms">
     <value>Flat</value>
   </data>
-  <data name="startMenuShortcut.Location" type="System.Drawing.Point, System.Drawing">
-    <value>11, 90</value>
-  </data>
-  <data name="startMenuShortcut.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
-    <value>0, 0, 0, 3</value>
-  </data>
-  <data name="startMenuShortcut.Size" type="System.Drawing.Size, System.Drawing">
-    <value>592, 24</value>
-  </data>
-  <data name="startMenuShortcut.TabIndex" type="System.Int32, mscorlib">
-    <value>2</value>
-  </data>
-  <data name="startMenuShortcut.Text" xml:space="preserve">
-    <value>Create Start menu shortcut</value>
-  </data>
-  <data name="&gt;&gt;startMenuShortcut.Name" xml:space="preserve">
-    <value>startMenuShortcut</value>
-  </data>
-  <data name="&gt;&gt;startMenuShortcut.Type" xml:space="preserve">
-    <value>Droute.Ui.DrCheckBox, Droute.Ui, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null</value>
-  </data>
-  <data name="&gt;&gt;startMenuShortcut.Parent" xml:space="preserve">
-    <value>integrationGroup</value>
-  </data>
-  <data name="&gt;&gt;startMenuShortcut.ZOrder" xml:space="preserve">
-    <value>4</value>
-  </data>
-  <data name="desktopShortcut.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
-    <value>Top, Left, Right</value>
-  </data>
-  <data name="desktopShortcut.FlatStyle" type="System.Windows.Forms.FlatStyle, System.Windows.Forms">
-    <value>Flat</value>
-  </data>
-  <data name="desktopShortcut.Location" type="System.Drawing.Point, System.Drawing">
+  <data name="createShortcuts.Location" type="System.Drawing.Point, System.Drawing">
     <value>11, 63</value>
   </data>
-  <data name="desktopShortcut.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+  <data name="createShortcuts.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
     <value>0, 0, 0, 3</value>
   </data>
-  <data name="desktopShortcut.Size" type="System.Drawing.Size, System.Drawing">
+  <data name="createShortcuts.Size" type="System.Drawing.Size, System.Drawing">
     <value>592, 24</value>
   </data>
-  <data name="desktopShortcut.TabIndex" type="System.Int32, mscorlib">
+  <data name="createShortcuts.TabIndex" type="System.Int32, mscorlib">
     <value>1</value>
   </data>
-  <data name="desktopShortcut.Text" xml:space="preserve">
-    <value>Create Desktop shortcut</value>
+  <data name="createShortcuts.Text" xml:space="preserve">
+    <value>Create "Discord Droute" shortcuts</value>
   </data>
-  <data name="&gt;&gt;desktopShortcut.Name" xml:space="preserve">
-    <value>desktopShortcut</value>
+  <data name="&gt;&gt;createShortcuts.Name" xml:space="preserve">
+    <value>createShortcuts</value>
   </data>
-  <data name="&gt;&gt;desktopShortcut.Type" xml:space="preserve">
-    <value>Droute.Ui.DrCheckBox, Droute.Ui, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  <data name="&gt;&gt;createShortcuts.Type" xml:space="preserve">
+    <value>Droute.Ui.DrRadioButton, Droute.Ui, Version=3.0.0.0, Culture=neutral, PublicKeyToken=null</value>
   </data>
-  <data name="&gt;&gt;desktopShortcut.Parent" xml:space="preserve">
+  <data name="&gt;&gt;createShortcuts.Parent" xml:space="preserve">
     <value>integrationGroup</value>
   </data>
-  <data name="&gt;&gt;desktopShortcut.ZOrder" xml:space="preserve">
-    <value>5</value>
-  </data>
-  <data name="integrationGroup.Location" type="System.Drawing.Point, System.Drawing">
-    <value>9, 9</value>
-  </data>
-  <data name="integrationGroup.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
-    <value>3, 3, 3, 8</value>
-  </data>
-  <data name="integrationGroup.Padding" type="System.Windows.Forms.Padding, System.Windows.Forms">
-    <value>8, 8, 8, 8</value>
-  </data>
-  <data name="integrationGroup.Size" type="System.Drawing.Size, System.Drawing">
-    <value>611, 214</value>
-  </data>
-  <data name="integrationGroup.TabIndex" type="System.Int32, mscorlib">
-    <value>0</value>
-  </data>
-  <data name="integrationGroup.Text" xml:space="preserve">
-    <value>Droute Launcher</value>
-  </data>
-  <data name="&gt;&gt;integrationGroup.Name" xml:space="preserve">
-    <value>integrationGroup</value>
-  </data>
-  <data name="&gt;&gt;integrationGroup.Type" xml:space="preserve">
-    <value>Droute.Ui.DrGroupBox, Droute.Ui, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null</value>
-  </data>
-  <data name="&gt;&gt;integrationGroup.Parent" xml:space="preserve">
-    <value>integrationTab</value>
-  </data>
-  <data name="&gt;&gt;integrationGroup.ZOrder" xml:space="preserve">
-    <value>0</value>
-  </data>
-  <data name="integrationTab.Image" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
-    <value>
-        iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAABGdBTUEAALGPC/xhBQAAAAlwSFlzAAAO
-        vAAADrwBlbxySQAAABh0RVh0U29mdHdhcmUAUGFpbnQuTkVUIDUuMS45bG7aPgAAAo5JREFUWEetl7uP
-        TVEYxacY8YpWNCTEo/Kq/AmIghYFMwmV0HhWKhF/gUKi0UgUVMxICKKhZxKJxJsYo/JoRn6y5Duys87e
-        +55z713J2rl3ztrf+u759v727AlgYsxcAhwGZoF54A+wADwEpoFlqd4nj8rNwGPqeA5sa+Z4gFGooG/c
-        rYDPTRIeZFhuB965ywA8Uzk80DAsmb8HLgAHgHPAWxcAUx6sL0vmL4FNptV3L9EDD9iHNfMNGb141rQL
-        LujKncA3CybUzMX9pl90QVfuAe7FlvsUwV4A6zPalOctgXkXDMOVwL4O5hszJZtx0SDuAi4CN4HbwFXg
-        ILA8o02p5PSGHIdcWOI64Fa01Ry0uo9m5tXMVb5JF+eojvXaZxegt+PmWpgOJfxvm7qZU+Zetxp+JWtB
-        uyFnroa0tfFwwy7m34HrwBXgqT37AawG1nYxryUg81zrVC23ACuApaE9BXyJo/dYrJdczVvmpQRq5gp+
-        HPga+/9EzNEZr+2o5Eq//P8RXEugZK6geq1rgJ/27AlwOcqi8jiK5p6AXk/JvGmvaia/XVBB1TxNIHdS
-        CTL3DnfJRQVo67Zq7tQwCTzy2QXzhloHH3xCQM1KTUvrxee1qEGt1NHlYFkFHAGuAXeAG9GI1K5dW6SG
-        GTPX3letW+KESm5vbEd/1osatH9TnHaRUQtyLrQfo3x3gd0Z7UBqWLQE9MtawmBqnkL/nOzI6AdSgy4N
-        KU66KFjq7SpZdavVqEE3lhSvoumkQm3TsZuLGqY8aiShN6FynCkcSiObNwmoj+uS0AdjMRebDwqm61IX
-        DGyvfZh+UVBdHGvQwaMLaCvQsPQ/qBy6Qmth6mRTW9UWux9Xbl29fc5I/AvEXmcrK2tuDAAAAABJRU5E
-        rkJggg==
-</value>
-  </data>
-  <data name="integrationTab.Location" type="System.Drawing.Point, System.Drawing">
-    <value>164, 4</value>
-  </data>
-  <data name="integrationTab.Padding" type="System.Windows.Forms.Padding, System.Windows.Forms">
-    <value>6, 6, 6, 6</value>
-  </data>
-  <data name="integrationTab.Size" type="System.Drawing.Size, System.Drawing">
-    <value>623, 502</value>
-  </data>
-  <data name="integrationTab.TabIndex" type="System.Int32, mscorlib">
-    <value>2</value>
-  </data>
-  <data name="integrationTab.Text" xml:space="preserve">
-    <value>Integration</value>
-  </data>
-  <data name="&gt;&gt;integrationTab.Name" xml:space="preserve">
-    <value>integrationTab</value>
-  </data>
-  <data name="&gt;&gt;integrationTab.Type" xml:space="preserve">
-    <value>Droute.Ui.DrTabPage, Droute.Ui, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null</value>
-  </data>
-  <data name="&gt;&gt;integrationTab.Parent" xml:space="preserve">
-    <value>sidebar</value>
-  </data>
-  <data name="&gt;&gt;integrationTab.ZOrder" xml:space="preserve">
-    <value>2</value>
+  <data name="&gt;&gt;createShortcuts.ZOrder" xml:space="preserve">
+    <value>4</value>
   </data>
   <data name="aboutDescription.Location" type="System.Drawing.Point, System.Drawing">
     <value>146, 73</value>
@@ -1450,7 +2830,7 @@
     <value>projectButton</value>
   </data>
   <data name="&gt;&gt;projectButton.Type" xml:space="preserve">
-    <value>Droute.Ui.DrButton, Droute.Ui, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+    <value>Droute.Ui.DrButton, Droute.Ui, Version=3.0.0.0, Culture=neutral, PublicKeyToken=null</value>
   </data>
   <data name="&gt;&gt;projectButton.Parent" xml:space="preserve">
     <value>aboutTab</value>
@@ -1480,7 +2860,7 @@
     <value>releasesButton</value>
   </data>
   <data name="&gt;&gt;releasesButton.Type" xml:space="preserve">
-    <value>Droute.Ui.DrButton, Droute.Ui, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+    <value>Droute.Ui.DrButton, Droute.Ui, Version=3.0.0.0, Culture=neutral, PublicKeyToken=null</value>
   </data>
   <data name="&gt;&gt;releasesButton.Parent" xml:space="preserve">
     <value>aboutTab</value>
@@ -1510,7 +2890,7 @@
     <value>licenseButton</value>
   </data>
   <data name="&gt;&gt;licenseButton.Type" xml:space="preserve">
-    <value>Droute.Ui.DrButton, Droute.Ui, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+    <value>Droute.Ui.DrButton, Droute.Ui, Version=3.0.0.0, Culture=neutral, PublicKeyToken=null</value>
   </data>
   <data name="&gt;&gt;licenseButton.Parent" xml:space="preserve">
     <value>aboutTab</value>
@@ -1761,6 +3141,57 @@
   <data name="panel3.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
     <value>Top, Left, Right</value>
   </data>
+  <data name="&gt;&gt;drouteStatus.Name" xml:space="preserve">
+    <value>drouteStatus</value>
+  </data>
+  <data name="&gt;&gt;drouteStatus.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;drouteStatus.Parent" xml:space="preserve">
+    <value>panel3</value>
+  </data>
+  <data name="&gt;&gt;drouteStatus.ZOrder" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <data name="&gt;&gt;label5.Name" xml:space="preserve">
+    <value>label5</value>
+  </data>
+  <data name="&gt;&gt;label5.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;label5.Parent" xml:space="preserve">
+    <value>panel3</value>
+  </data>
+  <data name="&gt;&gt;label5.ZOrder" xml:space="preserve">
+    <value>1</value>
+  </data>
+  <data name="panel3.Location" type="System.Drawing.Point, System.Drawing">
+    <value>9, 203</value>
+  </data>
+  <data name="panel3.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>0, 8, 0, 0</value>
+  </data>
+  <data name="panel3.Padding" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>8, 8, 8, 8</value>
+  </data>
+  <data name="panel3.Size" type="System.Drawing.Size, System.Drawing">
+    <value>605, 36</value>
+  </data>
+  <data name="panel3.TabIndex" type="System.Int32, mscorlib">
+    <value>13</value>
+  </data>
+  <data name="&gt;&gt;panel3.Name" xml:space="preserve">
+    <value>panel3</value>
+  </data>
+  <data name="&gt;&gt;panel3.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Panel, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;panel3.Parent" xml:space="preserve">
+    <value>aboutTab</value>
+  </data>
+  <data name="&gt;&gt;panel3.ZOrder" xml:space="preserve">
+    <value>7</value>
+  </data>
   <data name="drouteStatus.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
     <value>Top, Right</value>
   </data>
@@ -1830,108 +3261,6 @@
   <data name="&gt;&gt;label5.ZOrder" xml:space="preserve">
     <value>1</value>
   </data>
-  <data name="panel3.Location" type="System.Drawing.Point, System.Drawing">
-    <value>9, 203</value>
-  </data>
-  <data name="panel3.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
-    <value>0, 8, 0, 0</value>
-  </data>
-  <data name="panel3.Padding" type="System.Windows.Forms.Padding, System.Windows.Forms">
-    <value>8, 8, 8, 8</value>
-  </data>
-  <data name="panel3.Size" type="System.Drawing.Size, System.Drawing">
-    <value>605, 36</value>
-  </data>
-  <data name="panel3.TabIndex" type="System.Int32, mscorlib">
-    <value>13</value>
-  </data>
-  <data name="&gt;&gt;panel3.Name" xml:space="preserve">
-    <value>panel3</value>
-  </data>
-  <data name="&gt;&gt;panel3.Type" xml:space="preserve">
-    <value>System.Windows.Forms.Panel, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-  </data>
-  <data name="&gt;&gt;panel3.Parent" xml:space="preserve">
-    <value>aboutTab</value>
-  </data>
-  <data name="&gt;&gt;panel3.ZOrder" xml:space="preserve">
-    <value>7</value>
-  </data>
-  <data name="aboutTab.Image" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
-    <value>
-        iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAABGdBTUEAALGPC/xhBQAAAAlwSFlzAAAO
-        vAAADrwBlbxySQAAABh0RVh0U29mdHdhcmUAUGFpbnQuTkVUIDUuMS45bG7aPgAAAqxJREFUWEe1l8uu
-        TUEQhk9ichBM3CaMiMvQCxjiBXCYCgnmYoQnwBBz1wc4hHdgcFwSJIQpObzAJ99O907tWr3W3mdvp5I/
-        Wav6r+pa3dVVvZaApSnYClwEXgF/mC7rwEvgQrHN/ibQUSSsAO/zDCWQz8Dbgi89wWl7vuF3agB7gBfJ
-        2TfgLnAKOABsA7YU+KzuNHCvcKM8Lz7zPM0AjgOfgvEP4Cqws8Htwy7gGvAz+PlYfE9ws6GEaPQY2JuN
-        NoB9wJPgz4+ZCCKSXaL45bcaDufF7eDXlRhvRyTFPf+fk1fcCf7NiZG+DpqpVVz2bNzCckk64XMeb+Fp
-        mOecOpWe1XrU3KNZ9nwH8CY4e110mZdhTtQcW3NulRaMKmZ7NmrhcrCpcqnBa+F6sFlRYdVSPLuzHrWb
-        wUmVGw1eCx7R78VmVUWtYBaZTO7DUeB3mPwXcKTB68P9YrfuSxUrXCYO4QTwsMDnPD6EM3VSXxRXwVKa
-        iZuFg8DfGICNxXqeiZuF7cDXGIAdzaaSiUM4XBJYHGqMD8G53i0awKNiqzxojA+hE4D9fKNbEEv3uLTO
-        iM4WzJOEz0IAltg8PoROEirW9EwcwiIBTBxD73CKN5lMHMIiAUwUonlKsYgB+JzH+9ApxbEZeY3KBn2Y
-        Nwk7zSi3Y1tmNmrhSnBkd8zjLexP7Xi5DsQLiXe4bNiHkwVZ34d4ITmrLg66jFW8w2XjRRGvZOOciQQv
-        il4YNyOIOPkHYHcdy0SvzOZBFbdj1pxowT2Py67vY5GTDYRBxJUwaTwdHp/M7YNcsz3+Y/jlE5OLbFjh
-        dsScUDy7FhCrmKXUel5/zXxW55ices6ruOfjZZ8lgAqvzh6XLNZxG5gdTdhYRrU9ibajbO9DR9GAdcK/
-        5NVQtodEjlxtpv4v/AMhHgQguFDm8QAAAABJRU5ErkJggg==
-</value>
-  </data>
-  <data name="aboutTab.Location" type="System.Drawing.Point, System.Drawing">
-    <value>164, 4</value>
-  </data>
-  <data name="aboutTab.Padding" type="System.Windows.Forms.Padding, System.Windows.Forms">
-    <value>6, 6, 6, 6</value>
-  </data>
-  <data name="aboutTab.Size" type="System.Drawing.Size, System.Drawing">
-    <value>623, 502</value>
-  </data>
-  <data name="aboutTab.TabIndex" type="System.Int32, mscorlib">
-    <value>3</value>
-  </data>
-  <data name="aboutTab.Text" xml:space="preserve">
-    <value>About</value>
-  </data>
-  <data name="&gt;&gt;aboutTab.Name" xml:space="preserve">
-    <value>aboutTab</value>
-  </data>
-  <data name="&gt;&gt;aboutTab.Type" xml:space="preserve">
-    <value>Droute.Ui.DrTabPage, Droute.Ui, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null</value>
-  </data>
-  <data name="&gt;&gt;aboutTab.Parent" xml:space="preserve">
-    <value>sidebar</value>
-  </data>
-  <data name="&gt;&gt;aboutTab.ZOrder" xml:space="preserve">
-    <value>3</value>
-  </data>
-  <data name="sidebar.Dock" type="System.Windows.Forms.DockStyle, System.Windows.Forms">
-    <value>Fill</value>
-  </data>
-  <data name="sidebar.Font" type="System.Drawing.Font, System.Drawing">
-    <value>Segoe UI Semibold, 9.75pt, style=Bold</value>
-  </data>
-  <data name="sidebar.ItemSize" type="System.Drawing.Size, System.Drawing">
-    <value>42, 160</value>
-  </data>
-  <data name="sidebar.Location" type="System.Drawing.Point, System.Drawing">
-    <value>4, 4</value>
-  </data>
-  <data name="sidebar.Size" type="System.Drawing.Size, System.Drawing">
-    <value>791, 510</value>
-  </data>
-  <data name="sidebar.TabIndex" type="System.Int32, mscorlib">
-    <value>0</value>
-  </data>
-  <data name="&gt;&gt;sidebar.Name" xml:space="preserve">
-    <value>sidebar</value>
-  </data>
-  <data name="&gt;&gt;sidebar.Type" xml:space="preserve">
-    <value>Droute.Ui.DrTabControl, Droute.Ui, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null</value>
-  </data>
-  <data name="&gt;&gt;sidebar.Parent" xml:space="preserve">
-    <value>$this</value>
-  </data>
-  <data name="&gt;&gt;sidebar.ZOrder" xml:space="preserve">
-    <value>0</value>
-  </data>
   <metadata name="$this.Localizable" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
     <value>True</value>
   </metadata>
@@ -1939,7 +3268,7 @@
     <value>96, 96</value>
   </data>
   <data name="$this.ClientSize" type="System.Drawing.Size, System.Drawing">
-    <value>799, 560</value>
+    <value>799, 691</value>
   </data>
   <data name="$this.Font" type="System.Drawing.Font, System.Drawing">
     <value>Segoe UI, 9.75pt</value>

@@ -118,16 +118,16 @@
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
   <data name="DiscordFolderDescription" xml:space="preserve">
-    <value>请选择 Discord 的安装目录。</value>
+    <value>请选择 Discord 安装文件夹。</value>
   </data>
   <data name="DiscordNotFoundTitle" xml:space="preserve">
     <value>未找到 Discord</value>
   </data>
   <data name="DiscordNotFoundMessage" xml:space="preserve">
-    <value>在所选文件夹中未找到 Discord。请尝试选择其他文件夹。</value>
+    <value>在此文件夹中找不到 Discord Phoenix。请选择其他文件夹。</value>
   </data>
   <data name="AboutVersion" xml:space="preserve">
-    <value>版本 {0}  —  by {1}</value>
+    <value>版本 {0} · {1}</value>
   </data>
   <data name="Installed" xml:space="preserve">
     <value>已安装</value>
@@ -139,7 +139,7 @@
     <value>无法保存系统集成设置</value>
   </data>
   <data name="ChooseInstallation" xml:space="preserve">
-    <value>请选择 Discord 安装目录</value>
+    <value>请选择 Discord 更新频道或安装文件夹</value>
   </data>
   <data name="SunbirdSaveError" xml:space="preserve">
     <value>无法保存 Sunbird 设置</value>
@@ -148,7 +148,7 @@
     <value>无法保存代理设置</value>
   </data>
   <data name="InvalidProxyHost" xml:space="preserve">
-    <value>请输入代理主机名或 IP 地址，不要包含端口。</value>
+    <value>请输入代理服务器的主机名或 IP 地址，不要添加端口号。</value>
   </data>
   <data name="InvalidProxyUser" xml:space="preserve">
     <value>请输入用户名，长度不能超过 255 字节。</value>
@@ -157,7 +157,7 @@
     <value>请输入密码，长度不能超过 255 字节。</value>
   </data>
   <data name="ProxyRestartError" xml:space="preserve">
-    <value>代理设置已保存，但无法重启 Discord</value>
+    <value>代理设置已保存，但无法重启 Discord。</value>
   </data>
   <data name="DiscordCloseTimeout" xml:space="preserve">
     <value>等待 Discord 退出超时。</value>
@@ -172,16 +172,16 @@
     <value>卸载完成</value>
   </data>
   <data name="ShortcutWarning" xml:space="preserve">
-    <value>已跳过快捷方式。{0}</value>
+    <value>无法设置快捷方式。{0}</value>
   </data>
   <data name="InstallFailed" xml:space="preserve">
-    <value>安装失败</value>
+    <value>无法安装 Droute</value>
   </data>
   <data name="RemovalFailed" xml:space="preserve">
-    <value>卸载失败</value>
+    <value>无法卸载 Droute</value>
   </data>
   <data name="ShortcutsSkipped" xml:space="preserve">
-    <value>未创建快捷方式</value>
+    <value>已跳过快捷方式设置</value>
   </data>
   <data name="TargetSaveError" xml:space="preserve">
     <value>无法保存启动设置</value>

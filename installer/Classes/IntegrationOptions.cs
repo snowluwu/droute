@@ -15,8 +15,8 @@
             var preferences = Properties.Settings.Default;
             return new IntegrationOptions
             {
-                CreateDesktopShortcut = preferences.CreateDesktopShortcut,
-                CreateStartMenuShortcut = preferences.CreateStartMenuShortcut,
+                CreateDesktopShortcut = !preferences.ReplaceDiscordShortcuts,
+                CreateStartMenuShortcut = !preferences.ReplaceDiscordShortcuts,
                 ReplaceDiscordShortcuts = preferences.ReplaceDiscordShortcuts,
                 LaunchDrunOnStartup = preferences.LaunchDrunOnStartup
             };

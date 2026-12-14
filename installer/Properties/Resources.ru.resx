@@ -118,16 +118,16 @@
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
   <data name="DiscordFolderDescription" xml:space="preserve">
-    <value>Выберите папку, в которой установлен Discord.</value>
+    <value>Выберите папку с Discord.</value>
   </data>
   <data name="DiscordNotFoundTitle" xml:space="preserve">
     <value>Discord не найден</value>
   </data>
   <data name="DiscordNotFoundMessage" xml:space="preserve">
-    <value>В выбранной папке не удалось найти Discord. Попробуйте выбрать другую папку.</value>
+    <value>В этой папке не удалось найти Discord Phoenix. Выберите другую папку.</value>
   </data>
   <data name="AboutVersion" xml:space="preserve">
-    <value>Версия {0}  —  by {1}</value>
+    <value>Версия {0} · {1}</value>
   </data>
   <data name="Installed" xml:space="preserve">
     <value>Установлен</value>
@@ -139,7 +139,7 @@
     <value>Не удалось сохранить настройки интеграции</value>
   </data>
   <data name="ChooseInstallation" xml:space="preserve">
-    <value>Выберите установку Discord</value>
+    <value>Выберите канал обновлений или папку Discord</value>
   </data>
   <data name="SunbirdSaveError" xml:space="preserve">
     <value>Не удалось сохранить настройки Sunbird</value>
@@ -148,7 +148,7 @@
     <value>Не удалось сохранить настройки прокси</value>
   </data>
   <data name="InvalidProxyHost" xml:space="preserve">
-    <value>Укажите имя хоста или IP-адрес прокси без порта.</value>
+    <value>Введите адрес прокси без порта. Укажите доменное имя или IP-адрес.</value>
   </data>
   <data name="InvalidProxyUser" xml:space="preserve">
     <value>Введите имя пользователя длиной до 255 байт.</value>
@@ -157,7 +157,7 @@
     <value>Введите пароль длиной до 255 байт.</value>
   </data>
   <data name="ProxyRestartError" xml:space="preserve">
-    <value>Прокси сохранён, но перезапустить Discord не удалось</value>
+    <value>Настройки прокси сохранены, но перезапустить Discord не удалось.</value>
   </data>
   <data name="DiscordCloseTimeout" xml:space="preserve">
     <value>Discord не успел завершить работу.</value>
@@ -172,7 +172,7 @@
     <value>Удаление завершено</value>
   </data>
   <data name="ShortcutWarning" xml:space="preserve">
-    <value>Ярлыки не созданы. {0}</value>
+    <value>Не удалось настроить ярлыки. {0}</value>
   </data>
   <data name="InstallFailed" xml:space="preserve">
     <value>Не удалось установить Droute</value>
@@ -181,7 +181,7 @@
     <value>Не удалось удалить Droute</value>
   </data>
   <data name="ShortcutsSkipped" xml:space="preserve">
-    <value>Ярлыки не созданы</value>
+    <value>Настройка ярлыков пропущена</value>
   </data>
   <data name="TargetSaveError" xml:space="preserve">
     <value>Не удалось сохранить настройки запуска</value>
@@ -196,6 +196,6 @@
     <value>Не удалось закрыть Discord</value>
   </data>
   <data name="InstallationPreferenceSaveError" xml:space="preserve">
-    <value>Не удалось сохранить настройку установки</value>
+    <value>Не удалось сохранить параметры установки</value>
   </data>
 </root>

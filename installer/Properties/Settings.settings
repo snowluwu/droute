@@ -2,12 +2,6 @@
 <SettingsFile xmlns="http://schemas.microsoft.com/VisualStudio/2004/01/settings" CurrentProfile="(Default)" GeneratedClassNamespace="Droute.Installer.Properties" GeneratedClassName="Settings">
   <Profiles />
   <Settings>
-    <Setting Name="CreateDesktopShortcut" Type="System.Boolean" Scope="User">
-      <Value Profile="(Default)">True</Value>
-    </Setting>
-    <Setting Name="CreateStartMenuShortcut" Type="System.Boolean" Scope="User">
-      <Value Profile="(Default)">True</Value>
-    </Setting>
     <Setting Name="ReplaceDiscordShortcuts" Type="System.Boolean" Scope="User">
       <Value Profile="(Default)">False</Value>
     </Setting>
@@ -22,9 +16,6 @@
     </Setting>
     <Setting Name="SelectedDiscordBranch" Type="System.String" Scope="User">
       <Value Profile="(Default)">Stable</Value>
-    </Setting>
-    <Setting Name="InterfaceLanguage" Type="System.String" Scope="User">
-      <Value Profile="(Default)" />
     </Setting>
   </Settings>
 </SettingsFile>

@@ -37,7 +37,16 @@
             this.statusDot = new System.Windows.Forms.Label();
             this.sidebar = new Droute.Ui.DrTabControl();
             this.discordTab = new Droute.Ui.DrTabPage();
+            this.migrationAlertPanel = new System.Windows.Forms.Panel();
+            this.pictureBox2 = new System.Windows.Forms.PictureBox();
+            this.migrationTitle = new System.Windows.Forms.Label();
+            this.migrationDescription = new System.Windows.Forms.Label();
+            this.migrationLink = new System.Windows.Forms.LinkLabel();
             this.discordInstallationGroup = new Droute.Ui.DrGroupBox();
+            this.fixElectronFallback = new Droute.Ui.DrCheckBox();
+            this.label2 = new System.Windows.Forms.Label();
+            this.restartDiscordBeforeChanges = new Droute.Ui.DrCheckBox();
+            this.label1 = new System.Windows.Forms.Label();
             this.includeSunbird = new Droute.Ui.DrCheckBox();
             this.label3 = new System.Windows.Forms.Label();
             this.customTarget = new Droute.Ui.DrRadioButton();
@@ -60,12 +69,11 @@
             this.proxyAuthentication = new Droute.Ui.DrCheckBox();
             this.integrationTab = new Droute.Ui.DrTabPage();
             this.integrationGroup = new Droute.Ui.DrGroupBox();
-            this.patchDiscordShortcuts = new Droute.Ui.DrCheckBox();
+            this.replaceDiscordShortcuts = new Droute.Ui.DrRadioButton();
             this.label10 = new System.Windows.Forms.Label();
             this.launchDrunOnStartup = new Droute.Ui.DrCheckBox();
             this.label9 = new System.Windows.Forms.Label();
-            this.startMenuShortcut = new Droute.Ui.DrCheckBox();
-            this.desktopShortcut = new Droute.Ui.DrCheckBox();
+            this.createShortcuts = new Droute.Ui.DrRadioButton();
             this.aboutTab = new Droute.Ui.DrTabPage();
             this.aboutDescription = new System.Windows.Forms.Label();
             this.projectButton = new Droute.Ui.DrButton();
@@ -77,13 +85,16 @@
             this.panel3 = new System.Windows.Forms.Panel();
             this.drouteStatus = new System.Windows.Forms.Label();
             this.label5 = new System.Windows.Forms.Label();
-            this.label1 = new System.Windows.Forms.Label();
-            this.restartDiscordBeforeChanges = new Droute.Ui.DrCheckBox();
-            this.label2 = new System.Windows.Forms.Label();
+            this.integrationAlertPanel = new System.Windows.Forms.Panel();
+            this.pictureBox3 = new System.Windows.Forms.PictureBox();
+            this.integrationAlertTitle = new System.Windows.Forms.Label();
+            this.integrationAlertDescription = new System.Windows.Forms.Label();
             this.panel1.SuspendLayout();
             this.panel2.SuspendLayout();
             this.sidebar.SuspendLayout();
             this.discordTab.SuspendLayout();
+            this.migrationAlertPanel.SuspendLayout();
+            ((System.ComponentModel.ISupportInitialize)(this.pictureBox2)).BeginInit();
             this.discordInstallationGroup.SuspendLayout();
             this.proxyTab.SuspendLayout();
             this.proxyGroup.SuspendLayout();
@@ -93,6 +104,8 @@
             this.aboutTab.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox1)).BeginInit();
             this.panel3.SuspendLayout();
+            this.integrationAlertPanel.SuspendLayout();
+            ((System.ComponentModel.ISupportInitialize)(this.pictureBox3)).BeginInit();
             this.SuspendLayout();
             // 
             // panel1
@@ -173,16 +186,55 @@
             // discordTab
             // 
             this.discordTab.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(41)))), ((int)(((byte)(43)))), ((int)(((byte)(48)))));
+            this.discordTab.Controls.Add(this.migrationAlertPanel);
             this.discordTab.Controls.Add(this.discordInstallationGroup);
             this.discordTab.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(242)))), ((int)(((byte)(243)))), ((int)(((byte)(245)))));
             this.discordTab.Image = ((System.Drawing.Image)(resources.GetObject("discordTab.Image")));
             resources.ApplyResources(this.discordTab, "discordTab");
             this.discordTab.Name = "discordTab";
             // 
+            // migrationAlertPanel
+            // 
+            resources.ApplyResources(this.migrationAlertPanel, "migrationAlertPanel");
+            this.migrationAlertPanel.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
+            this.migrationAlertPanel.Controls.Add(this.pictureBox2);
+            this.migrationAlertPanel.Controls.Add(this.migrationTitle);
+            this.migrationAlertPanel.Controls.Add(this.migrationDescription);
+            this.migrationAlertPanel.Controls.Add(this.migrationLink);
+            this.migrationAlertPanel.Name = "migrationAlertPanel";
+            // 
+            // pictureBox2
+            // 
+            resources.ApplyResources(this.pictureBox2, "pictureBox2");
+            this.pictureBox2.Name = "pictureBox2";
+            this.pictureBox2.TabStop = false;
+            // 
+            // migrationTitle
+            // 
+            resources.ApplyResources(this.migrationTitle, "migrationTitle");
+            this.migrationTitle.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(242)))), ((int)(((byte)(243)))), ((int)(((byte)(245)))));
+            this.migrationTitle.Name = "migrationTitle";
+            // 
+            // migrationDescription
+            // 
+            this.migrationDescription.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(196)))), ((int)(((byte)(200)))), ((int)(((byte)(209)))));
+            resources.ApplyResources(this.migrationDescription, "migrationDescription");
+            this.migrationDescription.Name = "migrationDescription";
+            // 
+            // migrationLink
+            // 
+            this.migrationLink.ActiveLinkColor = System.Drawing.Color.FromArgb(((int)(((byte)(185)))), ((int)(((byte)(200)))), ((int)(((byte)(255)))));
+            this.migrationLink.LinkColor = System.Drawing.Color.FromArgb(((int)(((byte)(135)))), ((int)(((byte)(160)))), ((int)(((byte)(255)))));
+            resources.ApplyResources(this.migrationLink, "migrationLink");
+            this.migrationLink.Name = "migrationLink";
+            this.migrationLink.TabStop = true;
+            this.migrationLink.LinkClicked += new System.Windows.Forms.LinkLabelLinkClickedEventHandler(this.migrationLink_LinkClicked);
+            // 
             // discordInstallationGroup
             // 
             resources.ApplyResources(this.discordInstallationGroup, "discordInstallationGroup");
             this.discordInstallationGroup.BackColor = System.Drawing.Color.Transparent;
+            this.discordInstallationGroup.Controls.Add(this.fixElectronFallback);
             this.discordInstallationGroup.Controls.Add(this.label2);
             this.discordInstallationGroup.Controls.Add(this.restartDiscordBeforeChanges);
             this.discordInstallationGroup.Controls.Add(this.label1);
@@ -198,6 +250,38 @@
             this.discordInstallationGroup.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(242)))), ((int)(((byte)(243)))), ((int)(((byte)(245)))));
             this.discordInstallationGroup.Name = "discordInstallationGroup";
             this.discordInstallationGroup.TabStop = false;
+            // 
+            // fixElectronFallback
+            // 
+            this.fixElectronFallback.BackColor = System.Drawing.Color.Transparent;
+            this.fixElectronFallback.Checked = true;
+            this.fixElectronFallback.CheckState = System.Windows.Forms.CheckState.Checked;
+            resources.ApplyResources(this.fixElectronFallback, "fixElectronFallback");
+            this.fixElectronFallback.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(242)))), ((int)(((byte)(243)))), ((int)(((byte)(245)))));
+            this.fixElectronFallback.Name = "fixElectronFallback";
+            this.fixElectronFallback.UseVisualStyleBackColor = false;
+            this.fixElectronFallback.CheckedChanged += new System.EventHandler(this.fixElectronFallback_CheckedChanged);
+            // 
+            // label2
+            // 
+            resources.ApplyResources(this.label2, "label2");
+            this.label2.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(221)))), ((int)(((byte)(221)))), ((int)(((byte)(221)))));
+            this.label2.Name = "label2";
+            // 
+            // restartDiscordBeforeChanges
+            // 
+            this.restartDiscordBeforeChanges.BackColor = System.Drawing.Color.Transparent;
+            resources.ApplyResources(this.restartDiscordBeforeChanges, "restartDiscordBeforeChanges");
+            this.restartDiscordBeforeChanges.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(242)))), ((int)(((byte)(243)))), ((int)(((byte)(245)))));
+            this.restartDiscordBeforeChanges.Name = "restartDiscordBeforeChanges";
+            this.restartDiscordBeforeChanges.UseVisualStyleBackColor = false;
+            this.restartDiscordBeforeChanges.CheckedChanged += new System.EventHandler(this.restartDiscordBeforeChanges_CheckedChanged);
+            // 
+            // label1
+            // 
+            resources.ApplyResources(this.label1, "label1");
+            this.label1.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(221)))), ((int)(((byte)(221)))), ((int)(((byte)(221)))));
+            this.label1.Name = "label1";
             // 
             // includeSunbird
             // 
@@ -406,6 +490,7 @@
             // integrationTab
             // 
             this.integrationTab.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(41)))), ((int)(((byte)(43)))), ((int)(((byte)(48)))));
+            this.integrationTab.Controls.Add(this.integrationAlertPanel);
             this.integrationTab.Controls.Add(this.integrationGroup);
             this.integrationTab.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(242)))), ((int)(((byte)(243)))), ((int)(((byte)(245)))));
             this.integrationTab.Image = ((System.Drawing.Image)(resources.GetObject("integrationTab.Image")));
@@ -416,24 +501,23 @@
             // 
             resources.ApplyResources(this.integrationGroup, "integrationGroup");
             this.integrationGroup.BackColor = System.Drawing.Color.Transparent;
-            this.integrationGroup.Controls.Add(this.patchDiscordShortcuts);
+            this.integrationGroup.Controls.Add(this.replaceDiscordShortcuts);
             this.integrationGroup.Controls.Add(this.label10);
             this.integrationGroup.Controls.Add(this.launchDrunOnStartup);
             this.integrationGroup.Controls.Add(this.label9);
-            this.integrationGroup.Controls.Add(this.startMenuShortcut);
-            this.integrationGroup.Controls.Add(this.desktopShortcut);
+            this.integrationGroup.Controls.Add(this.createShortcuts);
             this.integrationGroup.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(242)))), ((int)(((byte)(243)))), ((int)(((byte)(245)))));
             this.integrationGroup.Name = "integrationGroup";
             this.integrationGroup.TabStop = false;
             // 
-            // patchDiscordShortcuts
+            // replaceDiscordShortcuts
             // 
-            resources.ApplyResources(this.patchDiscordShortcuts, "patchDiscordShortcuts");
-            this.patchDiscordShortcuts.BackColor = System.Drawing.Color.Transparent;
-            this.patchDiscordShortcuts.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(242)))), ((int)(((byte)(243)))), ((int)(((byte)(245)))));
-            this.patchDiscordShortcuts.Name = "patchDiscordShortcuts";
-            this.patchDiscordShortcuts.UseVisualStyleBackColor = false;
-            this.patchDiscordShortcuts.CheckedChanged += new System.EventHandler(this.patchDiscordShortcuts_CheckedChanged);
+            resources.ApplyResources(this.replaceDiscordShortcuts, "replaceDiscordShortcuts");
+            this.replaceDiscordShortcuts.BackColor = System.Drawing.Color.Transparent;
+            this.replaceDiscordShortcuts.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(242)))), ((int)(((byte)(243)))), ((int)(((byte)(245)))));
+            this.replaceDiscordShortcuts.Name = "replaceDiscordShortcuts";
+            this.replaceDiscordShortcuts.UseVisualStyleBackColor = false;
+            this.replaceDiscordShortcuts.CheckedChanged += new System.EventHandler(this.replaceDiscordShortcuts_CheckedChanged);
             // 
             // label10
             // 
@@ -456,27 +540,15 @@
             this.label9.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(221)))), ((int)(((byte)(221)))), ((int)(((byte)(221)))));
             this.label9.Name = "label9";
             // 
-            // startMenuShortcut
+            // createShortcuts
             // 
-            resources.ApplyResources(this.startMenuShortcut, "startMenuShortcut");
-            this.startMenuShortcut.BackColor = System.Drawing.Color.Transparent;
-            this.startMenuShortcut.Checked = true;
-            this.startMenuShortcut.CheckState = System.Windows.Forms.CheckState.Checked;
-            this.startMenuShortcut.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(242)))), ((int)(((byte)(243)))), ((int)(((byte)(245)))));
-            this.startMenuShortcut.Name = "startMenuShortcut";
-            this.startMenuShortcut.UseVisualStyleBackColor = false;
-            this.startMenuShortcut.CheckedChanged += new System.EventHandler(this.startMenuShortcut_CheckedChanged);
-            // 
-            // desktopShortcut
-            // 
-            resources.ApplyResources(this.desktopShortcut, "desktopShortcut");
-            this.desktopShortcut.BackColor = System.Drawing.Color.Transparent;
-            this.desktopShortcut.Checked = true;
-            this.desktopShortcut.CheckState = System.Windows.Forms.CheckState.Checked;
-            this.desktopShortcut.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(242)))), ((int)(((byte)(243)))), ((int)(((byte)(245)))));
-            this.desktopShortcut.Name = "desktopShortcut";
-            this.desktopShortcut.UseVisualStyleBackColor = false;
-            this.desktopShortcut.CheckedChanged += new System.EventHandler(this.desktopShortcut_CheckedChanged);
+            resources.ApplyResources(this.createShortcuts, "createShortcuts");
+            this.createShortcuts.BackColor = System.Drawing.Color.Transparent;
+            this.createShortcuts.Checked = true;
+            this.createShortcuts.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(242)))), ((int)(((byte)(243)))), ((int)(((byte)(245)))));
+            this.createShortcuts.Name = "createShortcuts";
+            this.createShortcuts.TabStop = true;
+            this.createShortcuts.UseVisualStyleBackColor = false;
             // 
             // aboutTab
             // 
@@ -586,26 +658,32 @@
             this.label5.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(242)))), ((int)(((byte)(242)))), ((int)(((byte)(242)))));
             this.label5.Name = "label5";
             // 
-            // label1
+            // integrationAlertPanel
             // 
-            resources.ApplyResources(this.label1, "label1");
-            this.label1.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(221)))), ((int)(((byte)(221)))), ((int)(((byte)(221)))));
-            this.label1.Name = "label1";
+            resources.ApplyResources(this.integrationAlertPanel, "integrationAlertPanel");
+            this.integrationAlertPanel.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
+            this.integrationAlertPanel.Controls.Add(this.pictureBox3);
+            this.integrationAlertPanel.Controls.Add(this.integrationAlertTitle);
+            this.integrationAlertPanel.Controls.Add(this.integrationAlertDescription);
+            this.integrationAlertPanel.Name = "integrationAlertPanel";
             // 
-            // restartDiscordBeforeChanges
+            // pictureBox3
             // 
-            this.restartDiscordBeforeChanges.BackColor = System.Drawing.Color.Transparent;
-            resources.ApplyResources(this.restartDiscordBeforeChanges, "restartDiscordBeforeChanges");
-            this.restartDiscordBeforeChanges.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(242)))), ((int)(((byte)(243)))), ((int)(((byte)(245)))));
-            this.restartDiscordBeforeChanges.Name = "restartDiscordBeforeChanges";
-            this.restartDiscordBeforeChanges.UseVisualStyleBackColor = false;
-            this.restartDiscordBeforeChanges.CheckedChanged += new System.EventHandler(this.restartDiscordBeforeChanges_CheckedChanged);
+            resources.ApplyResources(this.pictureBox3, "pictureBox3");
+            this.pictureBox3.Name = "pictureBox3";
+            this.pictureBox3.TabStop = false;
             // 
-            // label2
+            // integrationAlertTitle
             // 
-            resources.ApplyResources(this.label2, "label2");
-            this.label2.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(221)))), ((int)(((byte)(221)))), ((int)(((byte)(221)))));
-            this.label2.Name = "label2";
+            resources.ApplyResources(this.integrationAlertTitle, "integrationAlertTitle");
+            this.integrationAlertTitle.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(242)))), ((int)(((byte)(243)))), ((int)(((byte)(245)))));
+            this.integrationAlertTitle.Name = "integrationAlertTitle";
+            // 
+            // integrationAlertDescription
+            // 
+            this.integrationAlertDescription.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(196)))), ((int)(((byte)(200)))), ((int)(((byte)(209)))));
+            resources.ApplyResources(this.integrationAlertDescription, "integrationAlertDescription");
+            this.integrationAlertDescription.Name = "integrationAlertDescription";
             // 
             // MainForm
             // 
@@ -623,6 +701,8 @@
             this.panel2.ResumeLayout(false);
             this.sidebar.ResumeLayout(false);
             this.discordTab.ResumeLayout(false);
+            this.migrationAlertPanel.ResumeLayout(false);
+            ((System.ComponentModel.ISupportInitialize)(this.pictureBox2)).EndInit();
             this.discordInstallationGroup.ResumeLayout(false);
             this.discordInstallationGroup.PerformLayout();
             this.proxyTab.ResumeLayout(false);
@@ -637,6 +717,8 @@
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox1)).EndInit();
             this.panel3.ResumeLayout(false);
             this.panel3.PerformLayout();
+            this.integrationAlertPanel.ResumeLayout(false);
+            ((System.ComponentModel.ISupportInitialize)(this.pictureBox3)).EndInit();
             this.ResumeLayout(false);
 
         }
@@ -682,17 +764,26 @@
         private System.Windows.Forms.Label label5;
         private Ui.DrCheckBox includeSunbird;
         private Ui.DrGroupBox integrationGroup;
-        private Ui.DrCheckBox desktopShortcut;
+        private Ui.DrRadioButton createShortcuts;
         private Ui.DrCheckBox launchDrunOnStartup;
-        private Ui.DrCheckBox startMenuShortcut;
         private System.Windows.Forms.Label label9;
         private System.Windows.Forms.Label label10;
-        private Ui.DrCheckBox patchDiscordShortcuts;
+        private Ui.DrRadioButton replaceDiscordShortcuts;
         private System.Windows.Forms.PictureBox pictureBox1;
         private System.Windows.Forms.Label aboutTitle;
         private System.Windows.Forms.Label aboutVersion;
         private System.Windows.Forms.Label label1;
         private Ui.DrCheckBox restartDiscordBeforeChanges;
         private System.Windows.Forms.Label label2;
+        private System.Windows.Forms.Label migrationTitle;
+        private System.Windows.Forms.Label migrationDescription;
+        private System.Windows.Forms.LinkLabel migrationLink;
+        private System.Windows.Forms.Panel migrationAlertPanel;
+        private System.Windows.Forms.PictureBox pictureBox2;
+        private Ui.DrCheckBox fixElectronFallback;
+        private System.Windows.Forms.Panel integrationAlertPanel;
+        private System.Windows.Forms.PictureBox pictureBox3;
+        private System.Windows.Forms.Label integrationAlertTitle;
+        private System.Windows.Forms.Label integrationAlertDescription;
     }
 }

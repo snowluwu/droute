@@ -99,48 +99,40 @@ namespace Droute.Installer.Forms
         private void LoadInstallationPreferences()
         {
             var preferences = Properties.Settings.Default;
-            desktopShortcut.Checked = preferences.CreateDesktopShortcut;
-            startMenuShortcut.Checked = preferences.CreateStartMenuShortcut;
-            patchDiscordShortcuts.Checked = preferences.ReplaceDiscordShortcuts;
+            createShortcuts.Checked = !preferences.ReplaceDiscordShortcuts;
+            replaceDiscordShortcuts.Checked = preferences.ReplaceDiscordShortcuts;
             launchDrunOnStartup.Checked = preferences.LaunchDrunOnStartup;
             restartDiscordBeforeChanges.Checked = preferences.ManageDiscordDuringPatch;
         }
 
         private void restartDiscordBeforeChanges_CheckedChanged(object sender, EventArgs e)
-            => SavePreference(restartDiscordBeforeChanges, nameof(Properties.Settings.ManageDiscordDuringPatch));
+            => SavePreference(restartDiscordBeforeChanges.Checked, nameof(Properties.Settings.ManageDiscordDuringPatch));
 
-        private void desktopShortcut_CheckedChanged(object sender, EventArgs e)
-            => SavePreference(desktopShortcut, nameof(Properties.Settings.CreateDesktopShortcut));
-
-        private void startMenuShortcut_CheckedChanged(object sender, EventArgs e)
-            => SavePreference(startMenuShortcut, nameof(Properties.Settings.CreateStartMenuShortcut));
-
-        private void patchDiscordShortcuts_CheckedChanged(object sender, EventArgs e)
-            => SavePreference(patchDiscordShortcuts, nameof(Properties.Settings.ReplaceDiscordShortcuts));
+        private void replaceDiscordShortcuts_CheckedChanged(object sender, EventArgs e)
+            => SavePreference(replaceDiscordShortcuts.Checked, nameof(Properties.Settings.ReplaceDiscordShortcuts));
 
         private void launchDrunOnStartup_CheckedChanged(object sender, EventArgs e)
-            => SavePreference(launchDrunOnStartup, nameof(Properties.Settings.LaunchDrunOnStartup));
+            => SavePreference(launchDrunOnStartup.Checked, nameof(Properties.Settings.LaunchDrunOnStartup));
 
         /// <summary>
         /// Saves only the changed preference and restores its previous value if saving fails.
         /// </summary>
-        private void SavePreference(CheckBox checkBox, string name)
+        private void SavePreference(bool value, string name)
         {
             var preferences = Properties.Settings.Default;
             bool previous = (bool)preferences[name];
-            if (previous == checkBox.Checked)
+
+            if (previous == value)
                 return;
 
-            preferences[name] = checkBox.Checked;
-            try
-            {
-                preferences.Save();
-            }
+            preferences[name] = value;
+
+            try { preferences.Save(); }
             catch (Exception ex) when (ex is System.Configuration.ConfigurationErrorsException ||
                 ex is IOException || ex is UnauthorizedAccessException || ex is System.Security.SecurityException)
             {
                 preferences[name] = previous;
-                checkBox.Checked = previous;
+                LoadInstallationPreferences();
                 SetStatus(Status.Error, name == nameof(Properties.Settings.ManageDiscordDuringPatch)
                     ? Resources.InstallationPreferenceSaveError : Resources.IntegrationSaveError, ex.Message);
             }
@@ -148,6 +140,7 @@ namespace Droute.Installer.Forms
 
         private void installButton_Click(object sender, EventArgs e)
         {
+            UpdateSunbirdAvailability();
             var discord = ResolveDiscord(settings);
             if (discord == null)
             {
@@ -238,8 +231,7 @@ namespace Droute.Installer.Forms
         /// </summary>
         private void LoadDiscordSettings(Settings saved)
         {
-            includeSunbird.Checked = saved.UseSunbird;
-            UpdateSunbirdAvailability();
+            fixElectronFallback.Checked = saved.FixElectronFallback;
             discordBranches.Items.Clear();
             foreach (DiscordBranch branch in Enum.GetValues(typeof(DiscordBranch)))
             {
@@ -260,6 +252,7 @@ namespace Droute.Installer.Forms
 
             // CheckedChanged can fire while the initial selection is being restored.
             settings = saved;
+            UpdateSunbirdAvailability();
             UpdateLaunchTarget();
         }
 
@@ -271,7 +264,14 @@ namespace Droute.Installer.Forms
         }
 
         private void UpdateSunbirdAvailability()
-            => includeSunbird.Enabled = File.Exists(Installation.SunbirdPath);
+        {
+            bool available = File.Exists(Installation.SunbirdPath);
+            includeSunbird.Enabled = available;
+            includeSunbird.Checked = available && settings.UseSunbird;
+
+            if (!available && settings.UseSunbird)
+                SaveSunbirdPreference(false);
+        }
 
         private void standardTarget_CheckedChanged(object sender, EventArgs e)
         {
@@ -285,18 +285,42 @@ namespace Droute.Installer.Forms
                 UpdateLaunchTarget();
         }
 
+        private void fixElectronFallback_CheckedChanged(object sender, EventArgs e)
+        {
+            if (settings == null || fixElectronFallback.Checked == settings.FixElectronFallback)
+                return;
+
+            try { settings.SaveFixElectronFallback(fixElectronFallback.Checked); }
+            catch (Exception ex) when (ex is IOException || ex is UnauthorizedAccessException || ex is System.Security.SecurityException)
+            {
+                fixElectronFallback.Checked = settings.FixElectronFallback;
+                SetStatus(Status.Error, Resources.TargetSaveError, ex.Message);
+            }
+        }
+
         /// <summary>
         /// Applies the Sunbird preference to the next launch for any target.
         /// </summary>
         private void includeSunbird_CheckedChanged(object sender, EventArgs e)
         {
-            if (settings == null || includeSunbird.Checked == settings.UseSunbird)
+            if (settings == null || !includeSunbird.Enabled || includeSunbird.Checked == settings.UseSunbird)
                 return;
 
-            try { settings.SaveSunbird(includeSunbird.Checked); }
+            if (includeSunbird.Checked && !File.Exists(Installation.SunbirdPath))
+            {
+                UpdateSunbirdAvailability();
+                return;
+            }
+
+            SaveSunbirdPreference(includeSunbird.Checked);
+        }
+
+        private void SaveSunbirdPreference(bool enabled)
+        {
+            try { settings.SaveSunbird(enabled); }
             catch (Exception ex) when (ex is IOException || ex is UnauthorizedAccessException || ex is System.Security.SecurityException)
             {
-                includeSunbird.Checked = settings.UseSunbird;
+                includeSunbird.Checked = includeSunbird.Enabled && settings.UseSunbird;
                 SetStatus(Status.Error, Resources.SunbirdSaveError, ex.Message);
             }
         }
@@ -596,28 +620,25 @@ namespace Droute.Installer.Forms
             })) { }
         }
 
+        private void migrationLink_LinkClicked(object sender, LinkLabelLinkClickedEventArgs e)
+            => OpenWebPage("https://github.com/snowluwu/droute/blob/phoenix/MIGRATION.md");
+
         private void projectButton_Click(object sender, EventArgs e)
-            => OpenProjectPage("https://github.com/snowluwu/droute");
+            => OpenWebPage("https://github.com/snowluwu/droute");
 
         private void releasesButton_Click(object sender, EventArgs e)
-            => OpenProjectPage("https://github.com/snowluwu/droute/releases");
+            => OpenWebPage("https://github.com/snowluwu/droute/releases");
 
         private void licenseButton_Click(object sender, EventArgs e)
-            => OpenProjectPage("https://github.com/snowluwu/droute/blob/HEAD/LICENSE");
+            => OpenWebPage("https://github.com/snowluwu/droute/blob/HEAD/LICENSE");
 
         /// <summary>
         /// Opens an About link in the default browser.
         /// </summary>
-        private void OpenProjectPage(string url)
+        private void OpenWebPage(string url)
         {
-            try
-            {
-                Process.Start(new ProcessStartInfo(url) { UseShellExecute = true })?.Dispose();
-            }
-            catch (Exception ex) when (ex is Win32Exception || ex is InvalidOperationException)
-            {
-                SetStatus(Status.Warning, Resources.LinkOpenError, url + Environment.NewLine + ex.Message);
-            }
+            try { Process.Start(new ProcessStartInfo(url) { UseShellExecute = true })?.Dispose(); }
+            catch (Exception ex) when (ex is Win32Exception || ex is InvalidOperationException) { SetStatus(Status.Warning, Resources.LinkOpenError, url + Environment.NewLine + ex.Message); }
         }
 
         /// <summary>

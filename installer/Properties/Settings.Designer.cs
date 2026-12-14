@@ -25,22 +25,6 @@ namespace Droute.Installer.Properties {
         
         [global::System.Configuration.UserScopedSettingAttribute()]
         [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
-        [global::System.Configuration.DefaultSettingValueAttribute("True")]
-        public bool CreateDesktopShortcut {
-            get { return (bool)this["CreateDesktopShortcut"]; }
-            set { this["CreateDesktopShortcut"] = value; }
-        }
-
-        [global::System.Configuration.UserScopedSettingAttribute()]
-        [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
-        [global::System.Configuration.DefaultSettingValueAttribute("True")]
-        public bool CreateStartMenuShortcut {
-            get { return (bool)this["CreateStartMenuShortcut"]; }
-            set { this["CreateStartMenuShortcut"] = value; }
-        }
-
-        [global::System.Configuration.UserScopedSettingAttribute()]
-        [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
         [global::System.Configuration.DefaultSettingValueAttribute("False")]
         public bool ReplaceDiscordShortcuts {
             get { return (bool)this["ReplaceDiscordShortcuts"]; }
@@ -88,18 +72,6 @@ namespace Droute.Installer.Properties {
             }
             set {
                 this["SelectedDiscordBranch"] = value;
-            }
-        }
-        
-        [global::System.Configuration.UserScopedSettingAttribute()]
-        [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
-        [global::System.Configuration.DefaultSettingValueAttribute("")]
-        public string InterfaceLanguage {
-            get {
-                return ((string)(this["InterfaceLanguage"]));
-            }
-            set {
-                this["InterfaceLanguage"] = value;
             }
         }
     }
