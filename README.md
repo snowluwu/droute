@@ -9,12 +9,16 @@
 </p>
 
 > [!IMPORTANT]
-> **🔥 Droute Phoenix is here!**
+> **🔥 Droute for Discord Phoenix is here!**
 >
-> Development of Droute is moving to the `phoenix` branch. As of version `3.0.0`, support for this Electron version has been removed (please use version `2.3.x` instead).
-> The first release candidate is available for testing.
+> Droute 3.x supports **Discord Phoenix only**. If you use the Electron
+> version of Discord, continue using Droute 2.3.x.
 >
-> [Download 3.0.0-rc.1](https://github.com/snowluwu/droute/releases/tag/3.0.0-rc.1) or [Explore Phoenix](https://github.com/snowluwu/droute/tree/phoenix)
+> Droute 3.x is currently available as a release candidate for testing.
+> Its development takes place in the [`phoenix` branch](https://github.com/snowluwu/droute/tree/phoenix).
+>
+> [Download Droute 3.x](https://github.com/snowluwu/droute/releases/) ||
+> [Read the migration guide](https://github.com/snowluwu/droute/blob/phoenix/MIGRATION.md)
 
 **Droute** adds SOCKS5 proxy support to the Discord Desktop Client on Windows for chat, media, voice calls and screen sharing.
 
