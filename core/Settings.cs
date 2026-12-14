@@ -19,6 +19,7 @@ namespace Droute.Core
 
         public LogLevel LogLevel { get; set; } = LogLevel.Info;
 
+        public bool FixElectronFallback { get; set; } = true;
         public bool UseSunbird { get; set; }
         public LaunchTarget LaunchTarget { get; set; } = LaunchTarget.Standard;
         public DiscordBranch DiscordBranch { get; set; } = DiscordBranch.Stable;
@@ -45,7 +46,9 @@ namespace Droute.Core
                 settings.ConnectTimeout = Read(proxy, nameof(ConnectTimeout), settings.ConnectTimeout);
                 settings.ReconnectInterval = Read(proxy, nameof(ReconnectInterval), settings.ReconnectInterval);
 
-                settings.UseSunbird = Read(launcher, nameof(UseSunbird), 0) != 0;
+                settings.FixElectronFallback = ReadFlag(launcher, nameof(FixElectronFallback), settings.FixElectronFallback);
+                settings.UseSunbird = ReadFlag(launcher, nameof(UseSunbird), settings.UseSunbird);
+
                 int target = Read(launcher, nameof(LaunchTarget), (int)settings.LaunchTarget);
                 if (Enum.IsDefined(typeof(LaunchTarget), target))
                     settings.LaunchTarget = (LaunchTarget)target;
@@ -54,6 +57,9 @@ namespace Droute.Core
             }
             return settings;
         }
+
+        private static bool ReadFlag(RegistryKey key, string name, bool fallback)
+            => Read(key, name, fallback ? 1 : 0) != 0;
 
         private static T Read<T>(RegistryKey key, string name, T fallback)
         {
@@ -77,25 +83,24 @@ namespace Droute.Core
             using (var launcher = root.CreateSubKey("launcher"))
             {
                 WriteProxy(root, proxy);
-                WriteSunbird(launcher, UseSunbird);
+                launcher.SetValue(nameof(UseSunbird), UseSunbird ? 1 : 0);
+                launcher.SetValue(nameof(FixElectronFallback), FixElectronFallback ? 1 : 0);
                 WriteLaunchTarget(launcher);
             }
         }
 
-        /// <summary>
-        /// Saves the Sunbird preference independently of the selected Discord installation.
-        /// </summary>
         public void SaveSunbird(bool enabled)
+            => UseSunbird = SaveLauncherFlag(nameof(UseSunbird), enabled);
+
+        public void SaveFixElectronFallback(bool enabled)
+            => FixElectronFallback = SaveLauncherFlag(nameof(FixElectronFallback), enabled);
+
+        private static bool SaveLauncherFlag(string name, bool enabled)
         {
             using (var launcher = Registry.CurrentUser.CreateSubKey(RegistryPath + @"\launcher"))
-                WriteSunbird(launcher, enabled);
+                launcher.SetValue(name, enabled ? 1 : 0);
 
-            UseSunbird = enabled;
-        }
-
-        private static void WriteSunbird(RegistryKey launcher, bool enabled)
-        {
-            launcher.SetValue(nameof(UseSunbird), enabled ? 1 : 0, RegistryValueKind.DWord);
+            return enabled;
         }
 
         public void SaveLaunchTarget()

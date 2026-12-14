@@ -20,13 +20,32 @@ namespace Droute.Launcher
                 var settings = Settings.Load();
 
                 Logger.Info($"event=launcher.target target={settings.LaunchTarget} sunbird={settings.UseSunbird}");
-                return Startup.Run(Discord.Resolve(settings), settings.UseSunbird);
+                var discord = Discord.Resolve(settings);
+                if (settings.FixElectronFallback)
+                    ResetFailedStarts(discord);
+
+                return Startup.Run(discord, settings.UseSunbird);
             }
             catch (Exception ex)
             {
                 Logger.Error($"event=launcher.failed exception={ex}");
                 MessageBox.Show(ex.Message, "Discord Droute", MessageBoxButtons.OK, MessageBoxIcon.Error);
                 return 1;
+            }
+        }
+
+        private static void ResetFailedStarts(Discord discord)
+        {
+            try
+            {
+                int attempts = discord.ResetFailedStarts();
+                if (attempts > 0)
+                    Logger.Info($"event=phoenix.boot_state.reset attempts={attempts}");
+            }
+            catch (Exception ex)
+            {
+                // A failed repair should never block a normal Discord launch.
+                Logger.Warning($"event=phoenix.boot_state.failed exception={ex.Message}");
             }
         }
 

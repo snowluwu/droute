@@ -107,6 +107,11 @@ namespace Droute.Core
             return Process.Start(startInfo) ?? throw new InvalidOperationException("Failed to start the application.");
         }
 
+        /// <summary>
+        /// Returns the number of failed starts cleared for this Phoenix build.
+        /// </summary>
+        public int ResetFailedStarts() => PhoenixBootState.ResetFailedStarts(this);
+
         public bool IsRunning()
             => FindProcesses(false);
 

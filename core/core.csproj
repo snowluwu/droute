@@ -42,6 +42,7 @@
     <Reference Include="System.Core" />
     <Reference Include="System.Numerics" />
     <Reference Include="System.Security" />
+    <Reference Include="System.Runtime.Serialization" />
     <Reference Include="System.Xml.Linq" />
     <Reference Include="System.Data.DataSetExtensions" />
     <Reference Include="Microsoft.CSharp" />
@@ -53,6 +54,7 @@
     <Compile Include="Enums.cs" />
     <Compile Include="Settings.cs" />
     <Compile Include="Discord.cs" />
+    <Compile Include="PhoenixBootState.cs" />
     <Compile Include="Installation.cs" />
     <Compile Include="ShellShortcut.cs" />
     <Compile Include="StartupManager.cs" />
