@@ -8,19 +8,21 @@
   <a href="https://github.com/snowluwu/droute/releases"><img src="https://img.shields.io/github/v/release/snowluwu/droute?style=for-the-badge&label=Release&labelColor=3A3A3A&color=5662f6" alt="Release"></a>
 </p>
 
-**Droute** adds SOCKS5 proxy support to the Discord Desktop Client on Windows for chat, media, voice calls and screen sharing.
-
-- Inspired by [force-proxy](https://github.com/runetfreedom/force-proxy)
-- Powered by [Weave](https://github.com/snowluwu/weave)
-- Use [MinHook](https://github.com/tsudakageyu/minhook) for hooks
-
 > [!IMPORTANT]
 > **🔥 Droute Phoenix is here!**
 >
-> Development of Droute is moving to the `phoenix` branch.  
-> The first release candidate of Droute 3.0 is available for testing.
+> Development of Droute is moving to the `phoenix` branch. As of version `3.0.0`, support for this Electron version has been removed (please use version `2.3.x` instead).
+> The first release candidate is available for testing.
 >
 > [Download 3.0.0-rc.1](https://github.com/snowluwu/droute/releases/tag/3.0.0-rc.1) or [Explore Phoenix](https://github.com/snowluwu/droute/tree/phoenix)
+
+**Droute** adds SOCKS5 proxy support to the Discord Desktop Client on Windows for chat, media, voice calls and screen sharing.
+
+- Inspired by [Force Proxy](https://github.com/runetfreedom/force-proxy)
+- Powered by [Weave](https://github.com/snowluwu/weave)
+- Use [MinHook](https://github.com/tsudakageyu/minhook) for hooks
+
+
 
 > [!NOTE]
 > Requires a running SOCKS5 proxy. Voice calls and screen sharing also need UDP support. A local proxy from v2rayN, Clash Verge or NekoBox works too.
