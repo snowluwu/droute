@@ -10,7 +10,7 @@
   </a>
 </p>
 
-**Droute** adds SOCKS5 proxy support to Discord Phoenix on Windows for chat, media, voice calls and screen sharing.
+**Droute** adds a proxy support to Discord on Windows.
 
 - Inspired by [Force Proxy](https://github.com/runetfreedom/force-proxy)
 - Powered by [Weave](https://github.com/snowluwu/weave)
@@ -21,10 +21,13 @@
 
 ## Features
 
-- **Discord Phoenix.** Supports Stable, Canary and compatible custom installations, with optional Sunbird support.
-- **TCP and UDP over SOCKS5.** Covers chat, media, voice calls and screen sharing.
-- **UDP reconnection.** Retries UDP proxy connections after a disruption.
-- **Installer and CLI.** Configure the proxy, manage the installation and create shortcuts that open Discord through Droute.
+- **Discord Phoenix support:** Works with Stable, Canary and custom installations.
+- **Full traffic proxying:** Routes all Discord traffic through SOCKS5, including voice calls and screen sharing.
+- **Automatic reconnection:** Restores UDP proxy connections after interruptions.
+- **Update support:** No need to reinstall Droute after compatible Discord updates.
+- **No file modifications:** Keeps Discord's original installation files untouched.
+- **Installer and CLI:** Easily configure, install and uninstall Droute using the GUI or command line.
+- **Sunbird support:** Optional integration with [Sunbird](https://github.com/sunbird-tools/sunbird).
 
 ---
 
