@@ -15,9 +15,9 @@
 > version of Discord, continue using Droute 2.3.x.
 >
 > Droute 3.x is currently available as a release candidate for testing.
-> Its development takes place in the [`phoenix` branch](https://github.com/snowluwu/droute/tree/phoenix).
+> Its development takes place in the [phoenix branch](https://github.com/snowluwu/droute/tree/phoenix).
 >
-> [Download Droute 3.x](https://github.com/snowluwu/droute/releases/) ||
+> [Download Droute 3.x](https://github.com/snowluwu/droute/releases/) or
 > [Read the migration guide](https://github.com/snowluwu/droute/blob/phoenix/MIGRATION.md)
 
 **Droute** adds SOCKS5 proxy support to the Discord Desktop Client on Windows for chat, media, voice calls and screen sharing.
